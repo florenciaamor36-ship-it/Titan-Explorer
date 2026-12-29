@@ -253,7 +253,7 @@ class PdfPageAdapter(
     inner class VH(private val b: ItemPdfPageBinding) : RecyclerView.ViewHolder(b.root) {
 
         fun bind(pageIndex: Int) {
-            b.tvPageNumber.text = "Page ${pageIndex + 1} of $pageCount"
+            b.tvPageNumber.text = "Página ${pageIndex + 1} de $pageCount"
             b.ivPage.setImageBitmap(null)
 
             // Render off the main thread, cancel if recycled

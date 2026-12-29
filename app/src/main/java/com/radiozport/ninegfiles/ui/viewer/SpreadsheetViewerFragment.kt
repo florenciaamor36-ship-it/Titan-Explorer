@@ -151,7 +151,7 @@ class SpreadsheetViewerFragment : Fragment() {
                 addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
             }, "Share…"))
         } catch (_: Exception) {
-            Snackbar.make(binding.root, "Could not share file.", Snackbar.LENGTH_SHORT).show()
+            Snackbar.make(binding.root, "No se pudo compartir el archivo.", Snackbar.LENGTH_SHORT).show()
         }
     }
 

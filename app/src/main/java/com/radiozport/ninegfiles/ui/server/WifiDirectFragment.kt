@@ -708,7 +708,7 @@ class WifiDirectFragment : Fragment() {
                 cancelTransfer = true
                 showTransferCard(false)
                 showSnack("Transfer cancelled")
-                activity?.runOnUiThread { updateStatus("Transfer cancelled by user") }
+                activity?.runOnUiThread { updateStatus("Transferencia cancelada por el usuario") }
             }
         }
         speedRow.addView(btnCancelTransfer, LinearLayout.LayoutParams(

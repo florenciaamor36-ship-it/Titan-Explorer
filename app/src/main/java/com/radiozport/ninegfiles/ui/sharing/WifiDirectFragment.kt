@@ -542,7 +542,7 @@ class WifiDirectFragment : Fragment() {
         sendJob = null
         _binding?.apply {
             cardTransferProgress.isVisible = false
-            appendLog("Transfer cancelled by user")
+            appendLog("Transferencia cancelada por el usuario")
         }
         showSnack("Transfer cancelled")
     }

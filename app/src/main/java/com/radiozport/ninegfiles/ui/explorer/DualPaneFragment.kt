@@ -136,7 +136,7 @@ class DualPaneFragment : Fragment() {
                 dest.refresh()
                 Snackbar.make(
                     binding.root,
-                    "Copied ${selected.size} item(s) to ${java.io.File(destPath).name}",
+                    "Se copiaron ${selected.size} elemento(s) en ${java.io.File(destPath).name}",
                     Snackbar.LENGTH_SHORT
                 ).show()
             }

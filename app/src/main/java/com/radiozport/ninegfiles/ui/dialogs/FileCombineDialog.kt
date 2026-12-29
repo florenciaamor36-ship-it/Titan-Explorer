@@ -77,7 +77,7 @@ class FileCombineDialog : BottomSheetDialogFragment() {
                     if (progress is com.radiozport.ninegfiles.data.model.OperationResult.Progress) {
                         binding.tvCombineProgress.post {
                             binding.tvCombineProgress.text =
-                                "Writing part ${progress.current}/${progress.total}…"
+                                "Escribiendo parte ${progress.current}/${progress.total}…"
                         }
                     }
                 }

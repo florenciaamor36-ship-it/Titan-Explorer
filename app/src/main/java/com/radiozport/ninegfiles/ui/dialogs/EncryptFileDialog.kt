@@ -136,7 +136,7 @@ class EncryptFileDialog : BottomSheetDialogFragment() {
 
                 when (result) {
                     is EncryptionUtils.EncryptResult.Success -> {
-                        onComplete?.invoke(true, "Done → ${result.outputFile.name}")
+                        onComplete?.invoke(true, "Listo → ${result.outputFile.name}")
                         dismiss()
                     }
                     is EncryptionUtils.EncryptResult.Failure -> {

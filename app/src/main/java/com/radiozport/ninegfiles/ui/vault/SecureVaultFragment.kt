@@ -386,7 +386,7 @@ class SecureVaultFragment : Fragment() {
                 parentFragmentManager.setFragmentResult(RESULT_IMPORT_COMPLETE, Bundle.EMPTY)
                 true
             } else {
-                val reason = (result as? EncryptionUtils.EncryptResult.Failure)?.reason ?: "Unknown error"
+                val reason = (result as? EncryptionUtils.EncryptResult.Failure)?.reason ?: "Error desconocido"
                 if (showProgress) Snackbar.make(binding.root, reason, Snackbar.LENGTH_LONG).show()
                 false
             }

@@ -147,7 +147,7 @@ class ExifViewerFragment : Fragment() {
             toRemove.sortedDescending().forEach { rows.removeAt(it) }
 
         } catch (e: Exception) {
-            rows += ExifRow.Value("Error", e.message ?: "Could not read EXIF")
+            rows += ExifRow.Value("Error", e.message ?: "No se pudieron leer los datos EXIF")
         }
         return rows
     }

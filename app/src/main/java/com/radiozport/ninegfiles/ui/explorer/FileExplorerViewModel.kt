@@ -621,6 +621,6 @@ class FileExplorerViewModelFactory(private val application: Application) : ViewM
             @Suppress("UNCHECKED_CAST")
             return FileExplorerViewModel(application) as T
         }
-        throw IllegalArgumentException("Unknown ViewModel class")
+        throw IllegalArgumentException("Clase de ViewModel desconocida")
     }
 }

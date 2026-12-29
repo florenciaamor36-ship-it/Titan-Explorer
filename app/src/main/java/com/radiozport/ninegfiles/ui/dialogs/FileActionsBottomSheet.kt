@@ -152,6 +152,6 @@ class FileActionsBottomSheet : BottomSheetDialogFragment() {
 
         bindDestructive(R.id.actionTrash,             R.drawable.ic_delete, "Move to Trash",           R.id.action_delete)
         bindDestructive(R.id.actionDeletePermanently, R.drawable.ic_delete, "Delete Permanently",      R.id.action_delete_permanently)
-        bindDestructive(R.id.actionShred,             R.drawable.ic_delete, "Securely Shred (3-pass)", R.id.action_shred)
+        bindDestructive(R.id.actionShred,             R.drawable.ic_delete, "Borrado seguro (3 pasadas)", R.id.action_shred)
     }
 }

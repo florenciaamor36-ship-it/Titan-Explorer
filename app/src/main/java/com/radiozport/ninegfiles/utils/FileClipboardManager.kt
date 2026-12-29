@@ -24,7 +24,7 @@ object FileClipboardManager {
         val summary: String get() = when {
             isEmpty -> ""
             operation == Operation.COPY -> "Copy ${count} item(s)"
-            else -> "Move ${count} item(s)"
+            else -> "Mover ${count} elemento(s)"
         }
     }
 

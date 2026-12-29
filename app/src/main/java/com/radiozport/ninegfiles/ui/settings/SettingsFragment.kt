@@ -465,7 +465,7 @@ class SettingsFragment : Fragment() {
                     prefs.setSecuritySectionUnlocked(true)
                     Snackbar.make(binding.root, "✓ Security & Privacy section unlocked!", Snackbar.LENGTH_LONG).show()
                 } else {
-                    tilCode.error = "Invalid code — this code is not for this device"
+                    tilCode.error = "Código no válido: no corresponde a este dispositivo"
                 }
             }
         }

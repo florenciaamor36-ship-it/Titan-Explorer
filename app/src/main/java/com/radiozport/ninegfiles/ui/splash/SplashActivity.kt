@@ -20,7 +20,7 @@ class SplashActivity : AppCompatActivity() {
             AppLockManager.authenticate(
                 activity = this,
                 title = "Unlock 9GFiles",
-                subtitle = "Authenticate to access your files"
+                subtitle = "Autentícate para acceder a tus archivos"
             ) { success, errorMsg ->
                 if (success) {
                     launchMain()

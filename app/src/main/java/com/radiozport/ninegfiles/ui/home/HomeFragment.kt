@@ -220,13 +220,13 @@ class HomeFragment : Fragment() {
 
     private fun setupCategories() {
         val categories = listOf(
-            CategoryItem("Images",    R.drawable.ic_file_image,    "—", R.color.category_image,    FileType.IMAGE),
+            CategoryItem("Imágenes",    R.drawable.ic_file_image,    "—", R.color.category_image,    FileType.IMAGE),
             CategoryItem("Videos",    R.drawable.ic_file_video,    "—", R.color.category_video,    FileType.VIDEO),
             CategoryItem("Audio",     R.drawable.ic_file_audio,    "—", R.color.category_audio,    FileType.AUDIO),
-            CategoryItem("Documents", R.drawable.ic_file_document, "—", R.color.category_document, FileType.DOCUMENT,
+            CategoryItem("Documentos", R.drawable.ic_file_document, "—", R.color.category_document, FileType.DOCUMENT,
                 listOf(FileType.DOCUMENT, FileType.PDF)),
-            CategoryItem("Archives",  R.drawable.ic_file_archive,  "—", R.color.category_archive,  FileType.ARCHIVE),
-            CategoryItem("APKs",      R.drawable.ic_file_apk,      "—", R.color.category_apk,      FileType.APK)
+            CategoryItem("Comprimidos",  R.drawable.ic_file_archive,  "—", R.color.category_archive,  FileType.ARCHIVE),
+            CategoryItem("APK",      R.drawable.ic_file_apk,      "—", R.color.category_apk,      FileType.APK)
         )
         categoryAdapter = StorageCategoryAdapter(categories) { category ->
             findNavController().navigate(R.id.searchFragment,

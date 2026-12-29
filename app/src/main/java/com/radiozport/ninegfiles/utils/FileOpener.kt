@@ -325,7 +325,7 @@ object FileOpener {
             }, "Open with…").apply { addFlags(Intent.FLAG_ACTIVITY_NEW_TASK) })
         } catch (_: Exception) {
             Snackbar.make(snackbarRoot,
-                "No app available to open this file.",
+                "No se encontró una aplicación para abrir este archivo.",
                 Snackbar.LENGTH_SHORT).show()
         }
     }

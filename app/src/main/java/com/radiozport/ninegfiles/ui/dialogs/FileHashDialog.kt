@@ -99,7 +99,7 @@ class FileHashDialog(private val item: FileItem) : DialogFragment() {
         val clipboard = requireContext()
             .getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
         clipboard.setPrimaryClip(ClipData.newPlainText(label, hash))
-        Snackbar.make(binding.root, "$label copied", Snackbar.LENGTH_SHORT).show()
+        Snackbar.make(binding.root, "$label copiado", Snackbar.LENGTH_SHORT).show()
     }
 
     override fun onStart() {

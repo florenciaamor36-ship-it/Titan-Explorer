@@ -3,7 +3,7 @@
 # Titán Explorer
 ### La Clave Argentina · derivado de 9G Files (MIT)
 
-![9G Files demo](https://raw.githubusercontent.com/rkarikari/9gfiles/main/images/9gfiles.gif)
+![Titán Explorer demo](https://raw.githubusercontent.com/rkarikari/9gfiles/main/images/9gfiles.gif)
 
 [![Version](https://img.shields.io/badge/Version-1.28-blue?style=for-the-badge)](#)
 [![Android](https://img.shields.io/badge/Android-10%2B-brightgreen?style=for-the-badge&logo=android)](#)
@@ -459,3 +459,8 @@ can unwrap the session key and decrypt the payload.
 ```
 
 </details>
+
+
+## Derivative build note
+
+Titán Explorer is an independent derivative of 9G Files. The upstream MIT license and notices remain in `LICENSE`; all original upstream credits are retained. The app launcher artwork and Spanish UI changes in this repository are original modifications for La Clave Argentina.

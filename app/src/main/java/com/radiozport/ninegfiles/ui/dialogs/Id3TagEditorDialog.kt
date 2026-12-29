@@ -219,6 +219,6 @@ class Id3TagEditorDialog : BottomSheetDialogFragment() {
         tmpFile.renameTo(original)  // atomic on same FS
         null  // success
     } catch (e: Exception) {
-        e.message ?: "Unknown error"
+        e.message ?: "Error desconocido"
     }
 }

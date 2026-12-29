@@ -7,7 +7,7 @@
             <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_e779c6452791" ns0:textSize="24sp" ns0:textStyle="bold" ns0:textColor="?attr/colorOnSurface" />
          </LinearLayout>
          <FrameLayout ns0:layout_width="44dp" ns0:layout_height="44dp" ns0:background="@drawable/bg_avatar">
-            <TextView ns0:id="@+id/tvAvatarInitials" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:gravity="center" ns0:text="9G" ns0:textSize="14sp" ns0:textStyle="bold" ns0:textColor="#FFFFFF" />
+            <TextView ns0:id="@+id/tvAvatarInitials" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:gravity="center" ns0:text="TE" ns0:textSize="14sp" ns0:textStyle="bold" ns0:textColor="#FFFFFF" />
          </FrameLayout>
       </LinearLayout>
       <LinearLayout ns0:id="@+id/searchBar" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginStart="16dp" ns0:layout_marginEnd="16dp" ns0:layout_marginTop="12dp" ns0:layout_marginBottom="4dp" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingStart="16dp" ns0:paddingEnd="16dp" ns0:paddingTop="12dp" ns0:paddingBottom="12dp" ns0:background="@drawable/bg_search_bar" ns0:clickable="true" ns0:focusable="true">

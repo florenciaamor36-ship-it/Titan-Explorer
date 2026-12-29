@@ -107,7 +107,7 @@ class ToolsFragment : Fragment() {
     }
 
     /**
-     * Shows or hides every view belonging to the "Security & Privacy" section:
+     * Shows or hides every view belonging to the "Seguridad y privacidad" section:
      * the divider, the section header, and all three feature cards.
      */
     private fun setSecuritySectionVisible(visible: Boolean) {

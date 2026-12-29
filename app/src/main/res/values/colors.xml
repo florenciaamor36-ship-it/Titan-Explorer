@@ -7,11 +7,11 @@
     <color name="md_theme_primaryContainer">#F4E8C1</color>
     <color name="md_theme_onPrimaryContainer">#1A1C1E</color>
     <color name="md_theme_secondary">#A86E16</color>
-    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_onSecondary">#1A1C1E</color>
     <color name="md_theme_secondaryContainer">#F7E8BE</color>
     <color name="md_theme_onSecondaryContainer">#1A1C1E</color>
     <color name="md_theme_tertiary">#D69B2D</color>
-    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_onTertiary">#1A1C1E</color>
     <color name="md_theme_tertiaryContainer">#F4E8C1</color>
     <color name="md_theme_onTertiaryContainer">#1A1C1E</color>
     <color name="md_theme_error">#BA1A1A</color>
