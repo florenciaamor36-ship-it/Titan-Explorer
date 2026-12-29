@@ -64,28 +64,33 @@ class DeviceHealthMonitor(context: Context) {
         Triple(if (total > 0) ((used * 100.0 / total).roundToInt()).coerceIn(0, 100) else null, used, total)
     } catch (_: Exception) { Triple(null, null, null) }
 
-    private fun readAppCpuPercent(): Int? = try {
-        val stat = File("/proc/self/stat").readText().trim()
-        val close = stat.lastIndexOf(')')
-        if (close < 0 || close + 2 >= stat.length) return null
-        val fields = stat.substring(close + 2).split(Regex("\\s+"))
-        val utime = fields.getOrNull(11)?.toLongOrNull() ?: return null
-        val stime = fields.getOrNull(12)?.toLongOrNull() ?: return null
-        val now = utime + stime
-        val time = SystemClock.elapsedRealtime()
-        val prior = previousAppCpu
-        previousAppCpu = now to time
-        if (prior == null) null else {
-            val cpuDelta = (now - prior.first).coerceAtLeast(0L)
-            val timeDelta = (time - prior.second).coerceAtLeast(1L)
-            val coreCount = Runtime.getRuntime().availableProcessors().coerceAtLeast(1)
-            val hz = try { android.system.Os.sysconf(android.system.OsConstants._SC_CLK_TCK).coerceAtLeast(1L) } catch (_: Exception) { 100L }
-            // Aggregate app CPU across cores (can exceed 100% on multi-core devices).
-            ((cpuDelta * 100_000.0 / hz / timeDelta).roundToInt()).coerceIn(0, 100 * coreCount)
+    private fun readAppCpuPercent(): Int? {
+        return try {
+            val stat = File("/proc/self/stat").readText().trim()
+            val close = stat.lastIndexOf(')')
+            if (close < 0 || close + 2 >= stat.length) null else {
+                val fields = stat.substring(close + 2).split(Regex("\\s+"))
+                val utime = fields.getOrNull(11)?.toLongOrNull()
+                val stime = fields.getOrNull(12)?.toLongOrNull()
+                if (utime == null || stime == null) null else {
+                    val now = utime + stime
+                    val time = SystemClock.elapsedRealtime()
+                    val prior = previousAppCpu
+                    previousAppCpu = now to time
+                    if (prior == null) null else {
+                        val cpuDelta = (now - prior.first).coerceAtLeast(0L)
+                        val timeDelta = (time - prior.second).coerceAtLeast(1L)
+                        val coreCount = Runtime.getRuntime().availableProcessors().coerceAtLeast(1)
+                        val hz = try { android.system.Os.sysconf(android.system.OsConstants._SC_CLK_TCK).coerceAtLeast(1L) } catch (_: Exception) { 100L }
+                        // Aggregate app CPU across cores (can exceed 100% on multi-core devices).
+                        ((cpuDelta * 100_000.0 / hz / timeDelta).roundToInt()).coerceIn(0, 100 * coreCount)
+                    }
+                }
+            }
+        } catch (e: Exception) {
+            Log.d("DeviceHealthMonitor", "Per-app CPU counters unavailable", e)
+            null
         }
-    } catch (e: Exception) {
-        Log.d("DeviceHealthMonitor", "Per-app CPU counters unavailable", e)
-        null
     }
 
     private fun readAppMemory(): Long? = try {

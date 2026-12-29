@@ -19,7 +19,7 @@ class StorageCategoryAdapter(
     inner class ViewHolder(private val binding: ItemCategoryBinding) :
         RecyclerView.ViewHolder(binding.root) {
         fun bind(item: HomeFragment.CategoryItem) {
-            val candyIcon = when (item.fileType) {
+            val candyIcon = when (item.type) {
                 FileType.IMAGE -> R.drawable.candy_category_image
                 FileType.VIDEO -> R.drawable.candy_category_video
                 FileType.AUDIO -> R.drawable.candy_category_audio
