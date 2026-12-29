@@ -35,19 +35,21 @@ class NeedleGaugeView @JvmOverloads constructor(
     private var value: Int? = null
     private var accent = ContextCompat.getColor(context, R.color.md_theme_primary)
     private var progress = 0f
+    private var maximum = 100
 
     init {
         accessibilityLiveRegion = ACCESSIBILITY_LIVE_REGION_POLITE
         contentDescription = "Medidor"
     }
 
-    fun setReading(title: String, reading: Int?, detailText: String, accentColor: Int) {
+    fun setReading(title: String, reading: Int?, detailText: String, accentColor: Int, maximumValue: Int = 100) {
         label = title
-        value = reading?.coerceIn(0, 100)
+        maximum = maximumValue.coerceAtLeast(1)
+        value = reading?.coerceIn(0, maximum)
         detail = detailText
         accent = accentColor
-        progress = value?.div(100f) ?: 0f
-        contentDescription = if (value == null) "$label: no disponible. $detail" else "$label: ${value} por ciento. $detail"
+        progress = value?.div(maximum.toFloat()) ?: 0f
+        contentDescription = if (value == null) "$label: no disponible. $detail" else "$label: ${value} de $maximum. $detail"
         invalidate()
     }
 
@@ -115,7 +117,7 @@ class NeedleGaugeView @JvmOverloads constructor(
         textPaint.color = value?.let { accent } ?: ContextCompat.getColor(context, R.color.md_theme_onSurfaceVariant)
         textPaint.textSize = 22f * density
         textPaint.typeface = android.graphics.Typeface.create("sans-serif", android.graphics.Typeface.BOLD)
-        canvas.drawText(value?.let { "$it%" } ?: "N/D", cx, h - 28f * density, textPaint)
+        canvas.drawText(value?.let { if (maximum == 100) "$it%" else "$it/$maximum" } ?: "N/D", cx, h - 28f * density, textPaint)
 
         detailPaint.color = ContextCompat.getColor(context, R.color.md_theme_onSurfaceVariant)
         detailPaint.textSize = 10f * density

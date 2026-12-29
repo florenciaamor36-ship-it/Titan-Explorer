@@ -52,7 +52,6 @@ import com.radiozport.ninegfiles.ui.dialogs.FileHashDialog
 import com.radiozport.ninegfiles.ui.dialogs.RenameDialog
 import com.radiozport.ninegfiles.ui.explorer.FileExplorerViewModel
 import com.radiozport.ninegfiles.ui.viewer.QuickPeekBottomSheet
-import com.radiozport.ninegfiles.ui.health.CpuCoreReading
 import com.radiozport.ninegfiles.ui.health.DeviceHealthMonitor
 import com.radiozport.ninegfiles.ui.health.DeviceHealthSnapshot
 import com.radiozport.ninegfiles.ui.health.formatHealthBytes
@@ -218,6 +217,19 @@ class HomeFragment : Fragment() {
             data.batteryTemperatureC?.let { String.format(Locale.getDefault(), "%.1f °C", it) } ?: data.batteryStatus,
             requireContext().getColor(R.color.category_archive)
         )
+        binding.llHomeCpuCoreGauges.removeAllViews()
+        val coreAccent = requireContext().getColor(R.color.category_audio)
+        data.cpuCores.forEach { core ->
+            binding.llHomeCpuCoreGauges.addView(
+                com.radiozport.ninegfiles.ui.health.NeedleGaugeView(requireContext()).apply {
+                    layoutParams = LinearLayout.LayoutParams(
+                        (128 * resources.displayMetrics.density).toInt(),
+                        (124 * resources.displayMetrics.density).toInt()
+                    )
+                    setReading("CPU ${core.core}", core.percent, "Núcleo", coreAccent, corePercentScale(data.cpuCores))
+                }
+            )
+        }
         binding.tvHealthUpdated.text = "Actualizado ${SimpleDateFormat("HH:mm:ss", Locale.getDefault()).format(Date())}"
     }
 

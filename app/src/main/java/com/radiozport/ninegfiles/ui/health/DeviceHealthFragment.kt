@@ -88,7 +88,7 @@ class DeviceHealthFragment : Fragment() {
                     (154 * resources.displayMetrics.density).toInt(),
                     (142 * resources.displayMetrics.density).toInt()
                 )
-                setReading("CPU ${core.core}", core.percent, "Núcleo", cpuAccent)
+                setReading("CPU ${core.core}", core.percent, "Núcleo", cpuAccent, corePercentScale(data.cpuCores))
             }
             binding.llCpuCoreGauges.addView(gauge)
         }
