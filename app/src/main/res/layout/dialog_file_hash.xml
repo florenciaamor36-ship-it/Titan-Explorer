@@ -6,7 +6,7 @@
    </LinearLayout>
    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/progressHash" android:layout_width="match_parent" android:layout_height="wrap_content" android:indeterminate="true" android:layout_marginBottom="12dp" app:trackCornerRadius="2dp" />
    <LinearLayout android:id="@+id/hashesGroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
-      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" app:cardBackgroundColor="?attr/colorSurfaceVariant" app:cardCornerRadius="10dp" app:cardElevation="0dp" app:strokeWidth="0dp">
+      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" app:cardBackgroundColor="?attr/colorSurfaceVariant" app:cardCornerRadius="16dp" app:cardElevation="1dp" app:strokeWidth="0dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="MD5" android:textAppearance="?attr/textAppearanceLabelMedium" android:textColor="?attr/colorPrimary" />
@@ -15,7 +15,7 @@
             <TextView android:id="@+id/tvMd5" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="monospace" android:textSize="12sp" android:textColor="?attr/colorOnSurfaceVariant" android:textIsSelectable="true" android:lineSpacingMultiplier="1.2" />
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" app:cardBackgroundColor="?attr/colorSurfaceVariant" app:cardCornerRadius="10dp" app:cardElevation="0dp" app:strokeWidth="0dp">
+      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" app:cardBackgroundColor="?attr/colorSurfaceVariant" app:cardCornerRadius="16dp" app:cardElevation="1dp" app:strokeWidth="0dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="SHA-1" android:textAppearance="?attr/textAppearanceLabelMedium" android:textColor="?attr/colorPrimary" />
@@ -24,7 +24,7 @@
             <TextView android:id="@+id/tvSha1" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="monospace" android:textSize="12sp" android:textColor="?attr/colorOnSurfaceVariant" android:textIsSelectable="true" android:lineSpacingMultiplier="1.2" />
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" app:cardBackgroundColor="?attr/colorSurfaceVariant" app:cardCornerRadius="10dp" app:cardElevation="0dp" app:strokeWidth="0dp">
+      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" app:cardBackgroundColor="?attr/colorSurfaceVariant" app:cardCornerRadius="16dp" app:cardElevation="1dp" app:strokeWidth="0dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="SHA-256" android:textAppearance="?attr/textAppearanceLabelMedium" android:textColor="?attr/colorPrimary" />

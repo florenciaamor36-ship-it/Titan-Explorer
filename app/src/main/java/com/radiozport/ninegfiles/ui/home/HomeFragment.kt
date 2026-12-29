@@ -471,8 +471,8 @@ class HomeFragment : Fragment() {
                 container.addView(makeDriveCard(
                     label    = label,
                     iconRes  = R.drawable.ic_menu_gallery,
-                    iconTint = "#6A1B9A",
-                    bgTint   = "#F3E5F5",
+                    iconTint = "#9257D8",
+                    bgTint   = "#EFE3FF",
                     onClick  = {
                         val args = Bundle().apply { putString("treeUri", uri.toString()) }
                         findNavController().navigate(R.id.action_home_to_cloud, args)
@@ -484,8 +484,8 @@ class HomeFragment : Fragment() {
         container.addView(makeDriveCard(
             label    = "Connect",
             iconRes  = R.drawable.ic_add,
-            iconTint = "#1A56C4",
-            bgTint   = "#DDE9FF",
+            iconTint = "#6246A5",
+            bgTint   = "#E9DDFF",
             onClick  = { findNavController().navigate(R.id.action_home_to_cloud) }
         ))
     }
@@ -504,8 +504,8 @@ class HomeFragment : Fragment() {
             layoutParams = LinearLayout.LayoutParams(
                 (88 * dp).toInt(),
                 LinearLayout.LayoutParams.WRAP_CONTENT
-            ).also { it.marginEnd = (8 * dp).toInt() }
-            radius = 16 * dp
+            ).also { it.marginEnd = (10 * dp).toInt() }
+            radius = 22 * dp
             cardElevation = 0f
             val surfaceAttr = intArrayOf(com.google.android.material.R.attr.colorSurfaceVariant)
             val ta0 = requireContext().theme.obtainStyledAttributes(surfaceAttr)
@@ -533,8 +533,12 @@ class HomeFragment : Fragment() {
                     .also { it.bottomMargin = (8 * dp).toInt() }
                 background = androidx.core.content.ContextCompat.getDrawable(
                     requireContext(), R.drawable.bg_icon_rounded)
+                val pastel = android.graphics.Color.parseColor(bgTint)
                 backgroundTintList = android.content.res.ColorStateList.valueOf(
-                    android.graphics.Color.parseColor(bgTint))
+                    android.graphics.Color.argb(118,
+                        android.graphics.Color.red(pastel),
+                        android.graphics.Color.green(pastel),
+                        android.graphics.Color.blue(pastel)))
             }
 
             val icon = android.widget.ImageView(requireContext()).apply {

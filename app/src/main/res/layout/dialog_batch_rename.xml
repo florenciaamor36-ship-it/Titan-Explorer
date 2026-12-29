@@ -31,7 +31,7 @@
          <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_eb5089f7f987" android:textAppearance="?attr/textAppearanceBodyMedium" />
          <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchKeepExt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
       </LinearLayout>
-      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" app:cardCornerRadius="8dp" app:cardBackgroundColor="?attr/colorSurfaceVariant">
+      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" app:cardCornerRadius="14dp" app:cardBackgroundColor="?attr/colorSurfaceVariant">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
             <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_02e353150e0f" android:textAppearance="?attr/textAppearanceLabelLarge" android:layout_marginBottom="4dp" />
             <TextView android:id="@+id/tvPreview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodySmall" android:fontFamily="monospace" android:textColor="?attr/colorOnSurfaceVariant" />

@@ -2,7 +2,7 @@
 <androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="?attr/colorSurface" android:clipToPadding="false">
    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:paddingBottom="24dp">
       <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_660bea7f2208" android:textAppearance="?attr/textAppearanceHeadlineSmall" android:layout_marginBottom="16dp" />
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardDuplicates" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardDuplicates" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
             <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_content_copy" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="@color/category_archive" />
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
@@ -12,7 +12,7 @@
             <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardLargeFiles" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardLargeFiles" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
             <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_storage" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="@color/category_video" />
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
@@ -22,7 +22,7 @@
             <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardStorageAnalysis" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardStorageAnalysis" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
             <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_storage" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="@color/category_image" />
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
@@ -32,7 +32,7 @@
             <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardEmptyFolders" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardEmptyFolders" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
             <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_folder_open" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="@color/category_audio" />
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
@@ -42,7 +42,7 @@
             <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardRecentFiles" android:layout_width="match_parent" android:layout_height="wrap_content" android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardRecentFiles" android:layout_width="match_parent" android:layout_height="wrap_content" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
             <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_history" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="@color/category_document" />
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
@@ -52,7 +52,7 @@
             <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardRecycleBin" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardRecycleBin" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
             <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_delete" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="?attr/colorError" />
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
@@ -62,7 +62,7 @@
             <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardDiskMap" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardDiskMap" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
             <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_storage" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="@color/category_apk" />
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
@@ -74,7 +74,7 @@
       </com.google.android.material.card.MaterialCardView>
       <com.google.android.material.divider.MaterialDivider android:id="@+id/dividerSecurityPrivacy" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" />
       <TextView android:id="@+id/tvSecurityPrivacyHeader" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_1ee25c6ccfa3" android:textAppearance="?attr/textAppearanceHeadlineSmall" android:layout_marginBottom="16dp" android:layout_marginTop="8dp" />
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardSecureVault" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardSecureVault" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
             <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_lock_silent_mode_off" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="?attr/colorPrimary" />
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
@@ -84,7 +84,7 @@
             <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardEbookBuilder" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardEbookBuilder" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
             <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_file_document" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="@color/category_document" />
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
@@ -94,7 +94,7 @@
             <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardPublisherTool" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardPublisherTool" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
             <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_share" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="@color/category_archive" />
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
@@ -106,7 +106,7 @@
       </com.google.android.material.card.MaterialCardView>
       <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" />
       <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_046aed21659e" android:textAppearance="?attr/textAppearanceHeadlineSmall" android:layout_marginBottom="16dp" android:layout_marginTop="8dp" />
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardNetwork" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardNetwork" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
             <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_download" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="@color/category_archive" />
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
@@ -118,7 +118,7 @@
       </com.google.android.material.card.MaterialCardView>
       <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" />
       <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_5390db215155" android:textAppearance="?attr/textAppearanceHeadlineSmall" android:layout_marginBottom="16dp" android:layout_marginTop="8dp" />
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardFtpServer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardFtpServer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
             <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_storage" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="@color/category_video" />
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
@@ -128,7 +128,7 @@
             <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardAppManager" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardAppManager" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
             <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_file_apk" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="@color/category_apk" />
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
@@ -138,7 +138,7 @@
             <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardDualPane" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardDualPane" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
             <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_view_list" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="@color/category_apk" />
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">

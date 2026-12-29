@@ -1,7 +1,6 @@
 package com.radiozport.ninegfiles.ui.adapters
 
 import android.content.res.ColorStateList
-import android.content.res.Configuration
 import android.graphics.Color
 import android.view.LayoutInflater
 import android.view.ViewGroup
@@ -41,18 +40,10 @@ class RecentAdapter(
             // Icon tint — always full color so file type stays recognisable
             binding.ivIcon.imageTintList = ColorStateList.valueOf(color)
 
-            val isNight = (binding.root.context.resources.configuration.uiMode and
-                Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES
-
-            binding.iconContainer.backgroundTintList = if (isNight) {
-                // Dark mode: solid near-black, no color tint
-                ColorStateList.valueOf(Color.parseColor("#1E1E1E"))
-            } else {
-                // Light mode: keep original tinted look
-                ColorStateList.valueOf(
-                    Color.argb(50, Color.red(color), Color.green(color), Color.blue(color))
-                )
-            }
+            // Soft category-colored pill; keep it colorful in night mode too.
+            binding.iconContainer.backgroundTintList = ColorStateList.valueOf(
+                Color.argb(78, Color.red(color), Color.green(color), Color.blue(color))
+            )
 
             binding.root.setOnClickListener { onClick(item.path) }
             binding.root.setOnLongClickListener { onLongClick(item.path); true }

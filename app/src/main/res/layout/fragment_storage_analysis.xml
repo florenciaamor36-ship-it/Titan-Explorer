@@ -10,7 +10,7 @@
    </LinearLayout>
    <androidx.core.widget.NestedScrollView android:id="@+id/contentGroup" android:layout_width="match_parent" android:layout_height="match_parent" android:visibility="gone">
       <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
-         <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="?attr/colorPrimaryContainer">
+         <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" app:cardCornerRadius="22dp" app:cardBackgroundColor="?attr/colorPrimaryContainer">
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
                <TextView android:id="@+id/tvTotalSize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceHeadlineMedium" android:textColor="?attr/colorOnPrimaryContainer" android:text="—" />
                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_19141ec34025" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnPrimaryContainer" android:alpha="0.7" />

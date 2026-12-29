@@ -14,7 +14,7 @@
          <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_search" android:alpha="0.45" app:tint="?attr/colorOnSurfaceVariant" />
          <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="10dp" android:text="@string/titan_ui_fbf5418b114b" android:textSize="14sp" android:textColor="?attr/colorOnSurfaceVariant" android:alpha="0.6" />
       </LinearLayout>
-      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginTop="12dp" app:cardBackgroundColor="?attr/colorSurfaceVariant" app:cardCornerRadius="16dp" app:cardElevation="0dp" app:strokeWidth="0dp">
+      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginTop="12dp" app:cardBackgroundColor="?attr/colorSurfaceVariant" app:cardCornerRadius="22dp" app:cardElevation="1dp" app:strokeWidth="0dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
             <View android:layout_width="match_parent" android:layout_height="3dp" android:background="@drawable/gradient_storage_accent" />
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
@@ -36,7 +36,7 @@
       </HorizontalScrollView>
       <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="20dp" android:layout_marginTop="20dp" android:layout_marginBottom="8dp" android:text="@string/titan_ui_ae3d55e1a4b3" android:textAllCaps="true" android:letterSpacing="0.07" android:textSize="11sp" android:textStyle="bold" android:textColor="?attr/colorOnSurfaceVariant" />
       <androidx.gridlayout.widget.GridLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" app:columnCount="4">
-         <com.google.android.material.card.MaterialCardView android:id="@+id/btnDownloads" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="4dp" android:clickable="true" android:focusable="true" app:layout_columnWeight="1" app:cardCornerRadius="16dp" app:cardBackgroundColor="@color/qa_downloads_bg" app:cardElevation="0dp" app:strokeWidth="1dp" app:strokeColor="@color/qa_downloads_stroke">
+         <com.google.android.material.card.MaterialCardView android:id="@+id/btnDownloads" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="4dp" android:clickable="true" android:focusable="true" app:layout_columnWeight="1" app:cardCornerRadius="22dp" app:cardBackgroundColor="@color/qa_downloads_bg" app:cardElevation="1dp" app:strokeWidth="1dp" app:strokeColor="@color/qa_downloads_stroke">
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:paddingTop="14dp" android:paddingBottom="12dp" android:paddingStart="6dp" android:paddingEnd="6dp">
                <FrameLayout android:layout_width="36dp" android:layout_height="36dp" android:background="@drawable/bg_icon_rounded" android:backgroundTint="@color/qa_downloads_icon_bg" android:layout_marginBottom="8dp">
                   <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_gravity="center" android:src="@drawable/ic_download" app:tint="#BA7517" />
@@ -44,7 +44,7 @@
                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_65d6977139a8" android:textSize="11sp" android:textColor="?attr/colorOnSurface" android:gravity="center" />
             </LinearLayout>
          </com.google.android.material.card.MaterialCardView>
-         <com.google.android.material.card.MaterialCardView android:id="@+id/btnDcim" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="4dp" android:clickable="true" android:focusable="true" app:layout_columnWeight="1" app:cardCornerRadius="16dp" app:cardBackgroundColor="@color/qa_camera_bg" app:cardElevation="0dp" app:strokeWidth="1dp" app:strokeColor="@color/qa_camera_stroke">
+         <com.google.android.material.card.MaterialCardView android:id="@+id/btnDcim" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="4dp" android:clickable="true" android:focusable="true" app:layout_columnWeight="1" app:cardCornerRadius="22dp" app:cardBackgroundColor="@color/qa_camera_bg" app:cardElevation="1dp" app:strokeWidth="1dp" app:strokeColor="@color/qa_camera_stroke">
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:paddingTop="14dp" android:paddingBottom="12dp" android:paddingStart="6dp" android:paddingEnd="6dp">
                <FrameLayout android:layout_width="36dp" android:layout_height="36dp" android:background="@drawable/bg_icon_rounded" android:backgroundTint="@color/qa_camera_icon_bg" android:layout_marginBottom="8dp">
                   <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_gravity="center" android:src="@drawable/ic_file_image" app:tint="#185FA5" />
@@ -52,7 +52,7 @@
                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_202ddfa04d5a" android:textSize="11sp" android:textColor="?attr/colorOnSurface" android:gravity="center" />
             </LinearLayout>
          </com.google.android.material.card.MaterialCardView>
-         <com.google.android.material.card.MaterialCardView android:id="@+id/btnDocuments" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="4dp" android:clickable="true" android:focusable="true" app:layout_columnWeight="1" app:cardCornerRadius="16dp" app:cardBackgroundColor="@color/qa_docs_bg" app:cardElevation="0dp" app:strokeWidth="1dp" app:strokeColor="@color/qa_docs_stroke">
+         <com.google.android.material.card.MaterialCardView android:id="@+id/btnDocuments" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="4dp" android:clickable="true" android:focusable="true" app:layout_columnWeight="1" app:cardCornerRadius="22dp" app:cardBackgroundColor="@color/qa_docs_bg" app:cardElevation="1dp" app:strokeWidth="1dp" app:strokeColor="@color/qa_docs_stroke">
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:paddingTop="14dp" android:paddingBottom="12dp" android:paddingStart="6dp" android:paddingEnd="6dp">
                <FrameLayout android:layout_width="36dp" android:layout_height="36dp" android:background="@drawable/bg_icon_rounded" android:backgroundTint="@color/qa_docs_icon_bg" android:layout_marginBottom="8dp">
                   <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_gravity="center" android:src="@drawable/ic_file_document" app:tint="#3B6D11" />
@@ -60,7 +60,7 @@
                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_3c4197a088b2" android:textSize="11sp" android:textColor="?attr/colorOnSurface" android:gravity="center" />
             </LinearLayout>
          </com.google.android.material.card.MaterialCardView>
-         <com.google.android.material.card.MaterialCardView android:id="@+id/btnMusic" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="4dp" android:clickable="true" android:focusable="true" app:layout_columnWeight="1" app:cardCornerRadius="16dp" app:cardBackgroundColor="@color/qa_music_bg" app:cardElevation="0dp" app:strokeWidth="1dp" app:strokeColor="@color/qa_music_stroke">
+         <com.google.android.material.card.MaterialCardView android:id="@+id/btnMusic" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="4dp" android:clickable="true" android:focusable="true" app:layout_columnWeight="1" app:cardCornerRadius="22dp" app:cardBackgroundColor="@color/qa_music_bg" app:cardElevation="1dp" app:strokeWidth="1dp" app:strokeColor="@color/qa_music_stroke">
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:paddingTop="14dp" android:paddingBottom="12dp" android:paddingStart="6dp" android:paddingEnd="6dp">
                <FrameLayout android:layout_width="36dp" android:layout_height="36dp" android:background="@drawable/bg_icon_rounded" android:backgroundTint="@color/qa_music_icon_bg" android:layout_marginBottom="8dp">
                   <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_gravity="center" android:src="@drawable/ic_file_audio" app:tint="#0F6E56" />
@@ -69,7 +69,7 @@
             </LinearLayout>
          </com.google.android.material.card.MaterialCardView>
       </androidx.gridlayout.widget.GridLayout>
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardGoogleDrive" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" app:cardElevation="0dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardGoogleDrive" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" app:cardElevation="1dp">
          <TextView android:id="@+id/tvGoogleDriveStatus" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
       </com.google.android.material.card.MaterialCardView>
       <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="20dp" android:layout_marginTop="20dp" android:layout_marginBottom="8dp" android:text="@string/titan_ui_1562723db228" android:textAllCaps="true" android:letterSpacing="0.07" android:textSize="11sp" android:textStyle="bold" android:textColor="?attr/colorOnSurfaceVariant" />
@@ -85,7 +85,7 @@
       </LinearLayout>
       <TextView android:id="@+id/tvRecentFoldersEmpty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="20dp" android:layout_marginBottom="8dp" android:text="@string/titan_ui_648aa8a6ab3a" android:textSize="13sp" android:textColor="?attr/colorOnSurfaceVariant" android:visibility="gone" />
       <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvRecentFolders" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingBottom="16dp" android:clipToPadding="false" android:nestedScrollingEnabled="false" android:orientation="horizontal" />
-      <com.google.android.material.card.MaterialCardView android:id="@+id/cardNotes" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginTop="8dp" android:layout_marginBottom="16dp" android:visibility="gone" app:cardCornerRadius="16dp" app:cardElevation="2dp">
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardNotes" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginTop="8dp" android:layout_marginBottom="16dp" android:visibility="gone" app:cardCornerRadius="22dp" app:cardElevation="2dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
             <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_bd2e42f2857b" android:textAppearance="?attr/textAppearanceTitleSmall" android:textColor="?attr/colorOnSurface" android:paddingBottom="8dp" />
             <com.google.android.material.chip.ChipGroup android:id="@+id/notesChipGroup" android:layout_width="match_parent" android:layout_height="wrap_content" app:chipSpacingVertical="4dp" />

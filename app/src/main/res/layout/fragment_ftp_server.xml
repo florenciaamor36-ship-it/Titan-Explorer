@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
-   <com.google.android.material.card.MaterialCardView android:id="@+id/cardStatus" android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="12dp" app:cardElevation="2dp" android:layout_marginBottom="16dp">
+   <com.google.android.material.card.MaterialCardView android:id="@+id/cardStatus" android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="18dp" app:cardElevation="2dp" android:layout_marginBottom="16dp">
       <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_c226b5e771a0" android:textAppearance="?attr/textAppearanceTitleMedium" android:layout_marginBottom="4dp" />
          <TextView android:id="@+id/tvServerAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_5c6c4868765d" android:textAppearance="?attr/textAppearanceBodyMedium" android:textIsSelectable="true" android:layout_marginBottom="12dp" />
@@ -13,7 +13,7 @@
          </LinearLayout>
       </LinearLayout>
    </com.google.android.material.card.MaterialCardView>
-   <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="8dp" android:layout_marginBottom="12dp" app:cardBackgroundColor="?attr/colorSurfaceVariant">
+   <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="14dp" android:layout_marginBottom="12dp" app:cardBackgroundColor="?attr/colorSurfaceVariant">
       <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp" android:text="@string/titan_ui_3889f4648164" android:textAppearance="?attr/textAppearanceBodySmall" />
    </com.google.android.material.card.MaterialCardView>
    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical">

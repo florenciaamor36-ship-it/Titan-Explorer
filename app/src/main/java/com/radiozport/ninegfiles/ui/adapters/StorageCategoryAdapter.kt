@@ -1,8 +1,8 @@
 package com.radiozport.ninegfiles.ui.adapters
 
 import android.content.res.ColorStateList
-import android.content.res.Configuration
 import android.graphics.Color
+import com.google.android.material.color.MaterialColors
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.core.content.ContextCompat
@@ -27,28 +27,15 @@ class StorageCategoryAdapter(
             // Icon tint — always full category color so icons stay identifiable
             binding.ivIcon.imageTintList = ColorStateList.valueOf(color)
 
-            val isNight = (binding.root.context.resources.configuration.uiMode and
-                Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES
-
-            if (isNight) {
-                // Dark mode: pure black shades — no color tint on backgrounds
-                binding.iconContainer.backgroundTintList =
-                    ColorStateList.valueOf(Color.parseColor("#1E1E1E"))
-                binding.root.setCardBackgroundColor(Color.parseColor("#111111"))
-                binding.root.strokeColor = Color.parseColor("#242424")
-                binding.root.strokeWidth = 2
-            } else {
-                // Light mode: keep original tinted look
-                binding.iconContainer.backgroundTintList = ColorStateList.valueOf(
-                    Color.argb(50, Color.red(color), Color.green(color), Color.blue(color))
-                )
-                binding.root.setCardBackgroundColor(
-                    Color.argb(30, Color.red(color), Color.green(color), Color.blue(color))
-                )
-                binding.root.strokeColor =
-                    Color.argb(50, Color.red(color), Color.green(color), Color.blue(color))
-                binding.root.strokeWidth = 2
-            }
+            // Let the candy palette stay vivid in both light and dark modes.
+            val surface = MaterialColors.getColor(binding.root, com.google.android.material.R.attr.colorSurfaceVariant)
+            val stroke = MaterialColors.getColor(binding.root, com.google.android.material.R.attr.colorOutlineVariant)
+            binding.iconContainer.backgroundTintList = ColorStateList.valueOf(
+                Color.argb(78, Color.red(color), Color.green(color), Color.blue(color))
+            )
+            binding.root.setCardBackgroundColor(surface)
+            binding.root.strokeColor = stroke
+            binding.root.strokeWidth = (1.5f * binding.root.resources.displayMetrics.density).toInt()
 
             binding.root.setOnClickListener { onClick(item) }
         }

@@ -4,7 +4,7 @@
       <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_f81e55f65d68" android:textAppearance="?attr/textAppearanceHeadlineSmall" android:layout_marginBottom="4dp" />
       <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_3e71249093d6" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" android:layout_marginBottom="20dp" />
       <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_abff9155eea2" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorPrimary" android:letterSpacing="0.12" android:layout_marginBottom="8dp" />
-      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20dp" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20dp" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
                <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_lock_silent_mode_off" android:background="@drawable/bg_icon_rounded" android:padding="8dp" app:tint="?attr/colorPrimary" />
@@ -21,7 +21,7 @@
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
       <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_f315f62814da" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorPrimary" android:letterSpacing="0.12" android:layout_marginBottom="8dp" />
-      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20dp" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20dp" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
             <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_d219d3b1f8bf" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" android:layout_marginBottom="12dp" />
             <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/titan_ui_db3a446f68a2" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_marginBottom="12dp">
@@ -34,7 +34,7 @@
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
       <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_d0e6646c5e66" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorPrimary" android:letterSpacing="0.12" android:layout_marginBottom="8dp" />
-      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20dp" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20dp" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
             <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_a45b4aeba784" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" android:layout_marginBottom="14dp" />
             <TextView android:id="@+id/tvEmptyQueue" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_878f636914ff" android:gravity="center" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" android:paddingTop="12dp" android:paddingBottom="12dp" android:visibility="visible" />
@@ -43,7 +43,7 @@
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
       <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_c29ac6103269" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorPrimary" android:letterSpacing="0.12" android:layout_marginBottom="8dp" />
-      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="16dp">
+      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="22dp">
          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
             <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/progressBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:visibility="gone" app:trackCornerRadius="4dp" />
             <TextView android:id="@+id/tvStatusHint" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_c69bf1aa6281" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" android:layout_marginBottom="16dp" />

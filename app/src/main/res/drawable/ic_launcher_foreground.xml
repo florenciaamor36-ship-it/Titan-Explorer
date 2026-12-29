@@ -1,13 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-    <!-- Original Titán Explorer helmet-and-folder mark; the source artwork is newly commissioned for this derivative app. -->
-    <path android:fillColor="#D99117" android:pathData="M17,38 L41,38 L48,45 L89,45 Q93,45 93,50 L93,78 Q93,83 88,83 L20,83 Q15,83 15,78 L15,43 Q15,38 17,38 Z"/>
-    <path android:fillColor="#F6B73C" android:pathData="M20,47 L88,47 L86,76 Q86,78 83,78 L22,78 Q20,78 20,76 Z"/>
-    <path android:fillColor="#FFF0B5" android:pathData="M54,19 L63,26 L73,26 L77,35 L85,41 L81,50 L83,59 L74,64 L69,73 L59,70 L50,74 L44,66 L34,63 L35,53 L30,45 L37,38 L39,28 L49,27 Z"/>
-    <path android:fillColor="#C7861B" android:pathData="M54,25 L61,30 L70,29 L73,37 L80,42 L77,50 L79,56 L71,61 L67,68 L58,65 L51,69 L46,62 L38,60 L39,52 L35,45 L42,39 L43,32 L51,31 Z"/>
-    <path android:fillColor="#17345A" android:pathData="M54,34 L61,40 L70,39 L69,48 L74,54 L66,58 L62,65 L55,61 L48,65 L45,57 L38,53 L44,47 L43,40 L51,41 Z"/>
-    <path android:fillColor="#F5C75B" android:pathData="M54,35 L61,41 L70,40 L69,48 L73,53 L66,57 L62,63 L55,60 L48,63 L46,56 L40,52 L45,47 L44,41 L51,42 Z"/>
-    <path android:fillColor="#17345A" android:pathData="M48,49 Q51,47 54,50 Q52,54 48,54 Z M58,50 Q62,47 65,50 L65,54 Q61,54 58,51 Z"/>
-    <path android:fillColor="#17345A" android:pathData="M53,54 L58,54 L56,61 L53,58 Z"/>
-    <path android:fillColor="#FFF5D6" android:pathData="M48,45 L54,42 L59,46 L63,45 L67,50 L59,48 L55,46 L51,48 L45,50 Z"/>
-</vector>
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:src="@drawable/ic_folder"
+    android:gravity="center" />
