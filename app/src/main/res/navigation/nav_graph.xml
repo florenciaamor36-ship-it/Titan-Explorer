@@ -17,6 +17,9 @@
         <action android:id="@+id/action_home_to_storage" app:destination="@id/storageAnalysisFragment"
             app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left"
             app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right"/>
+        <action android:id="@+id/action_home_to_device_health" app:destination="@id/deviceHealthFragment"
+            app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right"/>
         <action android:id="@+id/action_home_to_image_viewer" app:destination="@id/imageViewerFragment"
             app:enterAnim="@anim/item_appear" app:exitAnim="@anim/slide_out_left"
             app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right"/>
@@ -160,6 +163,10 @@
     <fragment android:id="@+id/unlockToolsFragment"
         android:name="com.radiozport.ninegfiles.ui.tools.UnlockToolsFragment"
         android:label="Tools" tools:layout="@layout/fragment_unlock_tools"/>
+
+    <fragment android:id="@+id/deviceHealthFragment"
+        android:name="com.radiozport.ninegfiles.ui.health.DeviceHealthFragment"
+        android:label="@string/health_screen_title" tools:layout="@layout/fragment_device_health" />
 
     <fragment android:id="@+id/storageAnalysisFragment"
         android:name="com.radiozport.ninegfiles.ui.storage.StorageAnalysisFragment"

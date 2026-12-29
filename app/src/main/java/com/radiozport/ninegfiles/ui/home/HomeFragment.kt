@@ -52,6 +52,14 @@ import com.radiozport.ninegfiles.ui.dialogs.FileHashDialog
 import com.radiozport.ninegfiles.ui.dialogs.RenameDialog
 import com.radiozport.ninegfiles.ui.explorer.FileExplorerViewModel
 import com.radiozport.ninegfiles.ui.viewer.QuickPeekBottomSheet
+import com.radiozport.ninegfiles.ui.health.CpuCoreReading
+import com.radiozport.ninegfiles.ui.health.DeviceHealthMonitor
+import com.radiozport.ninegfiles.ui.health.DeviceHealthSnapshot
+import com.radiozport.ninegfiles.ui.health.formatHealthBytes
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.withContext
 import com.radiozport.ninegfiles.utils.ExternalStorageReceiver
 import com.radiozport.ninegfiles.utils.FileUtils
 import kotlinx.coroutines.flow.collectLatest
@@ -147,6 +155,10 @@ class HomeFragment : Fragment() {
         hideGoogleDriveCard()
         setupDrivesRow()
         observeViewModel()
+        binding.btnOpenHealthDetails.setOnClickListener {
+            findNavController().navigate(R.id.action_home_to_device_health)
+        }
+        startHealthDashboard()
     }
 
     override fun onStart() {
@@ -166,6 +178,49 @@ class HomeFragment : Fragment() {
         clockHandler.post(clockRunnable)
         setupDrivesRow()   // also refresh on resume (covers config changes)
     }
+
+    private fun startHealthDashboard() {
+        val monitor = DeviceHealthMonitor(requireContext())
+        viewLifecycleOwner.lifecycleScope.launch {
+            viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
+                while (isActive) {
+                    val sample = withContext(Dispatchers.IO) { monitor.sample() }
+                    renderHealthDashboard(sample)
+                    delay(1500L)
+                }
+            }
+        }
+    }
+
+    private fun renderHealthDashboard(data: DeviceHealthSnapshot) {
+        val bytes = { value: Long? -> formatHealthBytes(value) }
+        binding.gaugeStorage.setReading(
+            "Espacio", data.storagePercent,
+            data.storageUsedBytes?.let { "${bytes(it)} ocupados" } ?: "No disponible",
+            requireContext().getColor(R.color.category_image)
+        )
+        binding.gaugeRam.setReading(
+            "RAM", data.ramPercent,
+            data.ramUsedBytes?.let { "${bytes(it)} de ${bytes(data.ramTotalBytes)}" } ?: "No disponible",
+            requireContext().getColor(R.color.category_video)
+        )
+        binding.gaugeCpu.setReading(
+            "CPU", data.cpuOverallPercent,
+            data.cpuCores.takeIf { it.isNotEmpty() }?.let { "${it.size} núcleos" } ?: "Sin lectura",
+            requireContext().getColor(R.color.category_audio)
+        )
+        binding.gaugeGpu.setReading(
+            "GPU", data.gpuPercent, "No disponible en API pública",
+            requireContext().getColor(R.color.category_apk)
+        )
+        binding.gaugeBattery.setReading(
+            "Batería", data.batteryPercent,
+            data.batteryTemperatureC?.let { String.format(Locale.getDefault(), "%.1f °C", it) } ?: data.batteryStatus,
+            requireContext().getColor(R.color.category_archive)
+        )
+        binding.tvHealthUpdated.text = "Actualizado ${SimpleDateFormat("HH:mm:ss", Locale.getDefault()).format(Date())}"
+    }
+
     override fun onPause() { super.onPause(); clockHandler.removeCallbacks(clockRunnable) }
 
     // ── Date / time ───────────────────────────────────────────────────────
