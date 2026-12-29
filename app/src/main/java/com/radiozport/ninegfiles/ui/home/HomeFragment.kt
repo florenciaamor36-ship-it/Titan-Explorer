@@ -157,6 +157,7 @@ class HomeFragment : Fragment() {
         binding.btnOpenHealthDetails.setOnClickListener {
             findNavController().navigate(R.id.action_home_to_device_health)
         }
+        setupInternetAdCarousel()
         startHealthDashboard()
     }
 
@@ -176,6 +177,18 @@ class HomeFragment : Fragment() {
         super.onResume()
         clockHandler.post(clockRunnable)
         setupDrivesRow()   // also refresh on resume (covers config changes)
+    }
+
+    private fun setupInternetAdCarousel() {
+        val contactUri = Uri.parse(
+            "https://wa.me/5492235590910?text=" +
+                android.net.Uri.encode(getString(R.string.titan_internet_ad_message))
+        )
+        for (index in 0 until binding.healthInternetAdCarousel.childCount) {
+            binding.healthInternetAdCarousel.getChildAt(index).setOnClickListener {
+                startActivity(Intent(Intent.ACTION_VIEW, contactUri))
+            }
+        }
     }
 
     private fun startHealthDashboard() {

@@ -740,4 +740,9 @@
     <string name="health_ram_used">En uso: %1$s de %2$s</string>
     <string name="health_app_ram_used">La app usa aproximadamente %1$s (PSS; no equivale a toda la memoria privada).</string>
     <string name="health_cores_count">%1$d núcleos detectados</string>
+    <string name="titan_internet_ad_title">Internet Ilimitado · La Clave Argentina</string>
+    <string name="titan_internet_ad_badge">Promoción</string>
+    <string name="titan_internet_ad_carousel">Promociones de Internet Ilimitado</string>
+    <string name="titan_internet_ad_tap">Tocá para consultar por WhatsApp</string>
+    <string name="titan_internet_ad_message">Hola, quiero información sobre el Internet Ilimitado. Vengo desde Titán Explorer.</string>
 </resources>
