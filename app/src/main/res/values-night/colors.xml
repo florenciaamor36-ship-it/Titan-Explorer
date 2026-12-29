@@ -1,59 +1,61 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Primary: mid slate-grey — visible but not blue on dark backgrounds -->
-    <color name="md_theme_primary">#F2C75B</color>
-    <color name="md_theme_onPrimary">#1A1C1E</color>
-    <color name="md_theme_primaryContainer">#1E2F48</color>
-    <color name="md_theme_onPrimaryContainer">#E0E0E0</color>
-    <color name="md_theme_secondary">#E6B548</color>
-    <color name="md_theme_onSecondary">#1A1C1E</color>
-    <color name="md_theme_secondaryContainer">#213654</color>
-    <color name="md_theme_onSecondaryContainer">#CFD8DC</color>
-    <color name="md_theme_tertiary">#FFE1A1</color>
-    <color name="md_theme_onTertiary">#1A1C1E</color>
-    <color name="md_theme_tertiaryContainer">#1B2A42</color>
-    <color name="md_theme_onTertiaryContainer">#CFD8DC</color>
-    <color name="md_theme_error">#FFB4AB</color>
-    <color name="md_theme_onError">#690005</color>
-    <color name="md_theme_errorContainer">#1C0000</color>
-    <color name="md_theme_onErrorContainer">#FFDAD6</color>
+    <color name="md_theme_primary">#CBB5FF</color>
+    <color name="md_theme_onPrimary">#321A68</color>
+    <color name="md_theme_primaryContainer">#49327D</color>
+    <color name="md_theme_onPrimaryContainer">#EBDCFF</color>
+    <color name="md_theme_secondary">#FF9BCD</color>
+    <color name="md_theme_onSecondary">#53183B</color>
+    <color name="md_theme_secondaryContainer">#742757</color>
+    <color name="md_theme_onSecondaryContainer">#FFD9EE</color>
+    <color name="md_theme_tertiary">#82DFFF</color>
+    <color name="md_theme_onTertiary">#06384D</color>
+    <color name="md_theme_tertiaryContainer">#0D526A</color>
+    <color name="md_theme_onTertiaryContainer">#C8F1FF</color>
+    <color name="md_theme_error">#FFB1C1</color>
+    <color name="md_theme_onError">#67002F</color>
+    <color name="md_theme_errorContainer">#8F1248</color>
+    <color name="md_theme_onErrorContainer">#FFD9E2</color>
 
     <!-- Backgrounds: pure black -->
-    <color name="md_theme_background">#000000</color>
-    <color name="md_theme_onBackground">#E2E2E6</color>
-    <color name="md_theme_surface">#000000</color>
-    <color name="md_theme_onSurface">#E2E2E6</color>
-    <color name="md_theme_surfaceVariant">#111111</color>
-    <color name="md_theme_onSurfaceVariant">#C3C6CF</color>
-    <color name="md_theme_outline">#404040</color>
-    <color name="md_theme_outlineVariant">#213654</color>
+    <color name="md_theme_background">#171321</color>
+    <color name="md_theme_onBackground">#F4ECFA</color>
+    <color name="md_theme_surface">#1D1829</color>
+    <color name="md_theme_onSurface">#F4ECFA</color>
+    <color name="md_theme_surfaceVariant">#30283D</color>
+    <color name="md_theme_onSurfaceVariant">#D2C6DC</color>
+    <color name="md_theme_outline">#9A8EA6</color>
+    <color name="md_theme_outlineVariant">#494153</color>
 
     <color name="on_surface_medium">#99FFFFFF</color>
     <color name="divider">#33FFFFFF</color>
 
     <!-- Category icon tints (kept vibrant so icons remain readable) -->
-    <color name="category_image">#F48FB1</color>
-    <color name="category_video">#CE93D8</color>
-    <color name="category_audio">#90CAF9</color>
-    <color name="category_document">#A5D6A7</color>
-    <color name="category_archive">#FFCC80</color>
-    <color name="category_apk">#80CBC4</color>
+    <color name="category_image">#FF8BB7</color>
+    <color name="category_video">#C59BFF</color>
+    <color name="category_audio">#80D4FF</color>
+    <color name="category_document">#8DE2B9</color>
+    <color name="category_archive">#FFD27A</color>
+    <color name="category_apk">#72E6DC</color>
 
     <color name="bottom_nav_selected">@color/md_theme_primary</color>
     <color name="bottom_nav_unselected">@color/md_theme_onSurfaceVariant</color>
 
     <!-- Quick Access card colors (dark theme — all black shades) -->
-    <color name="qa_downloads_bg">#141414</color>
-    <color name="qa_downloads_stroke">#242424</color>
-    <color name="qa_downloads_icon_bg">#1E2F48</color>
-    <color name="qa_camera_bg">#141414</color>
-    <color name="qa_camera_stroke">#242424</color>
-    <color name="qa_camera_icon_bg">#1E2F48</color>
-    <color name="qa_docs_bg">#141414</color>
-    <color name="qa_docs_stroke">#242424</color>
-    <color name="qa_docs_icon_bg">#1E2F48</color>
-    <color name="qa_music_bg">#141414</color>
-    <color name="qa_music_stroke">#242424</color>
-    <color name="qa_music_icon_bg">#1E2F48</color>
+    <color name="qa_downloads_bg">#304F3A78</color>
+    <color name="qa_downloads_stroke">#505F4B84</color>
+    <color name="qa_downloads_icon_bg">#654F3A78</color>
+    <color name="qa_camera_bg">#303E2033</color>
+    <color name="qa_camera_stroke">#505A2D48</color>
+    <color name="qa_camera_icon_bg">#655A2D48</color>
+    <color name="qa_docs_bg">#30323F6F</color>
+    <color name="qa_docs_stroke">#50495881</color>
+    <color name="qa_docs_icon_bg">#65495881</color>
+    <color name="qa_music_bg">#30253D61</color>
+    <color name="qa_music_stroke">#50425172</color>
+    <color name="qa_music_icon_bg">#65425172</color>
+
+    <color name="category_ebook">#FFAA88</color>
 
 </resources>
