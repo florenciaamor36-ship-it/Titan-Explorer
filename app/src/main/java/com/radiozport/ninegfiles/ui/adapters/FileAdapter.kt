@@ -456,14 +456,8 @@ class FileAdapter(
         imageView.scaleType = android.widget.ImageView.ScaleType.FIT_CENTER
         imageView.setImageResource(getIconForType(type))
 
-        // Apply category colour tint to the vector icon when showFileTypeIcons=true
-        if (showFileTypeIcons && type != FileType.FOLDER) {
-            val color = ContextCompat.getColor(context, type.colorRes)
-            imageView.imageTintList = ColorStateList.valueOf(color)
-        } else {
-            // Keep the original navy/gold Titán folder artwork multi-colored.
-            imageView.imageTintList = null
-        }
+        // Keep all illustrated candy asset colors and gradients intact.
+        imageView.imageTintList = null
     }
 
     /**
@@ -1071,19 +1065,20 @@ class FileAdapter(
 
     private fun getIconForType(type: FileType): Int = when (type) {
         FileType.FOLDER       -> R.drawable.ic_folder
-        FileType.IMAGE        -> R.drawable.ic_file_image
-        FileType.VIDEO        -> R.drawable.ic_file_video
-        FileType.AUDIO        -> R.drawable.ic_file_audio
-        FileType.DOCUMENT     -> R.drawable.ic_file_document
-        FileType.PDF          -> R.drawable.ic_file_pdf
-        FileType.ARCHIVE      -> R.drawable.ic_file_archive
-        FileType.APK          -> R.drawable.ic_file_apk
-        FileType.EBOOK        -> R.drawable.ic_file_epub
-        FileType.CODE         -> R.drawable.ic_file_code
-        FileType.SPREADSHEET  -> R.drawable.ic_file_spreadsheet
-        FileType.PRESENTATION -> R.drawable.ic_file_presentation
-        FileType.UNKNOWN      -> R.drawable.ic_file_generic
+        FileType.IMAGE        -> R.drawable.candy_file_image
+        FileType.VIDEO        -> R.drawable.candy_file_video
+        FileType.AUDIO        -> R.drawable.candy_file_audio
+        FileType.DOCUMENT     -> R.drawable.candy_file_document
+        FileType.PDF          -> R.drawable.candy_file_pdf
+        FileType.ARCHIVE      -> R.drawable.candy_file_archive
+        FileType.APK          -> R.drawable.candy_file_apk
+        FileType.EBOOK        -> R.drawable.candy_file_epub
+        FileType.CODE         -> R.drawable.candy_file_code
+        FileType.SPREADSHEET  -> R.drawable.candy_file_spreadsheet
+        FileType.PRESENTATION -> R.drawable.candy_file_presentation
+        FileType.UNKNOWN      -> R.drawable.candy_file_generic
     }
+
 
     private val dateFormat = SimpleDateFormat("MMM dd, yyyy", Locale.getDefault())
     private val timeFormat = SimpleDateFormat("HH:mm", Locale.getDefault())

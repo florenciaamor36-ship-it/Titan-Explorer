@@ -37,13 +37,20 @@ class RecentAdapter(
             binding.ivIcon.setImageResource(iconRes)
             val color = ContextCompat.getColor(binding.root.context, colorRes)
 
-            // Icon tint — always full color so file type stays recognisable
-            binding.ivIcon.imageTintList = ColorStateList.valueOf(color)
-
-            // Soft category-colored pill; keep it colorful in night mode too.
+            // Candy illustrations carry their own highlights and dimensional shading.
+            binding.ivIcon.imageTintList = null
             binding.iconContainer.backgroundTintList = ColorStateList.valueOf(
-                Color.argb(78, Color.red(color), Color.green(color), Color.blue(color))
+                Color.argb(38, Color.red(color), Color.green(color), Color.blue(color))
             )
+            binding.root.setCardBackgroundColor(
+                Color.argb(22, Color.red(color), Color.green(color), Color.blue(color))
+            )
+            binding.root.strokeColor = Color.argb(
+                68, Color.red(color), Color.green(color), Color.blue(color)
+            )
+            binding.root.strokeWidth = (1.25f * binding.root.resources.displayMetrics.density).toInt()
+            binding.root.radius = 28f * binding.root.resources.displayMetrics.density
+            binding.root.cardElevation = 4f * binding.root.resources.displayMetrics.density
 
             binding.root.setOnClickListener { onClick(item.path) }
             binding.root.setOnLongClickListener { onLongClick(item.path); true }
@@ -79,15 +86,22 @@ class RecentAdapter(
     }
 
     private fun iconAndColorForMime(mime: String): Pair<Int, Int> = when {
-        mime.startsWith("image/")       -> R.drawable.ic_file_image    to R.color.category_image
-        mime.startsWith("video/")       -> R.drawable.ic_file_video    to R.color.category_video
-        mime.startsWith("audio/")       -> R.drawable.ic_file_audio    to R.color.category_audio
-        mime == "application/pdf"       -> R.drawable.ic_file_pdf      to R.color.category_document
-        mime.startsWith("text/")        -> R.drawable.ic_file_document to R.color.category_document
+        mime.startsWith("image/")       -> R.drawable.candy_file_image    to R.color.category_image
+        mime.startsWith("video/")       -> R.drawable.candy_file_video    to R.color.category_video
+        mime.startsWith("audio/")       -> R.drawable.candy_file_audio    to R.color.category_audio
+        mime == "application/pdf"       -> R.drawable.candy_file_pdf      to R.color.category_document
+        mime.startsWith("text/")        -> R.drawable.candy_file_document to R.color.category_document
         mime.contains("zip") || mime.contains("archive") || mime.contains("compressed") ->
-                                           R.drawable.ic_file_archive  to R.color.category_archive
+                                           R.drawable.candy_file_archive  to R.color.category_archive
         mime == "application/vnd.android.package-archive" ->
-                                           R.drawable.ic_file_apk      to R.color.category_apk
-        else                            -> R.drawable.ic_file_generic  to R.color.category_archive
+                                           R.drawable.candy_file_apk      to R.color.category_apk
+        mime.contains("spreadsheet") || mime.contains("excel") ->
+                                           R.drawable.candy_file_spreadsheet to R.color.category_document
+        mime.contains("presentation") || mime.contains("powerpoint") ->
+                                           R.drawable.candy_file_presentation to R.color.category_archive
+        mime.contains("epub") -> R.drawable.candy_file_epub to R.color.category_ebook
+        mime.contains("javascript") || mime.contains("json") || mime.contains("xml") ->
+                                           R.drawable.candy_file_code to R.color.md_theme_tertiary
+        else                            -> R.drawable.candy_file_generic  to R.color.category_archive
     }
 }
