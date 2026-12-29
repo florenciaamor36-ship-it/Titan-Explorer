@@ -54,6 +54,7 @@ import com.radiozport.ninegfiles.ui.explorer.FileExplorerViewModel
 import com.radiozport.ninegfiles.ui.viewer.QuickPeekBottomSheet
 import com.radiozport.ninegfiles.ui.health.DeviceHealthMonitor
 import com.radiozport.ninegfiles.ui.health.DeviceHealthSnapshot
+import com.radiozport.ninegfiles.ui.health.corePercentScale
 import com.radiozport.ninegfiles.ui.health.formatHealthBytes
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay

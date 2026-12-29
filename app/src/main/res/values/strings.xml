@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">Titán Explorer</string>
     <string name="app_description">Explorador de archivos y medios completo de La Clave Argentina</string>
-    <string name="app_copyright">Copyright © R.N.K 9G5AR RadioZport</string>
+    <string name="app_copyright">Titán Explorer · La Clave Argentina</string>
     <string name="app_organization">La Clave Argentina</string>
     <string name="nav_home">Inicio</string>
     <string name="nav_files">Archivos</string>

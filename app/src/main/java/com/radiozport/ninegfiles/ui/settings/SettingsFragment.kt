@@ -124,8 +124,11 @@ class SettingsFragment : Fragment() {
             binding.sliderGridColumns.value = gridSpan.toFloat()
             binding.tvGridColumns.text = "$gridSpan columns"
 
-            binding.tvCurrentTheme.text =
-                prefs.themeMode.first().replaceFirstChar { it.uppercase() }
+            binding.tvCurrentTheme.text = when (prefs.themeMode.first()) {
+                "light" -> getString(R.string.settings_theme_light)
+                "system" -> getString(R.string.settings_theme_system)
+                else -> getString(R.string.settings_theme_dark)
+            }
 
             val accentColor = prefs.accentColor.first()
             val accentName = accentPalette.entries.firstOrNull { it.value == accentColor }?.key
@@ -277,10 +280,14 @@ class SettingsFragment : Fragment() {
     }
 
     private fun showThemeDialog() {
-        val options = arrayOf("System Default", "Light", "Dark")
-        val values  = arrayOf("system", "light", "dark")
+        val options = arrayOf(
+            getString(R.string.settings_theme_system),
+            getString(R.string.settings_theme_light),
+            getString(R.string.settings_theme_dark)
+        )
+        val values = arrayOf("system", "light", "dark")
         MaterialAlertDialogBuilder(requireContext())
-            .setTitle("Choose Theme")
+            .setTitle(R.string.settings_theme)
             .setItems(options) { _, which ->
                 val selected = values[which]
                 lifecycleScope.launch { prefs.setThemeMode(selected) }

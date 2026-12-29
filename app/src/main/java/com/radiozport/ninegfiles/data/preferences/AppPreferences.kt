@@ -83,7 +83,7 @@ class AppPreferences(private val context: Context) {
     }
 
     val themeMode: Flow<String> = context.dataStore.data.map { prefs ->
-        prefs[KEY_THEME_MODE] ?: "system"
+        prefs[KEY_THEME_MODE] ?: "dark"
     }
 
     val gridSpanCount: Flow<Int> = context.dataStore.data.map { prefs ->
