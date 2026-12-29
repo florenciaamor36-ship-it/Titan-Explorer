@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingStart="16dp" ns0:paddingEnd="8dp" ns0:paddingTop="12dp" ns0:paddingBottom="12dp">
-   <ImageView ns0:layout_width="24dp" ns0:layout_height="24dp" ns0:src="@drawable/ic_folder_open" ns0:layout_marginEnd="12dp" ns1:tint="?attr/colorOnSurfaceVariant" />
-   <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-      <TextView ns0:id="@+id/tvName" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:text="@string/titan_ui_6a77ed6fdf60" />
-      <TextView ns0:id="@+id/tvPath" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:fontFamily="monospace" ns0:text="@string/titan_ui_2b726c8dce5d" ns0:maxLines="1" ns0:ellipsize="start" />
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="16dp" android:paddingEnd="8dp" android:paddingTop="12dp" android:paddingBottom="12dp">
+   <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_folder_open" android:layout_marginEnd="12dp" app:tint="?attr/colorOnSurfaceVariant" />
+   <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+      <TextView android:id="@+id/tvName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" android:text="@string/titan_ui_6a77ed6fdf60" />
+      <TextView android:id="@+id/tvPath" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorOnSurfaceVariant" android:fontFamily="monospace" android:text="@string/titan_ui_2b726c8dce5d" android:maxLines="1" android:ellipsize="start" />
    </LinearLayout>
-   <com.google.android.material.button.MaterialButton ns0:id="@+id/btnDelete" style="@style/Widget.Material3.Button.IconButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns1:icon="@drawable/ic_delete" ns1:iconTint="?attr/colorError" />
+   <com.google.android.material.button.MaterialButton android:id="@+id/btnDelete" style="@style/Widget.Material3.Button.IconButton" android:layout_width="wrap_content" android:layout_height="wrap_content" app:icon="@drawable/ic_delete" app:iconTint="?attr/colorError" />
 </LinearLayout>

@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/tools" ns0:layout_width="match_parent" ns0:layout_height="40dp" ns0:background="?attr/selectableItemBackground" ns0:orientation="vertical">
-   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1" ns0:gravity="center_vertical" ns0:orientation="horizontal" ns0:paddingStart="12dp" ns0:paddingEnd="12dp">
-      <FrameLayout ns0:layout_width="20dp" ns0:layout_height="20dp">
-         <ImageView ns0:id="@+id/ivIcon" ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:contentDescription="@string/titan_ui_f34a6f66419b" ns0:scaleType="centerInside" ns1:src="@drawable/ic_folder" />
-         <ImageView ns0:id="@+id/ivCheck" ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/bg_check_selected" ns0:visibility="gone" />
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="40dp" android:background="?attr/selectableItemBackground" android:orientation="vertical">
+   <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="12dp" android:paddingEnd="12dp">
+      <FrameLayout android:layout_width="20dp" android:layout_height="20dp">
+         <ImageView android:id="@+id/ivIcon" android:layout_width="20dp" android:layout_height="20dp" android:contentDescription="@string/titan_ui_f34a6f66419b" android:scaleType="centerInside" ns1:src="@drawable/ic_folder" />
+         <ImageView android:id="@+id/ivCheck" android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/bg_check_selected" android:visibility="gone" />
       </FrameLayout>
-      <TextView ns0:id="@+id/tvName" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="10dp" ns0:ellipsize="middle" ns0:singleLine="true" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurface" ns1:text="readme.txt" />
+      <TextView android:id="@+id/tvName" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="10dp" android:ellipsize="middle" android:singleLine="true" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurface" ns1:text="readme.txt" />
    </LinearLayout>
-   <View ns0:layout_width="match_parent" ns0:layout_height="0.5dp" ns0:background="?attr/colorOutlineVariant" />
+   <View android:layout_width="match_parent" android:layout_height="0.5dp" android:background="?attr/colorOutlineVariant" />
 </LinearLayout>

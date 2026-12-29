@@ -1,37 +1,37 @@
 <?xml version='1.0' encoding='utf-8'?>
-<ScrollView xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="wrap_content">
-   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="24dp">
-      <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_b0b9ac117e82" ns0:textAppearance="?attr/textAppearanceTitleLarge" ns0:layout_marginBottom="16dp" />
-      <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_e92c53f881c4" ns0:layout_marginBottom="12dp">
-         <AutoCompleteTextView ns0:id="@+id/spinnerProtocol" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="none" />
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content">
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_b0b9ac117e82" android:textAppearance="?attr/textAppearanceTitleLarge" android:layout_marginBottom="16dp" />
+      <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/titan_ui_e92c53f881c4" android:layout_marginBottom="12dp">
+         <AutoCompleteTextView android:id="@+id/spinnerProtocol" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="none" />
       </com.google.android.material.textfield.TextInputLayout>
-      <com.google.android.material.textfield.TextInputLayout ns0:id="@+id/tilDisplayName" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_d0efa0ebc206" ns0:layout_marginBottom="12dp">
-         <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etDisplayName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:imeOptions="actionNext" />
+      <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilDisplayName" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/titan_ui_d0efa0ebc206" android:layout_marginBottom="12dp">
+         <com.google.android.material.textfield.TextInputEditText android:id="@+id/etDisplayName" android:layout_width="match_parent" android:layout_height="wrap_content" android:imeOptions="actionNext" />
       </com.google.android.material.textfield.TextInputLayout>
-      <com.google.android.material.textfield.TextInputLayout ns0:id="@+id/tilHost" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_d9269cdce57a" ns0:layout_marginBottom="12dp">
-         <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etHost" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="textUri" ns0:imeOptions="actionNext" />
+      <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilHost" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/titan_ui_d9269cdce57a" android:layout_marginBottom="12dp">
+         <com.google.android.material.textfield.TextInputEditText android:id="@+id/etHost" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textUri" android:imeOptions="actionNext" />
       </com.google.android.material.textfield.TextInputLayout>
-      <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_b47939cd0059" ns0:layout_marginBottom="12dp">
-         <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etPort" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="number" ns0:imeOptions="actionNext" />
+      <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/titan_ui_b47939cd0059" android:layout_marginBottom="12dp">
+         <com.google.android.material.textfield.TextInputEditText android:id="@+id/etPort" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:imeOptions="actionNext" />
       </com.google.android.material.textfield.TextInputLayout>
-      <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_489fd6e8049f" ns0:layout_marginBottom="12dp">
-         <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etRemotePath" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="/" ns0:imeOptions="actionNext" />
+      <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/titan_ui_489fd6e8049f" android:layout_marginBottom="12dp">
+         <com.google.android.material.textfield.TextInputEditText android:id="@+id/etRemotePath" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="/" android:imeOptions="actionNext" />
       </com.google.android.material.textfield.TextInputLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:layout_marginBottom="12dp">
-         <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_35a618f57e79" ns0:textAppearance="?attr/textAppearanceBodyMedium" />
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchAnonymous" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+         <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_35a618f57e79" android:textAppearance="?attr/textAppearanceBodyMedium" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchAnonymous" android:layout_width="wrap_content" android:layout_height="wrap_content" />
       </LinearLayout>
-      <LinearLayout ns0:id="@+id/layoutCredentials" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical">
-         <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_433d2bf8c043" ns0:layout_marginBottom="12dp">
-            <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etUsername" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:imeOptions="actionNext" />
+      <LinearLayout android:id="@+id/layoutCredentials" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+         <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/titan_ui_433d2bf8c043" android:layout_marginBottom="12dp">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etUsername" android:layout_width="match_parent" android:layout_height="wrap_content" android:imeOptions="actionNext" />
          </com.google.android.material.textfield.TextInputLayout>
-         <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_e67580a9b67c" ns0:layout_marginBottom="12dp" ns1:endIconMode="password_toggle">
-            <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etPassword" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="textPassword" />
+         <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/titan_ui_e67580a9b67c" android:layout_marginBottom="12dp" app:endIconMode="password_toggle">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etPassword" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPassword" />
          </com.google.android.material.textfield.TextInputLayout>
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="end" ns0:layout_marginTop="8dp">
-         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnCancel" style="@style/Widget.Material3.Button.TextButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_d9b31df271ce" />
-         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnConnect" style="@style/Widget.Material3.Button" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginStart="8dp" ns0:text="@string/titan_ui_38183e5af3c7" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="end" android:layout_marginTop="8dp">
+         <com.google.android.material.button.MaterialButton android:id="@+id/btnCancel" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_d9b31df271ce" />
+         <com.google.android.material.button.MaterialButton android:id="@+id/btnConnect" style="@style/Widget.Material3.Button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/titan_ui_38183e5af3c7" />
       </LinearLayout>
    </LinearLayout>
 </ScrollView>

@@ -1,197 +1,197 @@
 <?xml version='1.0' encoding='utf-8'?>
-<androidx.core.widget.NestedScrollView xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" xmlns:ns2="http://schemas.android.com/tools" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="?attr/colorSurface">
-   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:paddingBottom="40dp">
-      <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:paddingStart="20dp" ns0:paddingTop="20dp" ns0:paddingBottom="8dp" ns0:text="@string/titan_ui_4f62ba73d2d7" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorPrimary" ns0:letterSpacing="0.1" />
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="56dp" ns0:background="?attr/selectableItemBackground" ns0:id="@+id/btnTheme" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingStart="20dp" ns0:paddingEnd="20dp">
-         <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_7542d7c81008" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-         <TextView ns0:id="@+id/tvCurrentTheme" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:text="@string/titan_ui_8418a545bcdf" />
-         <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns0:layout_marginStart="4dp" ns1:tint="?attr/colorOnSurfaceVariant" />
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:background="?attr/colorSurface">
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="40dp">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingTop="20dp" android:paddingBottom="8dp" android:text="@string/titan_ui_4f62ba73d2d7" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorPrimary" android:letterSpacing="0.1" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="56dp" android:background="?attr/selectableItemBackground" android:id="@+id/btnTheme" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="20dp" android:paddingEnd="20dp">
+         <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_7542d7c81008" android:textAppearance="?attr/textAppearanceBodyLarge" />
+         <TextView android:id="@+id/tvCurrentTheme" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="?attr/colorOnSurfaceVariant" android:text="@string/titan_ui_8418a545bcdf" />
+         <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right" android:layout_marginStart="4dp" app:tint="?attr/colorOnSurfaceVariant" />
       </LinearLayout>
-      <com.google.android.material.divider.MaterialDivider ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginStart="20dp" />
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp">
-         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_2c68d930caf3" ns0:textAppearance="?attr/textAppearanceBodyMedium" />
-            <TextView ns0:id="@+id/tvCurrentAccent" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:text="@string/titan_ui_30d408a45922" />
+      <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="20dp" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp">
+         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_2c68d930caf3" android:textAppearance="?attr/textAppearanceBodyMedium" />
+            <TextView android:id="@+id/tvCurrentAccent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorOnSurfaceVariant" android:text="@string/titan_ui_30d408a45922" />
          </LinearLayout>
-         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnAccentColor" style="@style/Widget.Material3.Button.TonalButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_cdcf273bf49a" />
+         <com.google.android.material.button.MaterialButton android:id="@+id/btnAccentColor" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_cdcf273bf49a" />
       </LinearLayout>
-      <com.google.android.material.divider.MaterialDivider ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginStart="20dp" />
-      <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:paddingStart="20dp" ns0:paddingTop="20dp" ns0:paddingBottom="8dp" ns0:text="VIEW" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorPrimary" ns0:letterSpacing="0.1" />
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp" ns0:gravity="center_vertical">
-         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_32b3769a804e" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_489001a9f948" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="20dp" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingTop="20dp" android:paddingBottom="8dp" android:text="VIEW" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorPrimary" android:letterSpacing="0.1" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:gravity="center_vertical">
+         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_32b3769a804e" android:textAppearance="?attr/textAppearanceBodyLarge" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_489001a9f948" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchHidden" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchHidden" android:layout_width="wrap_content" android:layout_height="wrap_content" />
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp" ns0:gravity="center_vertical">
-         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_d96e20beedda" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_c2619fed4fd2" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:gravity="center_vertical">
+         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_d96e20beedda" android:textAppearance="?attr/textAppearanceBodyLarge" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_c2619fed4fd2" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchExtensions" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:checked="true" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchExtensions" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp" ns0:gravity="center_vertical">
-         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_dcc80d1fec50" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:gravity="center_vertical">
+         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_dcc80d1fec50" android:textAppearance="?attr/textAppearanceBodyLarge" />
          </LinearLayout>
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchFoldersFirst" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:checked="true" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchFoldersFirst" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="12dp" ns0:paddingBottom="8dp">
-         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal">
-            <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_b9cb985d8c10" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-            <TextView ns0:id="@+id/tvGridColumns" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:text="@string/titan_ui_1131664c1acf" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="12dp" android:paddingBottom="8dp">
+         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_b9cb985d8c10" android:textAppearance="?attr/textAppearanceBodyLarge" />
+            <TextView android:id="@+id/tvGridColumns" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="?attr/colorOnSurfaceVariant" android:text="@string/titan_ui_1131664c1acf" />
          </LinearLayout>
-         <com.google.android.material.slider.Slider ns0:id="@+id/sliderGridColumns" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:valueFrom="2" ns0:valueTo="5" ns0:stepSize="1" />
+         <com.google.android.material.slider.Slider android:id="@+id/sliderGridColumns" android:layout_width="match_parent" android:layout_height="wrap_content" android:valueFrom="2" android:valueTo="5" android:stepSize="1" />
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp">
-         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal">
-            <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_8527ab3f0491" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-            <TextView ns0:id="@+id/tvThumbnailQuality" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:text="80%" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp">
+         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_8527ab3f0491" android:textAppearance="?attr/textAppearanceBodyLarge" />
+            <TextView android:id="@+id/tvThumbnailQuality" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="?attr/colorOnSurfaceVariant" android:text="80%" />
          </LinearLayout>
-         <com.google.android.material.slider.Slider ns0:id="@+id/sliderThumbnailQuality" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:valueFrom="20" ns0:valueTo="100" ns0:stepSize="10" />
-         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:layout_marginTop="8dp">
-            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_4a1ebd013fd7" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_21b4ed563d3d" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
+         <com.google.android.material.slider.Slider android:id="@+id/sliderThumbnailQuality" android:layout_width="match_parent" android:layout_height="wrap_content" android:valueFrom="20" android:valueTo="100" android:stepSize="10" />
+         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="8dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+               <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_4a1ebd013fd7" android:textAppearance="?attr/textAppearanceBodyLarge" />
+               <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_21b4ed563d3d" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-            <TextView ns0:id="@+id/tvCurrentDensity" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:text="@string/titan_ui_9933bd8b1a21" ns0:layout_marginEnd="8dp" />
-            <com.google.android.material.button.MaterialButton ns0:id="@+id/btnDensity" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_cdcf273bf49a" />
+            <TextView android:id="@+id/tvCurrentDensity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="?attr/colorOnSurfaceVariant" android:text="@string/titan_ui_9933bd8b1a21" android:layout_marginEnd="8dp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnDensity" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_cdcf273bf49a" />
          </LinearLayout>
       </LinearLayout>
-      <com.google.android.material.divider.MaterialDivider ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="12dp" />
-      <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:paddingStart="20dp" ns0:paddingTop="20dp" ns0:paddingBottom="8dp" ns0:text="@string/titan_ui_454692d5e4af" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorPrimary" ns0:letterSpacing="0.1" />
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp" ns0:gravity="center_vertical">
-         <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_22125836569e" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchConfirmDelete" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:checked="true" />
+      <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingTop="20dp" android:paddingBottom="8dp" android:text="@string/titan_ui_454692d5e4af" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorPrimary" android:letterSpacing="0.1" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:gravity="center_vertical">
+         <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_22125836569e" android:textAppearance="?attr/textAppearanceBodyLarge" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchConfirmDelete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp" ns0:gravity="center_vertical">
-         <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_126ae9abb4eb" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchVibrate" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:checked="true" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:gravity="center_vertical">
+         <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_126ae9abb4eb" android:textAppearance="?attr/textAppearanceBodyLarge" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchVibrate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp" ns0:gravity="center_vertical">
-         <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_869b4092c981" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchDoubleTapBack" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:checked="true" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:gravity="center_vertical">
+         <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_869b4092c981" android:textAppearance="?attr/textAppearanceBodyLarge" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchDoubleTapBack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp" ns0:gravity="center_vertical">
-         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_52497c7b1e42" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_a97014e61080" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:gravity="center_vertical">
+         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_52497c7b1e42" android:textAppearance="?attr/textAppearanceBodyLarge" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_a97014e61080" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchKeepPasteBar" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchKeepPasteBar" android:layout_width="wrap_content" android:layout_height="wrap_content" />
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp" ns0:gravity="center_vertical">
-         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_3e9333bcf266" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_89ffde2f5a75" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:gravity="center_vertical">
+         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_3e9333bcf266" android:textAppearance="?attr/textAppearanceBodyLarge" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_89ffde2f5a75" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchKeepScreenOn" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchKeepScreenOn" android:layout_width="wrap_content" android:layout_height="wrap_content" />
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp" ns0:gravity="center_vertical">
-         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_139ff45ead3a" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_c20660924d29" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:gravity="center_vertical">
+         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_139ff45ead3a" android:textAppearance="?attr/textAppearanceBodyLarge" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_c20660924d29" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchShowFileInfo" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:checked="true" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchShowFileInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
       </LinearLayout>
-      <com.google.android.material.divider.MaterialDivider ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="12dp" />
-      <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:paddingStart="20dp" ns0:paddingTop="20dp" ns0:paddingBottom="8dp" ns0:text="@string/titan_ui_9fa5f1f385cb" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorPrimary" ns0:letterSpacing="0.1" />
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp" ns0:gravity="center_vertical">
-         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_a885cdd5d588" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_089204068bcc" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingTop="20dp" android:paddingBottom="8dp" android:text="@string/titan_ui_9fa5f1f385cb" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorPrimary" android:letterSpacing="0.1" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:gravity="center_vertical">
+         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_a885cdd5d588" android:textAppearance="?attr/textAppearanceBodyLarge" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_089204068bcc" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchAppLock" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchAppLock" android:layout_width="wrap_content" android:layout_height="wrap_content" />
       </LinearLayout>
-      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnSetVaultPin" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginStart="20dp" ns0:layout_marginEnd="20dp" ns0:layout_marginTop="4dp" ns0:layout_marginBottom="4dp" ns0:text="@string/titan_ui_1f324aef9b00" />
-      <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginStart="16dp" ns0:layout_marginEnd="16dp" ns0:layout_marginTop="12dp" ns0:layout_marginBottom="4dp" ns1:cardCornerRadius="12dp" ns1:cardElevation="0dp" ns1:strokeWidth="1dp" ns1:strokeColor="?attr/colorOutlineVariant">
-         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
-            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:layout_marginBottom="4dp">
-               <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_settings" ns0:layout_marginEnd="8dp" ns1:tint="?attr/colorPrimary" />
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_baaf51eb9b02" ns0:textAppearance="?attr/textAppearanceTitleSmall" ns0:textColor="?attr/colorOnSurface" />
+      <com.google.android.material.button.MaterialButton android:id="@+id/btnSetVaultPin" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="20dp" android:layout_marginEnd="20dp" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" android:text="@string/titan_ui_1f324aef9b00" />
+      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginTop="12dp" android:layout_marginBottom="4dp" app:cardCornerRadius="12dp" app:cardElevation="0dp" app:strokeWidth="1dp" app:strokeColor="?attr/colorOutlineVariant">
+         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+               <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_settings" android:layout_marginEnd="8dp" app:tint="?attr/colorPrimary" />
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_baaf51eb9b02" android:textAppearance="?attr/textAppearanceTitleSmall" android:textColor="?attr/colorOnSurface" />
             </LinearLayout>
-            <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_b4ee3b33b0ea" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:layout_marginBottom="12dp" />
-            <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_d63a8a283c13" ns0:textAppearance="?attr/textAppearanceLabelMedium" ns0:textColor="?attr/colorOnSurface" ns0:layout_marginBottom="4dp" />
-            <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="6dp" ns1:cardCornerRadius="8dp" ns1:cardElevation="0dp" ns1:cardBackgroundColor="?attr/colorSurfaceVariant">
-               <TextView ns0:id="@+id/tvDeviceKey" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:padding="12dp" ns0:text="@string/titan_ui_32a4621c7777" ns0:textAppearance="?attr/textAppearanceLabelMedium" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:fontFamily="monospace" ns0:letterSpacing="0.05" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_b4ee3b33b0ea" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" android:layout_marginBottom="12dp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_d63a8a283c13" android:textAppearance="?attr/textAppearanceLabelMedium" android:textColor="?attr/colorOnSurface" android:layout_marginBottom="4dp" />
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6dp" app:cardCornerRadius="8dp" app:cardElevation="0dp" app:cardBackgroundColor="?attr/colorSurfaceVariant">
+               <TextView android:id="@+id/tvDeviceKey" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp" android:text="@string/titan_ui_32a4621c7777" android:textAppearance="?attr/textAppearanceLabelMedium" android:textColor="?attr/colorOnSurfaceVariant" android:fontFamily="monospace" android:letterSpacing="0.05" />
             </com.google.android.material.card.MaterialCardView>
-            <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_316b9821b53d" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:layout_marginBottom="10dp" />
-            <TextView ns0:id="@+id/tvKeystoreAlias" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_66825914c20d" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:layout_marginBottom="10dp" />
-            <com.google.android.material.button.MaterialButton ns0:id="@+id/btnCopyDeviceKey" style="@style/Widget.Material3.Button.TonalButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_a82fcfcedd02" ns0:layout_gravity="end" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_316b9821b53d" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorOnSurfaceVariant" android:layout_marginBottom="10dp" />
+            <TextView android:id="@+id/tvKeystoreAlias" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_66825914c20d" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorOnSurfaceVariant" android:layout_marginBottom="10dp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnCopyDeviceKey" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_a82fcfcedd02" android:layout_gravity="end" />
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.divider.MaterialDivider ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="12dp" />
-      <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:paddingStart="20dp" ns0:paddingTop="20dp" ns0:paddingBottom="8dp" ns0:text="VAULT" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorPrimary" ns0:letterSpacing="0.1" />
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp" ns0:gravity="center_vertical">
-         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_70989d804112" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_9fefbad5c06b" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingTop="20dp" android:paddingBottom="8dp" android:text="VAULT" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorPrimary" android:letterSpacing="0.1" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:gravity="center_vertical">
+         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_70989d804112" android:textAppearance="?attr/textAppearanceBodyLarge" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_9fefbad5c06b" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchVaultDeleteOriginal" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:checked="true" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchVaultDeleteOriginal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp" ns0:gravity="center_vertical">
-         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_d859bdd8fb70" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_85cf089cbd79" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:gravity="center_vertical">
+         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_d859bdd8fb70" android:textAppearance="?attr/textAppearanceBodyLarge" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_85cf089cbd79" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchVaultRestoreOnExport" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:checked="true" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchVaultRestoreOnExport" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp" ns0:gravity="center_vertical">
-         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_6563791b23e8" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_53d6245eedea" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:gravity="center_vertical">
+         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_6563791b23e8" android:textAppearance="?attr/textAppearanceBodyLarge" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_53d6245eedea" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchVaultDeleteAfterExport" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:checked="true" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchVaultDeleteAfterExport" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
       </LinearLayout>
-      <com.google.android.material.divider.MaterialDivider ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="12dp" />
-      <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:paddingStart="20dp" ns0:paddingTop="20dp" ns0:paddingBottom="8dp" ns0:text="@string/titan_ui_544679b88d66" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorPrimary" ns0:letterSpacing="0.1" />
-      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnClearRecent" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginStart="20dp" ns0:layout_marginEnd="20dp" ns0:layout_marginTop="4dp" ns0:text="@string/titan_ui_4285390f03e6" />
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingStart="20dp" ns0:paddingEnd="16dp" ns0:paddingTop="12dp">
-         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_659f43d3d680" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurface" />
-            <TextView ns0:id="@+id/tvTrashAutoClean" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_906ac2a0b6b3" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingTop="20dp" android:paddingBottom="8dp" android:text="@string/titan_ui_544679b88d66" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorPrimary" android:letterSpacing="0.1" />
+      <com.google.android.material.button.MaterialButton android:id="@+id/btnClearRecent" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="20dp" android:layout_marginEnd="20dp" android:layout_marginTop="4dp" android:text="@string/titan_ui_4285390f03e6" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="20dp" android:paddingEnd="16dp" android:paddingTop="12dp">
+         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_659f43d3d680" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurface" />
+            <TextView android:id="@+id/tvTrashAutoClean" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_906ac2a0b6b3" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
-         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnTrashAutoClean" style="@style/Widget.Material3.Button.TextButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_cdcf273bf49a" />
+         <com.google.android.material.button.MaterialButton android:id="@+id/btnTrashAutoClean" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_cdcf273bf49a" />
       </LinearLayout>
-      <com.google.android.material.divider.MaterialDivider ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="12dp" />
-      <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:paddingStart="20dp" ns0:paddingTop="20dp" ns0:paddingBottom="8dp" ns0:text="@string/titan_ui_3dfd08127d37" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorPrimary" ns0:letterSpacing="0.1" />
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="48dp" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingStart="20dp" ns0:paddingEnd="16dp">
-         <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_4c8ebffb807f" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurface" />
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchRememberLastPath" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:checked="true" />
+      <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingTop="20dp" android:paddingBottom="8dp" android:text="@string/titan_ui_3dfd08127d37" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorPrimary" android:letterSpacing="0.1" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="20dp" android:paddingEnd="16dp">
+         <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_4c8ebffb807f" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurface" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchRememberLastPath" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="48dp" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingStart="20dp" ns0:paddingEnd="16dp">
-         <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_831363853a50" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurface" />
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchShowThumbnails" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:checked="true" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="20dp" android:paddingEnd="16dp">
+         <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_831363853a50" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurface" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchShowThumbnails" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingStart="20dp" ns0:paddingEnd="16dp" ns0:paddingTop="4dp" ns0:paddingBottom="4dp">
-         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_133910a84514" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurface" />
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_43ea4b12b6ae" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="20dp" android:paddingEnd="16dp" android:paddingTop="4dp" android:paddingBottom="4dp">
+         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_133910a84514" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurface" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_43ea4b12b6ae" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
-         <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchShowFileTypeIcons" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:checked="true" />
+         <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchShowFileTypeIcons" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
       </LinearLayout>
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingStart="20dp" ns0:paddingEnd="16dp" ns0:paddingTop="4dp" ns0:paddingBottom="4dp">
-         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_5fcd9e38737e" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurface" />
-            <TextView ns0:id="@+id/tvDateFormat" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_114617d1e046" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="20dp" android:paddingEnd="16dp" android:paddingTop="4dp" android:paddingBottom="4dp">
+         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_5fcd9e38737e" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurface" />
+            <TextView android:id="@+id/tvDateFormat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_114617d1e046" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" />
          </LinearLayout>
-         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnDateFormat" style="@style/Widget.Material3.Button.TextButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_cdcf273bf49a" />
+         <com.google.android.material.button.MaterialButton android:id="@+id/btnDateFormat" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_cdcf273bf49a" />
       </LinearLayout>
-      <com.google.android.material.divider.MaterialDivider ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="20dp" />
-      <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:paddingStart="20dp" ns0:paddingTop="20dp" ns0:paddingBottom="8dp" ns0:text="@string/titan_ui_9003116fd8a8" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorPrimary" ns0:letterSpacing="0.1" />
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingBottom="8dp">
-         <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_002f5e2f6219" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurface" ns0:layout_marginBottom="4dp" />
-         <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_dbb36e92a2fb" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:layout_marginBottom="12dp" />
-         <com.google.android.material.textfield.TextInputLayout ns0:id="@+id/tilSettingsUnlockCode" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="XXXX-XXXX-XXXX-XXXX" ns0:layout_marginBottom="8dp">
-            <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etSettingsUnlockCode" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="textCapCharacters|textNoSuggestions" ns0:maxLength="19" ns0:fontFamily="monospace" ns0:letterSpacing="0.08" />
+      <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingTop="20dp" android:paddingBottom="8dp" android:text="@string/titan_ui_9003116fd8a8" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorPrimary" android:letterSpacing="0.1" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingBottom="8dp">
+         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_002f5e2f6219" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurface" android:layout_marginBottom="4dp" />
+         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_dbb36e92a2fb" android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant" android:layout_marginBottom="12dp" />
+         <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilSettingsUnlockCode" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="XXXX-XXXX-XXXX-XXXX" android:layout_marginBottom="8dp">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etSettingsUnlockCode" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapCharacters|textNoSuggestions" android:maxLength="19" android:fontFamily="monospace" android:letterSpacing="0.08" />
          </com.google.android.material.textfield.TextInputLayout>
-         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical">
-            <com.google.android.material.button.MaterialButton ns0:id="@+id/btnSettingsApplyUnlock" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_17144987bae5" />
-            <TextView ns0:id="@+id/tvSettingsUnlockStatus" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="12dp" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:text="" />
+         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnSettingsApplyUnlock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_17144987bae5" />
+            <TextView android:id="@+id/tvSettingsUnlockStatus" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorOnSurfaceVariant" android:text="" />
          </LinearLayout>
       </LinearLayout>
-      <com.google.android.material.divider.MaterialDivider ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="20dp" />
-      <TextView ns0:id="@+id/tvVersion" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:paddingStart="20dp" ns0:paddingTop="20dp" ns0:paddingBottom="4dp" ns0:gravity="center" ns0:text="@string/titan_ui_2bac0ca257fb" ns0:textAppearance="?attr/textAppearanceLabelMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-      <TextView ns0:id="@+id/tvCopyright" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:paddingStart="20dp" ns0:paddingEnd="20dp" ns0:paddingBottom="20dp" ns0:gravity="center" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns2:text="© R.N.K 9G5AR RadioZport" />
+      <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" />
+      <TextView android:id="@+id/tvVersion" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingTop="20dp" android:paddingBottom="4dp" android:gravity="center" android:text="@string/titan_ui_2bac0ca257fb" android:textAppearance="?attr/textAppearanceLabelMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+      <TextView android:id="@+id/tvCopyright" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingBottom="20dp" android:gravity="center" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorOnSurfaceVariant" tools:text="© R.N.K 9G5AR RadioZport" />
    </LinearLayout>
 </androidx.core.widget.NestedScrollView>

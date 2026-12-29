@@ -1,101 +1,101 @@
 <?xml version='1.0' encoding='utf-8'?>
-<androidx.core.widget.NestedScrollView xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" xmlns:ns2="http://schemas.android.com/tools" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="?attr/colorSurface">
-   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp" ns0:paddingBottom="80dp">
-      <com.google.android.material.progressindicator.CircularProgressIndicator ns0:id="@+id/progressBar" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_gravity="center" ns0:indeterminate="true" ns0:visibility="gone" />
-      <TextView ns0:id="@+id/tvError" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:padding="16dp" ns0:textColor="?attr/colorError" ns0:visibility="gone" />
-      <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns1:cardCornerRadius="16dp">
-         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical">
-            <ImageView ns0:id="@+id/ivArtwork" ns0:layout_width="match_parent" ns0:layout_height="200dp" ns0:scaleType="centerCrop" ns0:visibility="gone" ns2:src="@drawable/ic_file_audio" ns2:visibility="visible" />
-            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:padding="20dp" ns0:gravity="center_vertical">
-               <ImageView ns0:id="@+id/ivIcon" ns0:layout_width="56dp" ns0:layout_height="56dp" ns0:background="@drawable/bg_icon_rounded" ns0:padding="10dp" ns0:scaleType="centerInside" ns2:src="@drawable/ic_file_audio" />
-               <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
-                  <TextView ns0:id="@+id/tvTitle" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceTitleLarge" ns0:ellipsize="end" ns0:maxLines="2" ns2:text="Track Title" />
-                  <TextView ns0:id="@+id/tvArtist" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="2dp" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:visibility="gone" ns2:text="Artist Name" ns2:visibility="visible" />
-                  <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="8dp" ns0:orientation="horizontal">
-                     <com.google.android.material.chip.Chip ns0:id="@+id/chipFormat" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginEnd="6dp" ns2:text="MP3" />
-                     <com.google.android.material.chip.Chip ns0:id="@+id/chipDuration" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns2:text="3:42" />
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:background="?attr/colorSurface">
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:paddingBottom="80dp">
+      <com.google.android.material.progressindicator.CircularProgressIndicator android:id="@+id/progressBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:indeterminate="true" android:visibility="gone" />
+      <TextView android:id="@+id/tvError" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp" android:textColor="?attr/colorError" android:visibility="gone" />
+      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" app:cardCornerRadius="16dp">
+         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <ImageView android:id="@+id/ivArtwork" android:layout_width="match_parent" android:layout_height="200dp" android:scaleType="centerCrop" android:visibility="gone" tools:src="@drawable/ic_file_audio" tools:visibility="visible" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="20dp" android:gravity="center_vertical">
+               <ImageView android:id="@+id/ivIcon" android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/bg_icon_rounded" android:padding="10dp" android:scaleType="centerInside" tools:src="@drawable/ic_file_audio" />
+               <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
+                  <TextView android:id="@+id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceTitleLarge" android:ellipsize="end" android:maxLines="2" tools:text="Track Title" />
+                  <TextView android:id="@+id/tvArtist" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" android:visibility="gone" tools:text="Artist Name" tools:visibility="visible" />
+                  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                     <com.google.android.material.chip.Chip android:id="@+id/chipFormat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="6dp" tools:text="MP3" />
+                     <com.google.android.material.chip.Chip android:id="@+id/chipDuration" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="3:42" />
                   </LinearLayout>
                </LinearLayout>
             </LinearLayout>
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardTags" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns1:cardCornerRadius="16dp">
-         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_6678e560ecb3" ns0:textAppearance="?attr/textAppearanceTitleSmall" ns0:layout_marginBottom="12dp" />
-            <LinearLayout ns0:id="@+id/rowAlbum" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_00278a13d4ed" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvAlbum" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:gravity="end" ns0:maxWidth="220dp" ns0:ellipsize="end" ns0:maxLines="1" ns2:text="Album Name" />
+      <com.google.android.material.card.MaterialCardView android:id="@+id/cardTags" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" app:cardCornerRadius="16dp">
+         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_6678e560ecb3" android:textAppearance="?attr/textAppearanceTitleSmall" android:layout_marginBottom="12dp" />
+            <LinearLayout android:id="@+id/rowAlbum" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_00278a13d4ed" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvAlbum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" android:gravity="end" android:maxWidth="220dp" android:ellipsize="end" android:maxLines="1" tools:text="Album Name" />
             </LinearLayout>
-            <LinearLayout ns0:id="@+id/rowAlbumArtist" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_5bf2ecc5feb3" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvAlbumArtist" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:gravity="end" ns0:maxWidth="220dp" ns0:ellipsize="end" ns0:maxLines="1" ns2:text="Various Artists" />
+            <LinearLayout android:id="@+id/rowAlbumArtist" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_5bf2ecc5feb3" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvAlbumArtist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" android:gravity="end" android:maxWidth="220dp" android:ellipsize="end" android:maxLines="1" tools:text="Various Artists" />
             </LinearLayout>
-            <LinearLayout ns0:id="@+id/rowGenre" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_568d38399450" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvGenre" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns2:text="Rock" />
+            <LinearLayout android:id="@+id/rowGenre" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_568d38399450" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvGenre" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" tools:text="Rock" />
             </LinearLayout>
-            <LinearLayout ns0:id="@+id/rowYear" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_efbafa7ae1b9" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvYear" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns2:text="2024" />
+            <LinearLayout android:id="@+id/rowYear" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_efbafa7ae1b9" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvYear" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" tools:text="2024" />
             </LinearLayout>
-            <LinearLayout ns0:id="@+id/rowTrack" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_42582a818162" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvTrack" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns2:text="5 / 12" />
+            <LinearLayout android:id="@+id/rowTrack" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_42582a818162" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvTrack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" tools:text="5 / 12" />
             </LinearLayout>
-            <LinearLayout ns0:id="@+id/rowComposer" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_7a5b459b176e" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvComposer" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:gravity="end" ns0:maxWidth="220dp" ns0:ellipsize="end" ns0:maxLines="1" ns2:text="Composer Name" />
-            </LinearLayout>
-         </LinearLayout>
-      </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns1:cardCornerRadius="16dp">
-         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
-            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_ae3f5bf4ccec" ns0:textAppearance="?attr/textAppearanceTitleSmall" ns0:layout_marginBottom="12dp" />
-            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_cc8ecd957d7c" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvMimeType" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:fontFamily="monospace" ns2:text="audio/flac" />
-            </LinearLayout>
-            <LinearLayout ns0:id="@+id/rowBitrate" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_4873d84af81a" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvBitrate" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns2:text="320 kbps" />
-            </LinearLayout>
-            <LinearLayout ns0:id="@+id/rowSampleRate" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_b6337a001faa" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvSampleRate" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns2:text="44100 Hz" />
-            </LinearLayout>
-            <LinearLayout ns0:id="@+id/rowBitsPerSample" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_4d77f090d190" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvBitsPerSample" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns2:text="24-bit" />
-            </LinearLayout>
-            <LinearLayout ns0:id="@+id/rowResolution" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_c9e35a0a9dc4" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvResolution" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns2:text="1920 × 1080" />
-            </LinearLayout>
-            <LinearLayout ns0:id="@+id/rowFrameRate" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_f669cba1f1aa" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvFrameRate" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns2:text="30 fps" />
-            </LinearLayout>
-            <LinearLayout ns0:id="@+id/rowRotation" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_c23a6f9eb079" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvRotation" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns2:text="0°" />
-            </LinearLayout>
-            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_093b24aae4fd" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvDuration" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns2:text="3:42" />
-            </LinearLayout>
-            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_a0862195e16b" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvFileSize" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns2:text="8.4 MB" />
-            </LinearLayout>
-            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal">
-               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_e3a52d66525a" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
-               <TextView ns0:id="@+id/tvFileName" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:maxWidth="220dp" ns0:ellipsize="middle" ns0:maxLines="1" ns2:text="track01.flac" />
+            <LinearLayout android:id="@+id/rowComposer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_7a5b459b176e" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvComposer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" android:gravity="end" android:maxWidth="220dp" android:ellipsize="end" android:maxLines="1" tools:text="Composer Name" />
             </LinearLayout>
          </LinearLayout>
       </com.google.android.material.card.MaterialCardView>
-      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnPlay" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="8dp" ns0:text="@string/titan_ui_ad65a87af259" />
-      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnShare" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_eea1b876475b" />
-      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnEditTags" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="8dp" ns0:text="@string/titan_ui_99bad669af55" ns0:visibility="gone" />
-      <FrameLayout ns0:id="@+id/playerContainer" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="8dp" ns0:visibility="gone" />
+      <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" app:cardCornerRadius="16dp">
+         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_ae3f5bf4ccec" android:textAppearance="?attr/textAppearanceTitleSmall" android:layout_marginBottom="12dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_cc8ecd957d7c" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvMimeType" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" android:fontFamily="monospace" tools:text="audio/flac" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/rowBitrate" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_4873d84af81a" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvBitrate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" tools:text="320 kbps" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/rowSampleRate" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_b6337a001faa" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvSampleRate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" tools:text="44100 Hz" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/rowBitsPerSample" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_4d77f090d190" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvBitsPerSample" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" tools:text="24-bit" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/rowResolution" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_c9e35a0a9dc4" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvResolution" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" tools:text="1920 × 1080" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/rowFrameRate" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_f669cba1f1aa" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvFrameRate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" tools:text="30 fps" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/rowRotation" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_c23a6f9eb079" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvRotation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" tools:text="0°" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_093b24aae4fd" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvDuration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" tools:text="3:42" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_a0862195e16b" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvFileSize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" tools:text="8.4 MB" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+               <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_e3a52d66525a" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView android:id="@+id/tvFileName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" android:maxWidth="220dp" android:ellipsize="middle" android:maxLines="1" tools:text="track01.flac" />
+            </LinearLayout>
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.button.MaterialButton android:id="@+id/btnPlay" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:text="@string/titan_ui_ad65a87af259" />
+      <com.google.android.material.button.MaterialButton android:id="@+id/btnShare" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_eea1b876475b" />
+      <com.google.android.material.button.MaterialButton android:id="@+id/btnEditTags" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/titan_ui_99bad669af55" android:visibility="gone" />
+      <FrameLayout android:id="@+id/playerContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:visibility="gone" />
    </LinearLayout>
 </androidx.core.widget.NestedScrollView>

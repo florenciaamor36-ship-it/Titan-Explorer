@@ -1,28 +1,28 @@
 <?xml version='1.0' encoding='utf-8'?>
-<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:orientation="vertical" ns0:padding="16dp">
-   <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardStatus" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardCornerRadius="12dp" ns1:cardElevation="2dp" ns0:layout_marginBottom="16dp">
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
-         <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_c226b5e771a0" ns0:textAppearance="?attr/textAppearanceTitleMedium" ns0:layout_marginBottom="4dp" />
-         <TextView ns0:id="@+id/tvServerAddress" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_5c6c4868765d" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textIsSelectable="true" ns0:layout_marginBottom="12dp" />
-         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical">
-            <com.google.android.material.textfield.TextInputLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:hint="@string/titan_ui_b71ffd47cf7d" ns0:layout_marginEnd="12dp" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense">
-               <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etPort" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="2121" ns0:inputType="number" />
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
+   <com.google.android.material.card.MaterialCardView android:id="@+id/cardStatus" android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="12dp" app:cardElevation="2dp" android:layout_marginBottom="16dp">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+         <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_c226b5e771a0" android:textAppearance="?attr/textAppearanceTitleMedium" android:layout_marginBottom="4dp" />
+         <TextView android:id="@+id/tvServerAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/titan_ui_5c6c4868765d" android:textAppearance="?attr/textAppearanceBodyMedium" android:textIsSelectable="true" android:layout_marginBottom="12dp" />
+         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <com.google.android.material.textfield.TextInputLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="@string/titan_ui_b71ffd47cf7d" android:layout_marginEnd="12dp" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense">
+               <com.google.android.material.textfield.TextInputEditText android:id="@+id/etPort" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="2121" android:inputType="number" />
             </com.google.android.material.textfield.TextInputLayout>
-            <com.google.android.material.button.MaterialButton ns0:id="@+id/btnToggleServer" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_8e6b8f370bcd" />
-            <com.google.android.material.button.MaterialButton ns0:id="@+id/btnShowQr" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginStart="8dp" ns0:text="QR" ns0:enabled="false" ns0:contentDescription="@string/titan_ui_32b50cdf1d4f" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnToggleServer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_8e6b8f370bcd" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnShowQr" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="QR" android:enabled="false" android:contentDescription="@string/titan_ui_32b50cdf1d4f" />
          </LinearLayout>
       </LinearLayout>
    </com.google.android.material.card.MaterialCardView>
-   <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardCornerRadius="8dp" ns0:layout_marginBottom="12dp" ns1:cardBackgroundColor="?attr/colorSurfaceVariant">
-      <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:padding="12dp" ns0:text="@string/titan_ui_3889f4648164" ns0:textAppearance="?attr/textAppearanceBodySmall" />
+   <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="8dp" android:layout_marginBottom="12dp" app:cardBackgroundColor="?attr/colorSurfaceVariant">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp" android:text="@string/titan_ui_3889f4648164" android:textAppearance="?attr/textAppearanceBodySmall" />
    </com.google.android.material.card.MaterialCardView>
-   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1" ns0:orientation="vertical">
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:layout_marginBottom="4dp">
-         <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_9ef9c8ec3a34" ns0:textAppearance="?attr/textAppearanceLabelMedium" />
-         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnClearLog" style="@style/Widget.Material3.Button.TextButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_c9b856d1cbab" />
+   <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+         <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/titan_ui_9ef9c8ec3a34" android:textAppearance="?attr/textAppearanceLabelMedium" />
+         <com.google.android.material.button.MaterialButton android:id="@+id/btnClearLog" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_c9b856d1cbab" />
       </LinearLayout>
-      <ScrollView ns0:id="@+id/scrollLog" ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1" ns0:background="?attr/colorSurfaceVariant" ns0:padding="8dp">
-         <TextView ns0:id="@+id/tvLog" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:fontFamily="monospace" ns0:text="" />
+      <ScrollView android:id="@+id/scrollLog" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:background="?attr/colorSurfaceVariant" android:padding="8dp">
+         <TextView android:id="@+id/tvLog" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodySmall" android:fontFamily="monospace" android:text="" />
       </ScrollView>
    </LinearLayout>
 </LinearLayout>

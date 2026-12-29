@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
-<menu xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto">
-   <item ns0:id="@+id/action_copy" ns0:icon="@drawable/ic_content_copy" ns0:title="@string/titan_ui_c100b0b1963b" ns1:showAsAction="ifRoom" />
-   <item ns0:id="@+id/action_cut" ns0:icon="@drawable/ic_content_cut" ns0:title="@string/titan_ui_bdb21a393707" ns1:showAsAction="ifRoom" />
-   <item ns0:id="@+id/action_delete" ns0:icon="@drawable/ic_delete" ns0:title="@string/titan_ui_d68e0fc27ca6" ns1:showAsAction="ifRoom" />
-   <item ns0:id="@+id/action_select_all" ns0:title="@string/titan_ui_817949839a5d" ns1:showAsAction="never" />
-   <item ns0:id="@+id/action_share" ns0:title="@string/titan_ui_3775a4a16528" ns1:showAsAction="never" />
-   <item ns0:id="@+id/action_wifi_direct_send" ns0:title="@string/titan_ui_9dbc1eeea193" ns1:showAsAction="never" />
-   <item ns0:id="@+id/action_compress" ns0:title="@string/titan_ui_e092cb27e18d" ns1:showAsAction="never" />
-   <item ns0:id="@+id/action_compress_encrypted" ns0:title="@string/titan_ui_cfd961cd45d7" ns1:showAsAction="never" />
-   <item ns0:id="@+id/action_batch_rename" ns0:title="@string/titan_ui_ed7dc9a5f002" ns1:showAsAction="never" />
-   <item ns0:id="@+id/action_shred" ns0:title="@string/titan_ui_58aedf1770f5" ns1:showAsAction="never" />
-   <item ns0:id="@+id/action_delete_permanently" ns0:title="@string/titan_ui_564ccfd69074" ns1:showAsAction="never" />
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+   <item android:id="@+id/action_copy" android:icon="@drawable/ic_content_copy" android:title="@string/titan_ui_c100b0b1963b" app:showAsAction="ifRoom" />
+   <item android:id="@+id/action_cut" android:icon="@drawable/ic_content_cut" android:title="@string/titan_ui_bdb21a393707" app:showAsAction="ifRoom" />
+   <item android:id="@+id/action_delete" android:icon="@drawable/ic_delete" android:title="@string/titan_ui_d68e0fc27ca6" app:showAsAction="ifRoom" />
+   <item android:id="@+id/action_select_all" android:title="@string/titan_ui_817949839a5d" app:showAsAction="never" />
+   <item android:id="@+id/action_share" android:title="@string/titan_ui_3775a4a16528" app:showAsAction="never" />
+   <item android:id="@+id/action_wifi_direct_send" android:title="@string/titan_ui_9dbc1eeea193" app:showAsAction="never" />
+   <item android:id="@+id/action_compress" android:title="@string/titan_ui_e092cb27e18d" app:showAsAction="never" />
+   <item android:id="@+id/action_compress_encrypted" android:title="@string/titan_ui_cfd961cd45d7" app:showAsAction="never" />
+   <item android:id="@+id/action_batch_rename" android:title="@string/titan_ui_ed7dc9a5f002" app:showAsAction="never" />
+   <item android:id="@+id/action_shred" android:title="@string/titan_ui_58aedf1770f5" app:showAsAction="never" />
+   <item android:id="@+id/action_delete_permanently" android:title="@string/titan_ui_564ccfd69074" app:showAsAction="never" />
 </menu>

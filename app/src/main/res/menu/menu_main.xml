@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
-<menu xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto">
-   <item ns0:id="@+id/action_view_toggle" ns0:icon="@drawable/ic_view_list" ns0:title="@string/titan_ui_c7c9dc564e4c" ns1:showAsAction="ifRoom" />
-   <item ns0:id="@+id/action_sort" ns0:icon="@drawable/ic_sort" ns0:title="@string/titan_ui_d7b7985cb9c6" ns1:showAsAction="ifRoom" />
-   <item ns0:id="@+id/action_search" ns0:icon="@drawable/ic_search" ns0:title="@string/titan_ui_5f2520f74d4d" ns1:showAsAction="ifRoom" />
-   <item ns0:id="@+id/action_more" ns0:icon="@drawable/ic_more_vert" ns0:title="@string/titan_ui_41dda824779f" ns1:showAsAction="always">
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+   <item android:id="@+id/action_view_toggle" android:icon="@drawable/ic_view_list" android:title="@string/titan_ui_c7c9dc564e4c" app:showAsAction="ifRoom" />
+   <item android:id="@+id/action_sort" android:icon="@drawable/ic_sort" android:title="@string/titan_ui_d7b7985cb9c6" app:showAsAction="ifRoom" />
+   <item android:id="@+id/action_search" android:icon="@drawable/ic_search" android:title="@string/titan_ui_5f2520f74d4d" app:showAsAction="ifRoom" />
+   <item android:id="@+id/action_more" android:icon="@drawable/ic_more_vert" android:title="@string/titan_ui_41dda824779f" app:showAsAction="always">
       <menu>
-         <item ns0:id="@+id/action_show_hidden" ns0:title="@string/titan_ui_85fb7ea45afd" ns0:checkable="true" />
-         <item ns0:id="@+id/action_select_all" ns0:title="@string/titan_ui_0429c688bf28" />
-         <item ns0:id="@+id/action_paste" ns0:title="@string/titan_ui_89a921f7332b" />
-         <item ns0:id="@+id/action_new_folder" ns0:title="@string/titan_ui_4d30a61dde01" />
-         <item ns0:id="@+id/action_settings" ns0:title="@string/titan_ui_a6f68b9abf91" />
+         <item android:id="@+id/action_show_hidden" android:title="@string/titan_ui_85fb7ea45afd" android:checkable="true" />
+         <item android:id="@+id/action_select_all" android:title="@string/titan_ui_0429c688bf28" />
+         <item android:id="@+id/action_paste" android:title="@string/titan_ui_89a921f7332b" />
+         <item android:id="@+id/action_new_folder" android:title="@string/titan_ui_4d30a61dde01" />
+         <item android:id="@+id/action_settings" android:title="@string/titan_ui_a6f68b9abf91" />
       </menu>
    </item>
 </menu>

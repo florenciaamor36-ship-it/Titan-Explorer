@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='utf-8'?>
-<FrameLayout xmlns:ns0="http://schemas.android.com/apk/res/android" ns0:id="@+id/fsRoot" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="#000000">
-   <SurfaceView ns0:id="@+id/fsSurfaceView" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:layout_gravity="center" />
-   <FrameLayout ns0:id="@+id/fsControlsOverlay" ns0:layout_width="match_parent" ns0:layout_height="match_parent">
-      <LinearLayout ns0:id="@+id/fsTopBar" ns0:layout_width="match_parent" ns0:layout_height="64dp" ns0:layout_gravity="top" ns0:background="@drawable/bg_fs_controls_top" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingStart="8dp" ns0:paddingEnd="4dp">
-         <ImageButton ns0:id="@+id/fsBtnExitFullscreen" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:src="@drawable/ic_fullscreen_exit" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:contentDescription="@string/titan_ui_475e1c550f2c" />
-         <TextView ns0:id="@+id/fsTvTitle" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:paddingStart="8dp" ns0:paddingEnd="8dp" ns0:singleLine="true" ns0:ellipsize="marquee" ns0:textColor="#FFFFFF" ns0:textSize="14sp" ns0:textStyle="bold" />
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/fsRoot" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#000000">
+   <SurfaceView android:id="@+id/fsSurfaceView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_gravity="center" />
+   <FrameLayout android:id="@+id/fsControlsOverlay" android:layout_width="match_parent" android:layout_height="match_parent">
+      <LinearLayout android:id="@+id/fsTopBar" android:layout_width="match_parent" android:layout_height="64dp" android:layout_gravity="top" android:background="@drawable/bg_fs_controls_top" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="8dp" android:paddingEnd="4dp">
+         <ImageButton android:id="@+id/fsBtnExitFullscreen" android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_fullscreen_exit" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/titan_ui_475e1c550f2c" />
+         <TextView android:id="@+id/fsTvTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:paddingStart="8dp" android:paddingEnd="8dp" android:singleLine="true" android:ellipsize="marquee" android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold" />
       </LinearLayout>
-      <LinearLayout ns0:id="@+id/fsBottomBar" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_gravity="bottom" ns0:background="@drawable/bg_fs_controls_bottom" ns0:orientation="vertical" ns0:paddingStart="8dp" ns0:paddingEnd="8dp" ns0:paddingTop="16dp" ns0:paddingBottom="12dp">
-         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical">
-            <TextView ns0:id="@+id/fsTvCurrentTime" ns0:layout_width="44dp" ns0:layout_height="wrap_content" ns0:text="0:00" ns0:textColor="#FFFFFF" ns0:textSize="12sp" ns0:gravity="end" />
-            <SeekBar ns0:id="@+id/fsSeekBar" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="8dp" ns0:layout_marginEnd="8dp" />
-            <TextView ns0:id="@+id/fsTvTotalTime" ns0:layout_width="44dp" ns0:layout_height="wrap_content" ns0:text="0:00" ns0:textColor="#FFFFFF" ns0:textSize="12sp" />
+      <LinearLayout android:id="@+id/fsBottomBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:background="@drawable/bg_fs_controls_bottom" android:orientation="vertical" android:paddingStart="8dp" android:paddingEnd="8dp" android:paddingTop="16dp" android:paddingBottom="12dp">
+         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView android:id="@+id/fsTvCurrentTime" android:layout_width="44dp" android:layout_height="wrap_content" android:text="0:00" android:textColor="#FFFFFF" android:textSize="12sp" android:gravity="end" />
+            <SeekBar android:id="@+id/fsSeekBar" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp" android:layout_marginEnd="8dp" />
+            <TextView android:id="@+id/fsTvTotalTime" android:layout_width="44dp" android:layout_height="wrap_content" android:text="0:00" android:textColor="#FFFFFF" android:textSize="12sp" />
          </LinearLayout>
-         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center" ns0:paddingTop="4dp">
-            <ImageButton ns0:id="@+id/fsBtnPrevious" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:src="@android:drawable/ic_media_previous" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:contentDescription="@string/titan_ui_a98e962f24d1" />
-            <ImageButton ns0:id="@+id/fsBtnRewind" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:src="@android:drawable/ic_media_rew" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:contentDescription="@string/titan_ui_23c13f63e40b" />
-            <ImageButton ns0:id="@+id/fsBtnPlay" ns0:layout_width="64dp" ns0:layout_height="64dp" ns0:src="@android:drawable/ic_media_play" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:contentDescription="@string/titan_ui_9cf217b387b0" />
-            <ImageButton ns0:id="@+id/fsBtnFastForward" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:src="@android:drawable/ic_media_ff" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:contentDescription="@string/titan_ui_8a25800f6025" />
-            <ImageButton ns0:id="@+id/fsBtnNext" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:src="@android:drawable/ic_media_next" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:contentDescription="@string/titan_ui_98ce9c1a3463" />
+         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:paddingTop="4dp">
+            <ImageButton android:id="@+id/fsBtnPrevious" android:layout_width="48dp" android:layout_height="48dp" android:src="@android:drawable/ic_media_previous" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/titan_ui_a98e962f24d1" />
+            <ImageButton android:id="@+id/fsBtnRewind" android:layout_width="48dp" android:layout_height="48dp" android:src="@android:drawable/ic_media_rew" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/titan_ui_23c13f63e40b" />
+            <ImageButton android:id="@+id/fsBtnPlay" android:layout_width="64dp" android:layout_height="64dp" android:src="@android:drawable/ic_media_play" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/titan_ui_9cf217b387b0" />
+            <ImageButton android:id="@+id/fsBtnFastForward" android:layout_width="48dp" android:layout_height="48dp" android:src="@android:drawable/ic_media_ff" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/titan_ui_8a25800f6025" />
+            <ImageButton android:id="@+id/fsBtnNext" android:layout_width="48dp" android:layout_height="48dp" android:src="@android:drawable/ic_media_next" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/titan_ui_98ce9c1a3463" />
          </LinearLayout>
       </LinearLayout>
    </FrameLayout>

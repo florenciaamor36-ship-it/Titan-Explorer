@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="24dp">
-   <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_d58829669beb" ns0:textAppearance="?attr/textAppearanceHeadlineSmall" ns0:layout_marginBottom="8dp" />
-   <TextView ns0:id="@+id/tvItemCount" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:layout_marginBottom="16dp" ns0:text="@string/titan_ui_af4e5030a44a" />
-   <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_bf0a6d3fdd48" ns0:layout_marginBottom="24dp">
-      <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etArchiveName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:imeOptions="actionDone" ns0:inputType="text" ns0:maxLines="1" />
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+   <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_d58829669beb" android:textAppearance="?attr/textAppearanceHeadlineSmall" android:layout_marginBottom="8dp" />
+   <TextView android:id="@+id/tvItemCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" android:layout_marginBottom="16dp" android:text="@string/titan_ui_af4e5030a44a" />
+   <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/titan_ui_bf0a6d3fdd48" android:layout_marginBottom="24dp">
+      <com.google.android.material.textfield.TextInputEditText android:id="@+id/etArchiveName" android:layout_width="match_parent" android:layout_height="wrap_content" android:imeOptions="actionDone" android:inputType="text" android:maxLines="1" />
    </com.google.android.material.textfield.TextInputLayout>
-   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="end">
-      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnCancel" style="@style/Widget.Material3.Button.TextButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginEnd="8dp" ns0:text="@string/titan_ui_744bc74a6bbd" />
-      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnCompress" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_679588b9a1a9" />
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="end">
+      <com.google.android.material.button.MaterialButton android:id="@+id/btnCancel" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8dp" android:text="@string/titan_ui_744bc74a6bbd" />
+      <com.google.android.material.button.MaterialButton android:id="@+id/btnCompress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titan_ui_679588b9a1a9" />
    </LinearLayout>
 </LinearLayout>

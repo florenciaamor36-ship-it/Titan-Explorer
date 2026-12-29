@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
-<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="?attr/colorSurface">
-   <LinearLayout ns0:id="@+id/layoutConnections" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:orientation="vertical">
-      <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:padding="16dp" ns0:text="@string/titan_ui_972391d46ad8" ns0:textAppearance="?attr/textAppearanceHeadlineSmall" />
-      <androidx.recyclerview.widget.RecyclerView ns0:id="@+id/rvConnections" ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1" ns0:clipToPadding="false" ns0:paddingBottom="80dp" />
-      <TextView ns0:id="@+id/tvConnectionsEmpty" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:gravity="center" ns0:padding="40dp" ns0:text="@string/titan_ui_d05763e35d39" ns0:textAlignment="center" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:visibility="gone" />
-      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnOpenCloud" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_margin="16dp" ns0:text="@string/titan_ui_a3cc1e06b015" ns1:icon="@drawable/ic_download" />
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="?attr/colorSurface">
+   <LinearLayout android:id="@+id/layoutConnections" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp" android:text="@string/titan_ui_972391d46ad8" android:textAppearance="?attr/textAppearanceHeadlineSmall" />
+      <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvConnections" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="80dp" />
+      <TextView android:id="@+id/tvConnectionsEmpty" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="40dp" android:text="@string/titan_ui_d05763e35d39" android:textAlignment="center" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" android:visibility="gone" />
+      <com.google.android.material.button.MaterialButton android:id="@+id/btnOpenCloud" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16dp" android:text="@string/titan_ui_a3cc1e06b015" app:icon="@drawable/ic_download" />
    </LinearLayout>
-   <LinearLayout ns0:id="@+id/layoutRemoteBrowser" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:orientation="vertical" ns0:visibility="gone">
-      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:padding="12dp" ns0:gravity="center_vertical" ns0:background="?attr/colorSurfaceVariant">
-         <TextView ns0:id="@+id/tvRemoteHost" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:textAppearance="?attr/textAppearanceTitleSmall" />
-         <TextView ns0:id="@+id/tvRemotePath" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:ellipsize="start" ns0:maxLines="1" />
+   <LinearLayout android:id="@+id/layoutRemoteBrowser" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:visibility="gone">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical" android:background="?attr/colorSurfaceVariant">
+         <TextView android:id="@+id/tvRemoteHost" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textAppearance="?attr/textAppearanceTitleSmall" />
+         <TextView android:id="@+id/tvRemotePath" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceLabelSmall" android:textColor="?attr/colorOnSurfaceVariant" android:ellipsize="start" android:maxLines="1" />
       </LinearLayout>
-      <ProgressBar ns0:id="@+id/progressNetwork" style="?android:attr/progressBarStyleHorizontal" ns0:layout_width="match_parent" ns0:layout_height="4dp" ns0:indeterminate="true" ns0:visibility="gone" />
-      <androidx.recyclerview.widget.RecyclerView ns0:id="@+id/rvRemoteFiles" ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1" />
+      <ProgressBar android:id="@+id/progressNetwork" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:indeterminate="true" android:visibility="gone" />
+      <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvRemoteFiles" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
    </LinearLayout>
-   <com.google.android.material.floatingactionbutton.FloatingActionButton ns0:id="@+id/fabAddConnection" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_gravity="bottom|end" ns0:layout_margin="16dp" ns0:contentDescription="@string/titan_ui_2434fe514919" ns1:srcCompat="@drawable/ic_add" />
+   <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@+id/fabAddConnection" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|end" android:layout_margin="16dp" android:contentDescription="@string/titan_ui_2434fe514919" app:srcCompat="@drawable/ic_add" />
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
