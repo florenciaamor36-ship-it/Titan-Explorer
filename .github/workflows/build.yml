@@ -1,4 +1,4 @@
-name: Build and preview Titan Explorer
+name: Build Titan Explorer
 on:
   workflow_dispatch:
   push:
@@ -22,31 +22,4 @@ jobs:
         with:
           name: titan-debug-apk
           path: app/build/outputs/apk/debug/*.apk
-          if-no-files-found: error
-  screenshot:
-    needs: build
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: titan-debug-apk
-          path: artifacts
-      - name: Install and capture app on Android emulator
-        uses: reactivecircus/android-emulator-runner@v2
-        with:
-          api-level: 35
-          target: google_apis
-          arch: x86_64
-          profile: pixel_6
-          script: |
-            adb install artifacts/*.apk
-            adb shell monkey -p ar.laclaveargentina.titanexplorer.debug 1
-            sleep 20
-            adb shell screencap -p /sdcard/titan-home.png
-            adb pull /sdcard/titan-home.png titan-home.png
-      - name: Save screenshot
-        uses: actions/upload-artifact@v4
-        with:
-          name: titan-home-screenshot
-          path: titan-home.png
           if-no-files-found: error

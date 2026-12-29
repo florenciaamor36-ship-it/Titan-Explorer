@@ -457,10 +457,11 @@ class FileAdapter(
         imageView.setImageResource(getIconForType(type))
 
         // Apply category colour tint to the vector icon when showFileTypeIcons=true
-        if (showFileTypeIcons) {
+        if (showFileTypeIcons && type != FileType.FOLDER) {
             val color = ContextCompat.getColor(context, type.colorRes)
             imageView.imageTintList = ColorStateList.valueOf(color)
         } else {
+            // Keep the original navy/gold Titán folder artwork multi-colored.
             imageView.imageTintList = null
         }
     }
