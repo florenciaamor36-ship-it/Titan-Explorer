@@ -406,7 +406,7 @@ class MainActivity : AppCompatActivity() {
             binding.root.alpha = 0f
             AppLockManager.authenticate(
                 activity = this,
-                title    = "Unlock 9G Files",
+                title    = "Desbloquear Titán Explorer",
                 subtitle = "Authenticate to continue"
             ) { success, _ ->
                 if (success) {
@@ -424,7 +424,7 @@ class MainActivity : AppCompatActivity() {
             if (!Environment.isExternalStorageManager()) {
                 MaterialAlertDialogBuilder(this)
                     .setTitle("Storage Permission Required")
-                    .setMessage("9G Files needs access to manage all files on your device.")
+                    .setMessage("Titán Explorer necesita acceso para administrar todos los archivos del dispositivo.")
                     .setPositiveButton("Grant Access") { _, _ ->
                         manageStorageLauncher.launch(Intent(
                             Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION,

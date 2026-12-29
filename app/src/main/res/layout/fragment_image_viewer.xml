@@ -1,104 +1,22 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent" android:layout_height="match_parent"
-    android:background="#000000">
-
-    <androidx.viewpager2.widget.ViewPager2
-        android:id="@+id/viewPager"
-        android:layout_width="match_parent" android:layout_height="match_parent" />
-
-    <!-- Top overlay -->
-    <LinearLayout android:id="@+id/topOverlay"
-        android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:background="#AA000000" android:orientation="horizontal"
-        android:gravity="center_vertical" android:paddingTop="8dp"
-        android:paddingStart="8dp" android:paddingEnd="8dp" android:paddingBottom="8dp">
-
-        <ImageButton android:id="@+id/btnClose"
-            android:layout_width="48dp" android:layout_height="48dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/ic_close" app:tint="@android:color/white" />
-
-        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-            android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="8dp">
-            <TextView android:id="@+id/tvTitle" android:layout_width="match_parent"
-                android:layout_height="wrap_content" android:textColor="@android:color/white"
-                android:textAppearance="?attr/textAppearanceTitleSmall"
-                android:ellipsize="middle" android:maxLines="1" android:text="image.jpg" />
-            <TextView android:id="@+id/tvDetails" android:layout_width="match_parent"
-                android:layout_height="wrap_content" android:textColor="#CCFFFFFF"
-                android:textAppearance="?attr/textAppearanceLabelSmall" android:text="2.1 MB" />
-        </LinearLayout>
-
-        <TextView android:id="@+id/tvCounter" android:layout_width="wrap_content"
-            android:layout_height="wrap_content" android:textColor="@android:color/white"
-            android:textAppearance="?attr/textAppearanceLabelMedium" android:text="1 / 12" />
-
-    </LinearLayout>
-
-    <!-- Bottom overlay -->
-    <LinearLayout android:id="@+id/bottomOverlay"
-        android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:layout_gravity="bottom"
-        android:background="#AA000000" android:orientation="horizontal"
-        android:gravity="center" android:padding="16dp"
-        android:paddingBottom="16dp">
-
-        <ImageButton android:id="@+id/btnShare"
-            android:layout_width="48dp" android:layout_height="48dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/ic_content_copy" app:tint="@android:color/white"
-            android:layout_marginEnd="16dp" />
-
-        <ImageButton android:id="@+id/btnRotate"
-            android:layout_width="48dp" android:layout_height="48dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/ic_menu_directions" app:tint="@android:color/white"
-            android:layout_marginEnd="16dp"
-            android:contentDescription="Rotate 90°" />
-
-        <ImageButton android:id="@+id/btnSlideshow"
-            android:layout_width="48dp" android:layout_height="48dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/ic_media_play" app:tint="@android:color/white"
-            android:layout_marginEnd="16dp"
-            android:contentDescription="Slideshow" />
-
-        <ImageButton android:id="@+id/btnWallpaper"
-            android:layout_width="48dp" android:layout_height="48dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/ic_home" app:tint="@android:color/white"
-            android:layout_marginEnd="16dp"
-            android:contentDescription="Set as Wallpaper" />
-
-        <ImageButton android:id="@+id/btnSaveAs"
-            android:layout_width="48dp" android:layout_height="48dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/ic_save" app:tint="@android:color/white"
-            android:layout_marginEnd="16dp"
-            android:contentDescription="Save As" />
-
-        <ImageButton android:id="@+id/btnPrint"
-            android:layout_width="48dp" android:layout_height="48dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/ic_menu_agenda" app:tint="@android:color/white"
-            android:layout_marginEnd="16dp"
-            android:contentDescription="Print" />
-
-        <ImageButton android:id="@+id/btnCast"
-            android:layout_width="48dp" android:layout_height="48dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/ic_cast"
-            app:tint="@android:color/white"
-            android:layout_marginEnd="16dp"
-            android:contentDescription="Cast to TV" />
-
-        <ImageButton android:id="@+id/btnDelete"
-            android:layout_width="48dp" android:layout_height="48dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/ic_delete" app:tint="#FF6B6B" />
-
-    </LinearLayout>
-
+<?xml version='1.0' encoding='utf-8'?>
+<FrameLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="#000000">
+   <androidx.viewpager2.widget.ViewPager2 ns0:id="@+id/viewPager" ns0:layout_width="match_parent" ns0:layout_height="match_parent" />
+   <LinearLayout ns0:id="@+id/topOverlay" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:background="#AA000000" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingTop="8dp" ns0:paddingStart="8dp" ns0:paddingEnd="8dp" ns0:paddingBottom="8dp">
+      <ImageButton ns0:id="@+id/btnClose" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_close" ns1:tint="@android:color/white" />
+      <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical" ns0:layout_marginStart="8dp">
+         <TextView ns0:id="@+id/tvTitle" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textColor="@android:color/white" ns0:textAppearance="?attr/textAppearanceTitleSmall" ns0:ellipsize="middle" ns0:maxLines="1" ns0:text="image.jpg" />
+         <TextView ns0:id="@+id/tvDetails" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textColor="#CCFFFFFF" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:text="2.1 MB" />
+      </LinearLayout>
+      <TextView ns0:id="@+id/tvCounter" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textColor="@android:color/white" ns0:textAppearance="?attr/textAppearanceLabelMedium" ns0:text="1 / 12" />
+   </LinearLayout>
+   <LinearLayout ns0:id="@+id/bottomOverlay" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_gravity="bottom" ns0:background="#AA000000" ns0:orientation="horizontal" ns0:gravity="center" ns0:padding="16dp" ns0:paddingBottom="16dp">
+      <ImageButton ns0:id="@+id/btnShare" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_content_copy" ns1:tint="@android:color/white" ns0:layout_marginEnd="16dp" />
+      <ImageButton ns0:id="@+id/btnRotate" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_menu_directions" ns1:tint="@android:color/white" ns0:layout_marginEnd="16dp" ns0:contentDescription="@string/titan_ui_d5de2f376e8a" />
+      <ImageButton ns0:id="@+id/btnSlideshow" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_media_play" ns1:tint="@android:color/white" ns0:layout_marginEnd="16dp" ns0:contentDescription="@string/titan_ui_0dea80b3318e" />
+      <ImageButton ns0:id="@+id/btnWallpaper" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_home" ns1:tint="@android:color/white" ns0:layout_marginEnd="16dp" ns0:contentDescription="@string/titan_ui_7cb049561553" />
+      <ImageButton ns0:id="@+id/btnSaveAs" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_save" ns1:tint="@android:color/white" ns0:layout_marginEnd="16dp" ns0:contentDescription="@string/titan_ui_9a4394247fde" />
+      <ImageButton ns0:id="@+id/btnPrint" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_menu_agenda" ns1:tint="@android:color/white" ns0:layout_marginEnd="16dp" ns0:contentDescription="@string/titan_ui_a6fd0092c3cd" />
+      <ImageButton ns0:id="@+id/btnCast" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_cast" ns1:tint="@android:color/white" ns0:layout_marginEnd="16dp" ns0:contentDescription="@string/titan_ui_c223aff65100" />
+      <ImageButton ns0:id="@+id/btnDelete" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_delete" ns1:tint="#FF6B6B" />
+   </LinearLayout>
 </FrameLayout>

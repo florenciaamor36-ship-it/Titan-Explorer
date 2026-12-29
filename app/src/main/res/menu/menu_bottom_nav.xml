@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?>
-<menu xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:id="@+id/homeFragment"      android:icon="@drawable/ic_home"     android:title="Home" />
-    <item android:id="@+id/explorerFragment"  android:icon="@drawable/ic_folder"   android:title="Files" />
-    <item android:id="@+id/searchFragment"    android:icon="@drawable/ic_search"   android:title="Search" />
-    <item android:id="@+id/toolsFragment"     android:icon="@drawable/ic_tune"     android:title="Tools" />
-    <item android:id="@+id/bookmarksFragment" android:icon="@drawable/ic_bookmark" android:title="Saved" />
+<?xml version='1.0' encoding='utf-8'?>
+<menu xmlns:ns0="http://schemas.android.com/apk/res/android">
+   <item ns0:id="@+id/homeFragment" ns0:icon="@drawable/ic_home" ns0:title="@string/titan_ui_595f59117108" />
+   <item ns0:id="@+id/explorerFragment" ns0:icon="@drawable/ic_folder" ns0:title="@string/titan_ui_ca4cf8940953" />
+   <item ns0:id="@+id/searchFragment" ns0:icon="@drawable/ic_search" ns0:title="@string/titan_ui_34513a2944fd" />
+   <item ns0:id="@+id/toolsFragment" ns0:icon="@drawable/ic_tune" ns0:title="@string/titan_ui_4ab4190c611a" />
+   <item ns0:id="@+id/bookmarksFragment" ns0:icon="@drawable/ic_bookmark" ns0:title="@string/titan_ui_b65ec94b9993" />
 </menu>

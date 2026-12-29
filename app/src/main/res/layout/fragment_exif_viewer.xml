@@ -1,32 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="?attr/colorSurface">
-
-    <ProgressBar
-        android:id="@+id/progressExif"
-        style="?android:attr/progressBarStyle"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:visibility="gone"/>
-
-    <TextView
-        android:id="@+id/tvExifEmpty"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:text="No EXIF metadata found"
-        android:textAppearance="?attr/textAppearanceBodyMedium"
-        android:textColor="?attr/colorOnSurfaceVariant"
-        android:visibility="gone"/>
-
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/rvExif"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:clipToPadding="false"
-        android:paddingBottom="16dp"/>
-
+<?xml version='1.0' encoding='utf-8'?>
+<FrameLayout xmlns:ns0="http://schemas.android.com/apk/res/android" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="?attr/colorSurface">
+   <ProgressBar ns0:id="@+id/progressExif" style="?android:attr/progressBarStyle" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_gravity="center" ns0:visibility="gone" />
+   <TextView ns0:id="@+id/tvExifEmpty" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_gravity="center" ns0:text="@string/titan_ui_ac765bb28d5b" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:visibility="gone" />
+   <androidx.recyclerview.widget.RecyclerView ns0:id="@+id/rvExif" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:clipToPadding="false" ns0:paddingBottom="16dp" />
 </FrameLayout>

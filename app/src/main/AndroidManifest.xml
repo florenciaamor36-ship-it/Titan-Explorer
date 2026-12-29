@@ -70,10 +70,10 @@
         <!-- App metadata reported to Android system -->
         <meta-data
             android:name="com.radiozport.ninegfiles.ORGANIZATION"
-            android:value="RadioZport" />
+            android:value="La Clave Argentina" />
         <meta-data
             android:name="com.radiozport.ninegfiles.COPYRIGHT"
-            android:value="R.N.K 9G5AR RadioZport" />
+            android:value="Basado en 9G Files · MIT" />
         <meta-data
             android:name="com.radiozport.ninegfiles.VERSION"
             android:value="v1.01" />

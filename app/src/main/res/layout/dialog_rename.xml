@@ -1,26 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent" android:layout_height="wrap_content"
-    android:orientation="vertical" android:padding="24dp">
-    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-        android:text="Rename" android:textAppearance="?attr/textAppearanceHeadlineSmall"
-        android:layout_marginBottom="16dp" />
-    <com.google.android.material.textfield.TextInputLayout
-        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
-        android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:hint="New name" android:layout_marginBottom="24dp">
-        <com.google.android.material.textfield.TextInputEditText android:id="@+id/etName"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:imeOptions="actionDone" android:inputType="text" android:maxLines="1" />
-    </com.google.android.material.textfield.TextInputLayout>
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:orientation="horizontal" android:gravity="end">
-        <com.google.android.material.button.MaterialButton android:id="@+id/btnCancel"
-            style="@style/Widget.Material3.Button.TextButton"
-            android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:layout_marginEnd="8dp" android:text="Cancel" />
-        <com.google.android.material.button.MaterialButton android:id="@+id/btnRename"
-            android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:enabled="false" android:text="Rename" />
-    </LinearLayout>
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="24dp">
+   <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_157e4153e877" ns0:textAppearance="?attr/textAppearanceHeadlineSmall" ns0:layout_marginBottom="16dp" />
+   <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_99ced84fc20b" ns0:layout_marginBottom="24dp">
+      <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:imeOptions="actionDone" ns0:inputType="text" ns0:maxLines="1" />
+   </com.google.android.material.textfield.TextInputLayout>
+   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="end">
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnCancel" style="@style/Widget.Material3.Button.TextButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginEnd="8dp" ns0:text="@string/titan_ui_1039d03a68cf" />
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnRename" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:enabled="false" ns0:text="@string/titan_ui_157e4153e877" />
+   </LinearLayout>
 </LinearLayout>

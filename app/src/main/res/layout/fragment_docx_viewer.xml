@@ -1,91 +1,14 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:background="?attr/colorSurface">
-
-    <!-- Header bar -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="56dp"
-        android:background="?attr/colorSurfaceVariant"
-        android:gravity="center_vertical"
-        android:paddingStart="16dp"
-        android:paddingEnd="8dp"
-        android:orientation="horizontal">
-
-        <LinearLayout
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:orientation="vertical">
-
-            <TextView
-                android:id="@+id/tvFileName"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:textAppearance="?attr/textAppearanceLabelLarge"
-                android:textColor="?attr/colorOnSurfaceVariant"
-                android:ellipsize="middle"
-                android:maxLines="1"
-                android:text="document.docx" />
-
-            <TextView
-                android:id="@+id/tvDocInfo"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:textAppearance="?attr/textAppearanceLabelSmall"
-                android:textColor="?attr/colorOnSurfaceVariant"
-                android:alpha="0.7"
-                android:text="Loading…" />
-
-        </LinearLayout>
-
-        <ImageButton
-            android:id="@+id/btnTextSize"
-            android:layout_width="44dp"
-            android:layout_height="44dp"
-            android:layout_marginEnd="0dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/ic_tune"
-            android:contentDescription="Toggle text size"
-            app:tint="?attr/colorOnSurfaceVariant" />
-
-        <ImageButton
-            android:id="@+id/btnShare"
-            android:layout_width="44dp"
-            android:layout_height="44dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/ic_share"
-            android:contentDescription="Share"
-            app:tint="?attr/colorOnSurfaceVariant" />
-
-    </LinearLayout>
-
-    <com.google.android.material.progressindicator.LinearProgressIndicator
-        android:id="@+id/progressBar"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:indeterminate="true"
-        android:visibility="gone" />
-
-    <TextView
-        android:id="@+id/tvError"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:padding="24dp"
-        android:gravity="center"
-        android:textAppearance="?attr/textAppearanceBodyMedium"
-        android:textColor="?attr/colorError"
-        android:visibility="gone" />
-
-    <WebView
-        android:id="@+id/webView"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1" />
-
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:orientation="vertical" ns0:background="?attr/colorSurface">
+   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="56dp" ns0:background="?attr/colorSurfaceVariant" ns0:gravity="center_vertical" ns0:paddingStart="16dp" ns0:paddingEnd="8dp" ns0:orientation="horizontal">
+      <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
+         <TextView ns0:id="@+id/tvFileName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceLabelLarge" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:ellipsize="middle" ns0:maxLines="1" ns0:text="document.docx" />
+         <TextView ns0:id="@+id/tvDocInfo" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:alpha="0.7" ns0:text="@string/titan_ui_56f1595b7c00" />
+      </LinearLayout>
+      <ImageButton ns0:id="@+id/btnTextSize" ns0:layout_width="44dp" ns0:layout_height="44dp" ns0:layout_marginEnd="0dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_tune" ns0:contentDescription="@string/titan_ui_87d0bf0cfa2b" ns1:tint="?attr/colorOnSurfaceVariant" />
+      <ImageButton ns0:id="@+id/btnShare" ns0:layout_width="44dp" ns0:layout_height="44dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_share" ns0:contentDescription="@string/titan_ui_586747b14c6f" ns1:tint="?attr/colorOnSurfaceVariant" />
+   </LinearLayout>
+   <com.google.android.material.progressindicator.LinearProgressIndicator ns0:id="@+id/progressBar" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:indeterminate="true" ns0:visibility="gone" />
+   <TextView ns0:id="@+id/tvError" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:padding="24dp" ns0:gravity="center" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorError" ns0:visibility="gone" />
+   <WebView ns0:id="@+id/webView" ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1" />
 </LinearLayout>

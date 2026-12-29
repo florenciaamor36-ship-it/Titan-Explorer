@@ -1,129 +1,25 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="vertical"
-    android:padding="24dp">
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Create ZIP Archive"
-        android:textAppearance="?attr/textAppearanceTitleLarge"
-        android:layout_marginBottom="4dp"/>
-
-    <TextView
-        android:id="@+id/tvFileCount"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:textAppearance="?attr/textAppearanceBodyMedium"
-        android:textColor="?attr/colorOnSurfaceVariant"
-        android:layout_marginBottom="16dp"/>
-
-    <!-- Archive name -->
-    <com.google.android.material.textfield.TextInputLayout
-        android:id="@+id/tilArchiveName"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Archive name"
-        android:layout_marginBottom="12dp"
-        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
-        <com.google.android.material.textfield.TextInputEditText
-            android:id="@+id/etArchiveName"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:inputType="text"/>
-    </com.google.android.material.textfield.TextInputLayout>
-
-    <!-- Encrypt toggle -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:layout_marginBottom="12dp">
-
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="Password protect (AES-256)"
-            android:textAppearance="?attr/textAppearanceBodyLarge"/>
-
-        <com.google.android.material.switchmaterial.SwitchMaterial
-            android:id="@+id/switchEncrypt"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
-    </LinearLayout>
-
-    <!-- Password fields (visible when toggle is on) -->
-    <LinearLayout
-        android:id="@+id/layoutPassword"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:visibility="gone">
-
-        <com.google.android.material.textfield.TextInputLayout
-            android:id="@+id/tilPassword"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Password"
-            android:layout_marginBottom="10dp"
-            app:endIconMode="password_toggle"
-            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/etPassword"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="textPassword"/>
-        </com.google.android.material.textfield.TextInputLayout>
-
-        <com.google.android.material.textfield.TextInputLayout
-            android:id="@+id/tilPasswordConfirm"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Confirm password"
-            android:layout_marginBottom="12dp"
-            app:endIconMode="password_toggle"
-            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/etPasswordConfirm"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="textPassword"/>
-        </com.google.android.material.textfield.TextInputLayout>
-    </LinearLayout>
-
-    <ProgressBar
-        android:id="@+id/progressBar"
-        android:layout_width="match_parent"
-        android:layout_height="4dp"
-        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
-        android:indeterminate="true"
-        android:visibility="gone"
-        android:layout_marginBottom="12dp"/>
-
-    <!-- Action buttons -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="end">
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnCancel"
-            style="@style/Widget.Material3.Button.TextButton"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginEnd="8dp"
-            android:text="Cancel"/>
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnCreate"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Create ZIP"/>
-    </LinearLayout>
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="24dp">
+   <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_1cf9d00a79e2" ns0:textAppearance="?attr/textAppearanceTitleLarge" ns0:layout_marginBottom="4dp" />
+   <TextView ns0:id="@+id/tvFileCount" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:layout_marginBottom="16dp" />
+   <com.google.android.material.textfield.TextInputLayout ns0:id="@+id/tilArchiveName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_061c5366a334" ns0:layout_marginBottom="12dp" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+      <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etArchiveName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="text" />
+   </com.google.android.material.textfield.TextInputLayout>
+   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:layout_marginBottom="12dp">
+      <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_1c7a885b9e65" ns0:textAppearance="?attr/textAppearanceBodyLarge" />
+      <com.google.android.material.switchmaterial.SwitchMaterial ns0:id="@+id/switchEncrypt" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" />
+   </LinearLayout>
+   <LinearLayout ns0:id="@+id/layoutPassword" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:visibility="gone">
+      <com.google.android.material.textfield.TextInputLayout ns0:id="@+id/tilPassword" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_b85d2d9980a2" ns0:layout_marginBottom="10dp" ns1:endIconMode="password_toggle" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+         <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etPassword" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="textPassword" />
+      </com.google.android.material.textfield.TextInputLayout>
+      <com.google.android.material.textfield.TextInputLayout ns0:id="@+id/tilPasswordConfirm" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_a4c7209db99b" ns0:layout_marginBottom="12dp" ns1:endIconMode="password_toggle" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+         <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etPasswordConfirm" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="textPassword" />
+      </com.google.android.material.textfield.TextInputLayout>
+   </LinearLayout>
+   <ProgressBar ns0:id="@+id/progressBar" ns0:layout_width="match_parent" ns0:layout_height="4dp" style="@style/Widget.AppCompat.ProgressBar.Horizontal" ns0:indeterminate="true" ns0:visibility="gone" ns0:layout_marginBottom="12dp" />
+   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="end">
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnCancel" style="@style/Widget.Material3.Button.TextButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginEnd="8dp" ns0:text="@string/titan_ui_712ecb6586de" />
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnCreate" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_c8f8a8fdbcc3" />
+   </LinearLayout>
 </LinearLayout>

@@ -1,57 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="horizontal"
-    android:padding="12dp"
-    android:gravity="center_vertical"
-    android:background="?attr/selectableItemBackground">
-
-    <ImageView
-        android:id="@+id/ivAppIcon"
-        android:layout_width="48dp"
-        android:layout_height="48dp"
-        android:layout_marginEnd="12dp"
-        android:contentDescription="App icon"/>
-
-    <LinearLayout
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_weight="1"
-        android:orientation="vertical">
-
-        <TextView
-            android:id="@+id/tvAppName"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:textAppearance="?attr/textAppearanceBodyLarge"
-            android:maxLines="1"
-            android:ellipsize="end"/>
-
-        <TextView
-            android:id="@+id/tvAppPkg"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:textAppearance="?attr/textAppearanceBodySmall"
-            android:textColor="?attr/colorOnSurfaceVariant"
-            android:maxLines="1"
-            android:ellipsize="end"/>
-
-        <com.google.android.material.chip.Chip
-            android:id="@+id/chipSystem"
-            style="@style/Widget.Material3.Chip.Suggestion"
-            android:layout_width="wrap_content"
-            android:layout_height="24dp"
-            android:text="System"
-            android:textSize="10sp"
-            android:visibility="gone"/>
-    </LinearLayout>
-
-    <TextView
-        android:id="@+id/tvAppSize"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:textAppearance="?attr/textAppearanceLabelSmall"
-        android:textColor="?attr/colorOnSurfaceVariant"/>
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:padding="12dp" ns0:gravity="center_vertical" ns0:background="?attr/selectableItemBackground">
+   <ImageView ns0:id="@+id/ivAppIcon" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:layout_marginEnd="12dp" ns0:contentDescription="@string/titan_ui_7d33fdf6aa53" />
+   <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
+      <TextView ns0:id="@+id/tvAppName" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyLarge" ns0:maxLines="1" ns0:ellipsize="end" />
+      <TextView ns0:id="@+id/tvAppPkg" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:maxLines="1" ns0:ellipsize="end" />
+      <com.google.android.material.chip.Chip ns0:id="@+id/chipSystem" style="@style/Widget.Material3.Chip.Suggestion" ns0:layout_width="wrap_content" ns0:layout_height="24dp" ns0:text="@string/titan_ui_af00a8fb4271" ns0:textSize="10sp" ns0:visibility="gone" />
+   </LinearLayout>
+   <TextView ns0:id="@+id/tvAppSize" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
 </LinearLayout>

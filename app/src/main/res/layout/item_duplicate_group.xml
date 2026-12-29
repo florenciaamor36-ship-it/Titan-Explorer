@@ -1,20 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.google.android.material.card.MaterialCardView
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent" android:layout_height="wrap_content"
-    android:layout_marginStart="12dp" android:layout_marginEnd="12dp"
-    android:layout_marginBottom="8dp" app:cardCornerRadius="12dp" app:cardElevation="1dp">
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:orientation="vertical" android:padding="12dp">
-        <TextView android:id="@+id/tvGroupHeader"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:textAppearance="?attr/textAppearanceLabelMedium"
-            android:textColor="?attr/colorError"
-            android:layout_marginBottom="8dp"
-            android:text="2 copies • 4.2 MB each • 4.2 MB wasted"/>
-        <LinearLayout android:id="@+id/filesContainer"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:orientation="vertical"/>
-    </LinearLayout>
+<?xml version='1.0' encoding='utf-8'?>
+<com.google.android.material.card.MaterialCardView xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginStart="12dp" ns0:layout_marginEnd="12dp" ns0:layout_marginBottom="8dp" ns1:cardCornerRadius="12dp" ns1:cardElevation="1dp">
+   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="12dp">
+      <TextView ns0:id="@+id/tvGroupHeader" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceLabelMedium" ns0:textColor="?attr/colorError" ns0:layout_marginBottom="8dp" ns0:text="@string/titan_ui_271a2f6eba08" />
+      <LinearLayout ns0:id="@+id/filesContainer" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" />
+   </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

@@ -1,138 +1,22 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="?attr/colorSurface">
-
-    <!-- Locked state -->
-    <LinearLayout
-        android:id="@+id/layoutVaultLocked"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="vertical"
-        android:gravity="center"
-        android:padding="32dp">
-
-        <ImageView
-            android:layout_width="72dp"
-            android:layout_height="72dp"
-            android:src="@drawable/ic_lock_silent_mode_off"
-            android:layout_marginBottom="24dp"
-            app:tint="?attr/colorPrimary"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Secure Vault"
-            android:textAppearance="?attr/textAppearanceHeadlineMedium"
-            android:layout_marginBottom="8dp"/>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Your encrypted vault is locked.\nAuthenticate to access your private files."
-            android:textAppearance="?attr/textAppearanceBodyMedium"
-            android:textColor="?attr/colorOnSurfaceVariant"
-            android:gravity="center"
-            android:layout_marginBottom="32dp"/>
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnUnlock"
-            style="@style/Widget.Material3.Button"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Unlock Vault"
-            app:icon="@drawable/ic_lock_silent_mode_off"/>
-
-    </LinearLayout>
-
-    <!-- Unlocked state -->
-    <LinearLayout
-        android:id="@+id/layoutVaultContent"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="vertical"
-        android:visibility="gone">
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:padding="16dp"
-            android:gravity="center_vertical">
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="Vault Contents"
-                android:textAppearance="?attr/textAppearanceTitleMedium"/>
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnImport"
-                style="@style/Widget.Material3.Button.OutlinedButton"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Import"
-                android:layout_marginEnd="8dp"/>
-
-        </LinearLayout>
-
-        <ProgressBar
-            android:id="@+id/progressVault"
-            style="?android:attr/progressBarStyleHorizontal"
-            android:layout_width="match_parent"
-            android:layout_height="4dp"
-            android:indeterminate="true"
-            android:visibility="gone"/>
-
-        <TextView
-            android:id="@+id/tvVaultEmpty"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:padding="32dp"
-            android:gravity="center"
-            android:text="Vault is empty.\nImport files to encrypt and store them here."
-            android:textAlignment="center"
-            android:textAppearance="?attr/textAppearanceBodyMedium"
-            android:textColor="?attr/colorOnSurfaceVariant"
-            android:visibility="gone"/>
-
-        <androidx.recyclerview.widget.RecyclerView
-            android:id="@+id/rvVaultFiles"
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_weight="1"
-            android:clipToPadding="false"
-            android:paddingBottom="80dp"/>
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:padding="12dp"
-            android:gravity="end"
-            android:background="?attr/colorSurfaceVariant">
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnExportSelected"
-                style="@style/Widget.Material3.Button.OutlinedButton"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Export Selected"
-                android:layout_marginEnd="8dp"/>
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnDeleteSelected"
-                style="@style/Widget.Material3.Button.OutlinedButton"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Delete Selected"
-                app:strokeColor="?attr/colorError"
-                android:textColor="?attr/colorError"/>
-
-        </LinearLayout>
-    </LinearLayout>
-
+<?xml version='1.0' encoding='utf-8'?>
+<FrameLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="?attr/colorSurface">
+   <LinearLayout ns0:id="@+id/layoutVaultLocked" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:orientation="vertical" ns0:gravity="center" ns0:padding="32dp">
+      <ImageView ns0:layout_width="72dp" ns0:layout_height="72dp" ns0:src="@drawable/ic_lock_silent_mode_off" ns0:layout_marginBottom="24dp" ns1:tint="?attr/colorPrimary" />
+      <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_10758768cf1b" ns0:textAppearance="?attr/textAppearanceHeadlineMedium" ns0:layout_marginBottom="8dp" />
+      <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_a7ef0b9c5f65" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:gravity="center" ns0:layout_marginBottom="32dp" />
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnUnlock" style="@style/Widget.Material3.Button" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_8860980d4687" ns1:icon="@drawable/ic_lock_silent_mode_off" />
+   </LinearLayout>
+   <LinearLayout ns0:id="@+id/layoutVaultContent" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:orientation="vertical" ns0:visibility="gone">
+      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:padding="16dp" ns0:gravity="center_vertical">
+         <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_de145252de53" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnImport" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_5e9ce3986d59" ns0:layout_marginEnd="8dp" />
+      </LinearLayout>
+      <ProgressBar ns0:id="@+id/progressVault" style="?android:attr/progressBarStyleHorizontal" ns0:layout_width="match_parent" ns0:layout_height="4dp" ns0:indeterminate="true" ns0:visibility="gone" />
+      <TextView ns0:id="@+id/tvVaultEmpty" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:padding="32dp" ns0:gravity="center" ns0:text="@string/titan_ui_18baa0445952" ns0:textAlignment="center" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:visibility="gone" />
+      <androidx.recyclerview.widget.RecyclerView ns0:id="@+id/rvVaultFiles" ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1" ns0:clipToPadding="false" ns0:paddingBottom="80dp" />
+      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:padding="12dp" ns0:gravity="end" ns0:background="?attr/colorSurfaceVariant">
+         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnExportSelected" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_336dd8a11c45" ns0:layout_marginEnd="8dp" />
+         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnDeleteSelected" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_af7b64ec0ce0" ns1:strokeColor="?attr/colorError" ns0:textColor="?attr/colorError" />
+      </LinearLayout>
+   </LinearLayout>
 </FrameLayout>

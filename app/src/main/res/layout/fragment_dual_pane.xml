@@ -1,122 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:background="?attr/colorSurface">
-
-    <!--
-        Dual-pane control strip.
-        On phones (portrait): acts as a tab switcher — tap a button to show that pane.
-        On tablets: both panes are always visible; strip just labels them.
-    -->
-    <LinearLayout
-        android:id="@+id/layoutPaneControls"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:background="?attr/colorSurfaceVariant"
-        android:paddingStart="12dp"
-        android:paddingEnd="12dp"
-        android:paddingTop="8dp"
-        android:paddingBottom="8dp"
-        android:elevation="2dp">
-
-        <!-- Segmented toggle: Left Pane / Right Pane -->
-        <com.google.android.material.button.MaterialButtonToggleGroup
-            android:id="@+id/togglePaneGroup"
-            android:layout_width="match_parent"
-            android:layout_height="48dp"
-            app:singleSelection="true"
-            app:selectionRequired="true">
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnPaneLeft"
-                style="@style/Widget.Material3.Button.OutlinedButton"
-                android:layout_width="0dp"
-                android:layout_height="match_parent"
-                android:layout_weight="1"
-                android:text="◀  Left Pane"
-                android:textSize="13sp"
-                android:textStyle="bold" />
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnPaneRight"
-                style="@style/Widget.Material3.Button.OutlinedButton"
-                android:layout_width="0dp"
-                android:layout_height="match_parent"
-                android:layout_weight="1"
-                android:text="Right Pane  ▶"
-                android:textSize="13sp"
-                android:textStyle="bold" />
-
-        </com.google.android.material.button.MaterialButtonToggleGroup>
-
-        <!-- Swap button row — below the toggle, full-width label -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnSwapPanes"
-            style="@style/Widget.Material3.Button.OutlinedButton"
-            android:layout_width="match_parent"
-            android:layout_height="36dp"
-            android:layout_marginTop="6dp"
-            android:text="⇄  Swap Pane Paths"
-            android:textSize="12sp"
-            app:icon="@drawable/ic_content_paste"
-            app:iconSize="16dp"
-            app:iconGravity="textStart" />
-
-        <!-- Copy selection from active pane into the other pane's directory -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnCopyToOther"
-            style="@style/Widget.Material3.Button.OutlinedButton"
-            android:layout_width="match_parent"
-            android:layout_height="36dp"
-            android:layout_marginTop="4dp"
-            android:text="→  Copy Selection Here"
-            android:textSize="12sp"
-            app:icon="@drawable/ic_content_copy"
-            app:iconSize="16dp"
-            app:iconGravity="textStart" />
-
-        <!-- Open the active pane's directory in the other pane -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnOpenInOther"
-            style="@style/Widget.Material3.Button.OutlinedButton"
-            android:layout_width="match_parent"
-            android:layout_height="36dp"
-            android:layout_marginTop="4dp"
-            android:text="⊡  Open Dir in Other Pane"
-            android:textSize="12sp"
-            app:icon="@drawable/ic_folder_open"
-            app:iconSize="16dp"
-            app:iconGravity="textStart" />
-
-    </LinearLayout>
-
-    <View
-        android:layout_width="match_parent"
-        android:layout_height="1dp"
-        android:background="?attr/colorOutlineVariant" />
-
-    <androidx.slidingpanelayout.widget.SlidingPaneLayout
-        android:id="@+id/slidingPane"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1">
-
-        <FrameLayout
-            android:id="@+id/paneLeft"
-            android:layout_width="320dp"
-            android:layout_height="match_parent"
-            android:layout_weight="1" />
-
-        <FrameLayout
-            android:id="@+id/paneRight"
-            android:layout_width="320dp"
-            android:layout_height="match_parent"
-            android:layout_weight="1" />
-
-    </androidx.slidingpanelayout.widget.SlidingPaneLayout>
-
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:orientation="vertical" ns0:background="?attr/colorSurface">
+   <LinearLayout ns0:id="@+id/layoutPaneControls" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:background="?attr/colorSurfaceVariant" ns0:paddingStart="12dp" ns0:paddingEnd="12dp" ns0:paddingTop="8dp" ns0:paddingBottom="8dp" ns0:elevation="2dp">
+      <com.google.android.material.button.MaterialButtonToggleGroup ns0:id="@+id/togglePaneGroup" ns0:layout_width="match_parent" ns0:layout_height="48dp" ns1:singleSelection="true" ns1:selectionRequired="true">
+         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnPaneLeft" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="0dp" ns0:layout_height="match_parent" ns0:layout_weight="1" ns0:text="@string/titan_ui_3372e31a85bb" ns0:textSize="13sp" ns0:textStyle="bold" />
+         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnPaneRight" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="0dp" ns0:layout_height="match_parent" ns0:layout_weight="1" ns0:text="@string/titan_ui_5ab96203f57a" ns0:textSize="13sp" ns0:textStyle="bold" />
+      </com.google.android.material.button.MaterialButtonToggleGroup>
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnSwapPanes" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="match_parent" ns0:layout_height="36dp" ns0:layout_marginTop="6dp" ns0:text="@string/titan_ui_8d2deeddd006" ns0:textSize="12sp" ns1:icon="@drawable/ic_content_paste" ns1:iconSize="16dp" ns1:iconGravity="textStart" />
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnCopyToOther" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="match_parent" ns0:layout_height="36dp" ns0:layout_marginTop="4dp" ns0:text="@string/titan_ui_b955ef282725" ns0:textSize="12sp" ns1:icon="@drawable/ic_content_copy" ns1:iconSize="16dp" ns1:iconGravity="textStart" />
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnOpenInOther" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="match_parent" ns0:layout_height="36dp" ns0:layout_marginTop="4dp" ns0:text="@string/titan_ui_007e79917969" ns0:textSize="12sp" ns1:icon="@drawable/ic_folder_open" ns1:iconSize="16dp" ns1:iconGravity="textStart" />
+   </LinearLayout>
+   <View ns0:layout_width="match_parent" ns0:layout_height="1dp" ns0:background="?attr/colorOutlineVariant" />
+   <androidx.slidingpanelayout.widget.SlidingPaneLayout ns0:id="@+id/slidingPane" ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1">
+      <FrameLayout ns0:id="@+id/paneLeft" ns0:layout_width="320dp" ns0:layout_height="match_parent" ns0:layout_weight="1" />
+      <FrameLayout ns0:id="@+id/paneRight" ns0:layout_width="320dp" ns0:layout_height="match_parent" ns0:layout_weight="1" />
+   </androidx.slidingpanelayout.widget.SlidingPaneLayout>
 </LinearLayout>

@@ -1,35 +1,35 @@
-<?xml version="1.0" encoding="utf-8"?>
-<menu xmlns:android="http://schemas.android.com/apk/res/android">
-    <group android:checkableBehavior="single">
-        <item android:id="@+id/homeFragment"      android:icon="@drawable/ic_home"     android:title="Home" android:checked="true"/>
-        <item android:id="@+id/explorerFragment"  android:icon="@drawable/ic_folder"   android:title="File Explorer"/>
-        <item android:id="@+id/searchFragment"    android:icon="@drawable/ic_search"   android:title="Search"/>
-        <item android:id="@+id/bookmarksFragment" android:icon="@drawable/ic_bookmark" android:title="Bookmarks"/>
-        <item android:id="@+id/toolsFragment"     android:icon="@drawable/ic_tune"     android:title="Tools"/>
-    </group>
-    <item android:title="Network &amp; Sharing">
-        <menu>
-            <item android:id="@+id/networkBrowserFragment" android:icon="@drawable/ic_menu_directions" android:title="Network Browser"/>
-            <item android:id="@+id/ftpServerFragment"      android:icon="@drawable/ic_storage"         android:title="FTP Server"/>
-            <item android:id="@+id/wifiDirectFragment"     android:icon="@drawable/ic_share"           android:title="Wi-Fi Direct Share"/>
-        </menu>
-    </item>
-    <item android:title="Storage">
-        <menu>
-            <item android:id="@+id/storageAnalysisFragment" android:icon="@drawable/ic_storage"   android:title="Storage Analysis"/>
-            <item android:id="@+id/secureVaultFragment"     android:icon="@drawable/ic_lock_silent_mode_off" android:title="Secure Vault"/>
-            <item android:id="@+id/dualPaneFragment"        android:icon="@drawable/ic_view_list"  android:title="Dual Pane View"/>
-            <item android:id="@+id/cloudStorageFragment"    android:icon="@drawable/ic_menu_gallery" android:title="Cloud Storage"/>
-        </menu>
-    </item>
-    <item android:title="Apps &amp; Files">
-        <menu>
-            <item android:id="@+id/appManagerFragment" android:icon="@drawable/ic_file_apk" android:title="App Manager"/>
-        </menu>
-    </item>
-    <item android:title="Other">
-        <menu>
-            <item android:id="@+id/settingsFragment" android:icon="@drawable/ic_settings" android:title="Settings"/>
-        </menu>
-    </item>
+<?xml version='1.0' encoding='utf-8'?>
+<menu xmlns:ns0="http://schemas.android.com/apk/res/android">
+   <group ns0:checkableBehavior="single">
+      <item ns0:id="@+id/homeFragment" ns0:icon="@drawable/ic_home" ns0:title="@string/titan_ui_b74256f661fd" ns0:checked="true" />
+      <item ns0:id="@+id/explorerFragment" ns0:icon="@drawable/ic_folder" ns0:title="@string/titan_ui_31d63e312d46" />
+      <item ns0:id="@+id/searchFragment" ns0:icon="@drawable/ic_search" ns0:title="@string/titan_ui_218c90a4d1d6" />
+      <item ns0:id="@+id/bookmarksFragment" ns0:icon="@drawable/ic_bookmark" ns0:title="@string/titan_ui_b6d67a57864f" />
+      <item ns0:id="@+id/toolsFragment" ns0:icon="@drawable/ic_tune" ns0:title="@string/titan_ui_8bce675b315f" />
+   </group>
+   <item ns0:title="@string/titan_ui_5091a279b377">
+      <menu>
+         <item ns0:id="@+id/networkBrowserFragment" ns0:icon="@drawable/ic_menu_directions" ns0:title="@string/titan_ui_69a01ad40b42" />
+         <item ns0:id="@+id/ftpServerFragment" ns0:icon="@drawable/ic_storage" ns0:title="@string/titan_ui_4a5c21e639e4" />
+         <item ns0:id="@+id/wifiDirectFragment" ns0:icon="@drawable/ic_share" ns0:title="@string/titan_ui_a8d9704b9966" />
+      </menu>
+   </item>
+   <item ns0:title="@string/titan_ui_0079e48d0760">
+      <menu>
+         <item ns0:id="@+id/storageAnalysisFragment" ns0:icon="@drawable/ic_storage" ns0:title="@string/titan_ui_0de4eea31397" />
+         <item ns0:id="@+id/secureVaultFragment" ns0:icon="@drawable/ic_lock_silent_mode_off" ns0:title="@string/titan_ui_857e45e631d7" />
+         <item ns0:id="@+id/dualPaneFragment" ns0:icon="@drawable/ic_view_list" ns0:title="@string/titan_ui_a266559d4413" />
+         <item ns0:id="@+id/cloudStorageFragment" ns0:icon="@drawable/ic_menu_gallery" ns0:title="@string/titan_ui_1a25b0b01315" />
+      </menu>
+   </item>
+   <item ns0:title="@string/titan_ui_b52d330844d9">
+      <menu>
+         <item ns0:id="@+id/appManagerFragment" ns0:icon="@drawable/ic_file_apk" ns0:title="@string/titan_ui_cfd24bd7a190" />
+      </menu>
+   </item>
+   <item ns0:title="@string/titan_ui_e11940dae2ae">
+      <menu>
+         <item ns0:id="@+id/settingsFragment" ns0:icon="@drawable/ic_settings" ns0:title="@string/titan_ui_4d968de20784" />
+      </menu>
+   </item>
 </menu>

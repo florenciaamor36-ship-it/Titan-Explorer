@@ -1,205 +1,35 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="16dp">
-
-    <!-- Status card -->
-    <com.google.android.material.card.MaterialCardView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        app:cardCornerRadius="12dp"
-        android:layout_marginBottom="12dp">
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="16dp">
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Wi-Fi Direct Transfer"
-                android:textAppearance="?attr/textAppearanceTitleMedium"
-                android:layout_marginBottom="4dp"/>
-
-            <TextView
-                android:id="@+id/tvStatus"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Initializing…"
-                android:textAppearance="?attr/textAppearanceBodyMedium"
-                android:textColor="?attr/colorOnSurfaceVariant"
-                android:layout_marginBottom="12dp"/>
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal">
-
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btnDiscover"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:layout_marginEnd="8dp"
-                    android:text="Discover"
-                    android:enabled="false"/>
-
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btnReceive"
-                    style="@style/Widget.Material3.Button.OutlinedButton"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:layout_marginEnd="8dp"
-                    android:text="Receive Files"
-                    android:visibility="gone"/>
-
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btnSendFiles"
-                    style="@style/Widget.Material3.Button.OutlinedButton"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="Send Files"/>
-            </LinearLayout>
-        </LinearLayout>
-    </com.google.android.material.card.MaterialCardView>
-
-    <ProgressBar
-        android:id="@+id/progressWifi"
-        android:layout_width="match_parent"
-        android:layout_height="4dp"
-        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
-        android:indeterminate="true"
-        android:visibility="gone"
-        android:layout_marginBottom="4dp"/>
-
-    <!-- Transfer progress card (visible during send / receive) -->
-    <com.google.android.material.card.MaterialCardView
-        android:id="@+id/cardTransferProgress"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        app:cardCornerRadius="12dp"
-        android:layout_marginBottom="12dp"
-        android:visibility="gone">
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="16dp">
-
-            <TextView
-                android:id="@+id/tvTransferFileName"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text=""
-                android:textAppearance="?attr/textAppearanceLabelMedium"
-                android:maxLines="1"
-                android:ellipsize="middle"
-                android:layout_marginBottom="8dp"/>
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical">
-
-                <ProgressBar
-                    android:id="@+id/progressTransfer"
-                    style="@style/Widget.AppCompat.ProgressBar.Horizontal"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:indeterminate="false"
-                    android:max="100"
-                    android:progress="0"
-                    android:layout_marginEnd="8dp"/>
-
-                <TextView
-                    android:id="@+id/tvTransferPercent"
-                    android:layout_width="40dp"
-                    android:layout_height="wrap_content"
-                    android:text="0%"
-                    android:textAppearance="?attr/textAppearanceLabelSmall"
-                    android:gravity="end"/>
-            </LinearLayout>
-
-            <TextView
-                android:id="@+id/tvTransferBytes"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text=""
-                android:textAppearance="?attr/textAppearanceBodySmall"
-                android:textColor="?attr/colorOnSurfaceVariant"
-                android:layout_marginTop="4dp"/>
-
-            <!-- Speed · ETA row -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginTop="6dp">
-
-                <TextView
-                    android:id="@+id/tvTransferSpeed"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text=""
-                    android:textAppearance="?attr/textAppearanceBodySmall"
-                    android:textColor="?attr/colorPrimary"/>
-
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btnCancelTransfer"
-                    style="@style/Widget.Material3.Button.TextButton"
-                    android:layout_width="wrap_content"
-                    android:layout_height="32dp"
-                    android:minWidth="0dp"
-                    android:paddingHorizontal="8dp"
-                    android:text="Cancel"
-                    android:textColor="?attr/colorError"/>
-            </LinearLayout>
-        </LinearLayout>
-    </com.google.android.material.card.MaterialCardView>
-
-    <!-- Peer list -->
-    <TextView
-        android:id="@+id/tvPeerCount"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Tap Discover to search"
-        android:textAppearance="?attr/textAppearanceLabelMedium"
-        android:paddingVertical="4dp"/>
-
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/rvPeers"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"/>
-
-    <!-- Transfer log -->
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Transfer Log"
-        android:textAppearance="?attr/textAppearanceLabelMedium"
-        android:paddingTop="8dp"
-        android:paddingBottom="4dp"/>
-
-    <ScrollView
-        android:layout_width="match_parent"
-        android:layout_height="120dp"
-        android:background="?attr/colorSurfaceVariant"
-        android:padding="6dp">
-        <TextView
-            android:id="@+id/tvLog"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:fontFamily="monospace"
-            android:textAppearance="?attr/textAppearanceBodySmall"/>
-    </ScrollView>
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:orientation="vertical" ns0:padding="16dp">
+   <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardCornerRadius="12dp" ns0:layout_marginBottom="12dp">
+      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
+         <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_7975cd9e94dd" ns0:textAppearance="?attr/textAppearanceTitleMedium" ns0:layout_marginBottom="4dp" />
+         <TextView ns0:id="@+id/tvStatus" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_3fc1042ff2a7" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:layout_marginBottom="12dp" />
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton ns0:id="@+id/btnDiscover" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginEnd="8dp" ns0:text="@string/titan_ui_9a423c3b0c44" ns0:enabled="false" />
+            <com.google.android.material.button.MaterialButton ns0:id="@+id/btnReceive" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginEnd="8dp" ns0:text="@string/titan_ui_1b6080004b4a" ns0:visibility="gone" />
+            <com.google.android.material.button.MaterialButton ns0:id="@+id/btnSendFiles" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_ed7d6d03756a" />
+         </LinearLayout>
+      </LinearLayout>
+   </com.google.android.material.card.MaterialCardView>
+   <ProgressBar ns0:id="@+id/progressWifi" ns0:layout_width="match_parent" ns0:layout_height="4dp" style="@style/Widget.AppCompat.ProgressBar.Horizontal" ns0:indeterminate="true" ns0:visibility="gone" ns0:layout_marginBottom="4dp" />
+   <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardTransferProgress" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardCornerRadius="12dp" ns0:layout_marginBottom="12dp" ns0:visibility="gone">
+      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
+         <TextView ns0:id="@+id/tvTransferFileName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="" ns0:textAppearance="?attr/textAppearanceLabelMedium" ns0:maxLines="1" ns0:ellipsize="middle" ns0:layout_marginBottom="8dp" />
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical">
+            <ProgressBar ns0:id="@+id/progressTransfer" style="@style/Widget.AppCompat.ProgressBar.Horizontal" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:indeterminate="false" ns0:max="100" ns0:progress="0" ns0:layout_marginEnd="8dp" />
+            <TextView ns0:id="@+id/tvTransferPercent" ns0:layout_width="40dp" ns0:layout_height="wrap_content" ns0:text="0%" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:gravity="end" />
+         </LinearLayout>
+         <TextView ns0:id="@+id/tvTransferBytes" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:layout_marginTop="4dp" />
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginTop="6dp">
+            <TextView ns0:id="@+id/tvTransferSpeed" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorPrimary" />
+            <com.google.android.material.button.MaterialButton ns0:id="@+id/btnCancelTransfer" style="@style/Widget.Material3.Button.TextButton" ns0:layout_width="wrap_content" ns0:layout_height="32dp" ns0:minWidth="0dp" ns0:paddingHorizontal="8dp" ns0:text="@string/titan_ui_92751e74cbab" ns0:textColor="?attr/colorError" />
+         </LinearLayout>
+      </LinearLayout>
+   </com.google.android.material.card.MaterialCardView>
+   <TextView ns0:id="@+id/tvPeerCount" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_bba87dc120a7" ns0:textAppearance="?attr/textAppearanceLabelMedium" ns0:paddingVertical="4dp" />
+   <androidx.recyclerview.widget.RecyclerView ns0:id="@+id/rvPeers" ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1" />
+   <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_7b15170ca2b5" ns0:textAppearance="?attr/textAppearanceLabelMedium" ns0:paddingTop="8dp" ns0:paddingBottom="4dp" />
+   <ScrollView ns0:layout_width="match_parent" ns0:layout_height="120dp" ns0:background="?attr/colorSurfaceVariant" ns0:padding="6dp">
+      <TextView ns0:id="@+id/tvLog" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:fontFamily="monospace" ns0:textAppearance="?attr/textAppearanceBodySmall" />
+   </ScrollView>
 </LinearLayout>

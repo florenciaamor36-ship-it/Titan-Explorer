@@ -1,95 +1,12 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="horizontal"
-    android:gravity="center_vertical"
-    android:paddingTop="10dp"
-    android:paddingBottom="10dp"
-    android:paddingStart="2dp"
-    android:paddingEnd="2dp">
-
-    <!-- Chapter number badge -->
-    <TextView
-        android:id="@+id/tvChapterNum"
-        android:layout_width="28dp"
-        android:layout_height="28dp"
-        android:gravity="center"
-        android:text="1"
-        android:textAppearance="?attr/textAppearanceLabelSmall"
-        android:textColor="?attr/colorOnPrimary"
-        android:background="@drawable/shape_circle_accent"
-        android:layout_marginEnd="10dp"/>
-
-    <!-- Title + source + state -->
-    <LinearLayout
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_weight="1"
-        android:orientation="vertical"
-        android:layout_marginEnd="4dp">
-
-        <TextView
-            android:id="@+id/tvChapterTitle"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Chapter Title"
-            android:textAppearance="?attr/textAppearanceTitleSmall"
-            android:maxLines="1"
-            android:ellipsize="end"
-            android:drawablePadding="4dp"/>
-
-        <TextView
-            android:id="@+id/tvChapterSource"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="file.pdf  ·  PDF"
-            android:textAppearance="?attr/textAppearanceBodySmall"
-            android:textColor="?attr/colorOnSurfaceVariant"
-            android:maxLines="1"
-            android:ellipsize="end"/>
-
-        <TextView
-            android:id="@+id/tvChapterState"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="✓ Done  3 pages"
-            android:textAppearance="?attr/textAppearanceBodySmall"
-            android:visibility="gone"/>
-    </LinearLayout>
-
-    <!-- Move up -->
-    <ImageButton
-        android:id="@+id/btnMoveUp"
-        android:layout_width="32dp"
-        android:layout_height="32dp"
-        android:src="@drawable/ic_chevron_right"
-        android:rotation="-90"
-        android:background="?attr/selectableItemBackgroundBorderless"
-        android:contentDescription="Move up"
-        app:tint="?attr/colorOnSurfaceVariant"/>
-
-    <!-- Move down -->
-    <ImageButton
-        android:id="@+id/btnMoveDown"
-        android:layout_width="32dp"
-        android:layout_height="32dp"
-        android:src="@drawable/ic_chevron_right"
-        android:rotation="90"
-        android:background="?attr/selectableItemBackgroundBorderless"
-        android:contentDescription="Move down"
-        app:tint="?attr/colorOnSurfaceVariant"/>
-
-    <!-- Remove -->
-    <ImageButton
-        android:id="@+id/btnRemoveChapter"
-        android:layout_width="32dp"
-        android:layout_height="32dp"
-        android:src="@drawable/ic_close"
-        android:background="?attr/selectableItemBackgroundBorderless"
-        android:contentDescription="Remove chapter"
-        app:tint="?attr/colorError"/>
-
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingTop="10dp" ns0:paddingBottom="10dp" ns0:paddingStart="2dp" ns0:paddingEnd="2dp">
+   <TextView ns0:id="@+id/tvChapterNum" ns0:layout_width="28dp" ns0:layout_height="28dp" ns0:gravity="center" ns0:text="1" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnPrimary" ns0:background="@drawable/shape_circle_accent" ns0:layout_marginEnd="10dp" />
+   <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical" ns0:layout_marginEnd="4dp">
+      <TextView ns0:id="@+id/tvChapterTitle" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_168cf198a0c0" ns0:textAppearance="?attr/textAppearanceTitleSmall" ns0:maxLines="1" ns0:ellipsize="end" ns0:drawablePadding="4dp" />
+      <TextView ns0:id="@+id/tvChapterSource" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_f54637edde08" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:maxLines="1" ns0:ellipsize="end" />
+      <TextView ns0:id="@+id/tvChapterState" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_cd00e871fc85" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:visibility="gone" />
+   </LinearLayout>
+   <ImageButton ns0:id="@+id/btnMoveUp" ns0:layout_width="32dp" ns0:layout_height="32dp" ns0:src="@drawable/ic_chevron_right" ns0:rotation="-90" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:contentDescription="@string/titan_ui_00f455ae4381" ns1:tint="?attr/colorOnSurfaceVariant" />
+   <ImageButton ns0:id="@+id/btnMoveDown" ns0:layout_width="32dp" ns0:layout_height="32dp" ns0:src="@drawable/ic_chevron_right" ns0:rotation="90" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:contentDescription="@string/titan_ui_3f48d28d9360" ns1:tint="?attr/colorOnSurfaceVariant" />
+   <ImageButton ns0:id="@+id/btnRemoveChapter" ns0:layout_width="32dp" ns0:layout_height="32dp" ns0:src="@drawable/ic_close" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:contentDescription="@string/titan_ui_9ac890cfc403" ns1:tint="?attr/colorError" />
 </LinearLayout>

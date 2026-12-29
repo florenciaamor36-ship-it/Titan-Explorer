@@ -1,399 +1,152 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.core.widget.NestedScrollView
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent" android:layout_height="match_parent"
-    android:background="?attr/colorSurface"
-    android:clipToPadding="false">
-
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:orientation="vertical" android:padding="16dp" android:paddingBottom="24dp">
-
-        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:text="Storage Tools" android:textAppearance="?attr/textAppearanceHeadlineSmall"
-            android:layout_marginBottom="16dp"/>
-
-        <!-- Duplicates -->
-        <com.google.android.material.card.MaterialCardView android:id="@+id/cardDuplicates"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
-                <ImageView android:layout_width="40dp" android:layout_height="40dp"
-                    android:src="@drawable/ic_content_copy" android:background="@drawable/bg_icon_rounded"
-                    android:padding="8dp" app:tint="@color/category_archive"/>
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Duplicate Finder" android:textAppearance="?attr/textAppearanceTitleMedium"/>
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Find identical files wasting your storage"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"/>
-                </LinearLayout>
-                <ImageView android:layout_width="20dp" android:layout_height="20dp"
-                    android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+<?xml version='1.0' encoding='utf-8'?>
+<androidx.core.widget.NestedScrollView xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="?attr/colorSurface" ns0:clipToPadding="false">
+   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp" ns0:paddingBottom="24dp">
+      <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_660bea7f2208" ns0:textAppearance="?attr/textAppearanceHeadlineSmall" ns0:layout_marginBottom="16dp" />
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardDuplicates" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns0:clickable="true" ns0:focusable="true" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:padding="20dp">
+            <ImageView ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:src="@drawable/ic_content_copy" ns0:background="@drawable/bg_icon_rounded" ns0:padding="8dp" ns1:tint="@color/category_archive" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_3e32daaeefbe" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_5beb9893dc9a" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Large Files -->
-        <com.google.android.material.card.MaterialCardView android:id="@+id/cardLargeFiles"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
-                <ImageView android:layout_width="40dp" android:layout_height="40dp"
-                    android:src="@drawable/ic_storage" android:background="@drawable/bg_icon_rounded"
-                    android:padding="8dp" app:tint="@color/category_video"/>
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Large Files" android:textAppearance="?attr/textAppearanceTitleMedium"/>
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Find files taking the most space"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"/>
-                </LinearLayout>
-                <ImageView android:layout_width="20dp" android:layout_height="20dp"
-                    android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+            <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns1:tint="?attr/colorOnSurfaceVariant" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardLargeFiles" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns0:clickable="true" ns0:focusable="true" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:padding="20dp">
+            <ImageView ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:src="@drawable/ic_storage" ns0:background="@drawable/bg_icon_rounded" ns0:padding="8dp" ns1:tint="@color/category_video" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_7ce14471fad3" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_3f86813b60fa" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Storage Analysis -->
-        <com.google.android.material.card.MaterialCardView android:id="@+id/cardStorageAnalysis"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
-                <ImageView android:layout_width="40dp" android:layout_height="40dp"
-                    android:src="@drawable/ic_storage" android:background="@drawable/bg_icon_rounded"
-                    android:padding="8dp" app:tint="@color/category_image"/>
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Storage Analysis" android:textAppearance="?attr/textAppearanceTitleMedium"/>
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="See storage breakdown by file type"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"/>
-                </LinearLayout>
-                <ImageView android:layout_width="20dp" android:layout_height="20dp"
-                    android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+            <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns1:tint="?attr/colorOnSurfaceVariant" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardStorageAnalysis" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns0:clickable="true" ns0:focusable="true" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:padding="20dp">
+            <ImageView ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:src="@drawable/ic_storage" ns0:background="@drawable/bg_icon_rounded" ns0:padding="8dp" ns1:tint="@color/category_image" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_b4eec762d838" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_8f7ae838dc99" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Empty Folders -->
-        <com.google.android.material.card.MaterialCardView android:id="@+id/cardEmptyFolders"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
-                <ImageView android:layout_width="40dp" android:layout_height="40dp"
-                    android:src="@drawable/ic_folder_open" android:background="@drawable/bg_icon_rounded"
-                    android:padding="8dp" app:tint="@color/category_audio"/>
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Empty Folders" android:textAppearance="?attr/textAppearanceTitleMedium"/>
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Find and delete empty directories"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"/>
-                </LinearLayout>
-                <ImageView android:layout_width="20dp" android:layout_height="20dp"
-                    android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+            <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns1:tint="?attr/colorOnSurfaceVariant" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardEmptyFolders" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns0:clickable="true" ns0:focusable="true" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:padding="20dp">
+            <ImageView ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:src="@drawable/ic_folder_open" ns0:background="@drawable/bg_icon_rounded" ns0:padding="8dp" ns1:tint="@color/category_audio" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_40dcc8811854" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_dce9b77b0efb" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Recent Files -->
-        <com.google.android.material.card.MaterialCardView android:id="@+id/cardRecentFiles"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
-                <ImageView android:layout_width="40dp" android:layout_height="40dp"
-                    android:src="@drawable/ic_history" android:background="@drawable/bg_icon_rounded"
-                    android:padding="8dp" app:tint="@color/category_document"/>
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Recently Modified" android:textAppearance="?attr/textAppearanceTitleMedium"/>
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Files changed in the last 7 days"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"/>
-                </LinearLayout>
-                <ImageView android:layout_width="20dp" android:layout_height="20dp"
-                    android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+            <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns1:tint="?attr/colorOnSurfaceVariant" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardRecentFiles" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:clickable="true" ns0:focusable="true" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:padding="20dp">
+            <ImageView ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:src="@drawable/ic_history" ns0:background="@drawable/bg_icon_rounded" ns0:padding="8dp" ns1:tint="@color/category_document" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_d18d59e656c0" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_39f8f28f7267" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-
-        <!-- Recycle Bin -->
-        <com.google.android.material.card.MaterialCardView android:id="@+id/cardRecycleBin"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginTop="12dp" android:layout_marginBottom="12dp"
-            android:clickable="true" android:focusable="true" app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
-                <ImageView android:layout_width="40dp" android:layout_height="40dp"
-                    android:src="@drawable/ic_delete" android:background="@drawable/bg_icon_rounded"
-                    android:padding="8dp" app:tint="?attr/colorError"/>
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Recycle Bin" android:textAppearance="?attr/textAppearanceTitleMedium"/>
-                    <TextView android:id="@+id/tvTrashSummary"
-                        android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Deleted files waiting for removal"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"/>
-                </LinearLayout>
-                <ImageView android:layout_width="20dp" android:layout_height="20dp"
-                    android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+            <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns1:tint="?attr/colorOnSurfaceVariant" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardRecycleBin" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="12dp" ns0:layout_marginBottom="12dp" ns0:clickable="true" ns0:focusable="true" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:padding="20dp">
+            <ImageView ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:src="@drawable/ic_delete" ns0:background="@drawable/bg_icon_rounded" ns0:padding="8dp" ns1:tint="?attr/colorError" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_f8e927640807" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+               <TextView ns0:id="@+id/tvTrashSummary" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_4be7203bedc7" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Storage Disk Map (Treemap) -->
-        <com.google.android.material.card.MaterialCardView android:id="@+id/cardDiskMap"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
-                <ImageView android:layout_width="40dp" android:layout_height="40dp"
-                    android:src="@drawable/ic_storage" android:background="@drawable/bg_icon_rounded"
-                    android:padding="8dp" app:tint="@color/category_apk"/>
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Disk Map" android:textAppearance="?attr/textAppearanceTitleMedium"/>
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Visual treemap of what is using space"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"/>
-                </LinearLayout>
-                <ImageView android:layout_width="20dp" android:layout_height="20dp"
-                    android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+            <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns1:tint="?attr/colorOnSurfaceVariant" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardDiskMap" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns0:clickable="true" ns0:focusable="true" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:padding="20dp">
+            <ImageView ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:src="@drawable/ic_storage" ns0:background="@drawable/bg_icon_rounded" ns0:padding="8dp" ns1:tint="@color/category_apk" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_95638a6e1c0a" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_c2a8b41c7031" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- ── Security & Privacy Divider ─────────────────────────── -->
-        <com.google.android.material.divider.MaterialDivider
-            android:id="@+id/dividerSecurityPrivacy"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
-            android:layout_marginBottom="4dp"/>
-
-        <TextView android:id="@+id/tvSecurityPrivacyHeader"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:text="Security &amp; Privacy"
-            android:textAppearance="?attr/textAppearanceHeadlineSmall"
-            android:layout_marginBottom="16dp" android:layout_marginTop="8dp"/>
-
-        <!-- Secure Vault -->
-        <com.google.android.material.card.MaterialCardView android:id="@+id/cardSecureVault"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
-                <ImageView android:layout_width="40dp" android:layout_height="40dp"
-                    android:src="@drawable/ic_lock_silent_mode_off"
-                    android:background="@drawable/bg_icon_rounded"
-                    android:padding="8dp" app:tint="?attr/colorPrimary"/>
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Secure Vault" android:textAppearance="?attr/textAppearanceTitleMedium"/>
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="AES-256 encrypted private storage"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"/>
-                </LinearLayout>
-                <ImageView android:layout_width="20dp" android:layout_height="20dp"
-                    android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+            <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns1:tint="?attr/colorOnSurfaceVariant" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.divider.MaterialDivider ns0:id="@+id/dividerSecurityPrivacy" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="4dp" ns0:layout_marginBottom="4dp" />
+      <TextView ns0:id="@+id/tvSecurityPrivacyHeader" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_1ee25c6ccfa3" ns0:textAppearance="?attr/textAppearanceHeadlineSmall" ns0:layout_marginBottom="16dp" ns0:layout_marginTop="8dp" />
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardSecureVault" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns0:clickable="true" ns0:focusable="true" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:padding="20dp">
+            <ImageView ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:src="@drawable/ic_lock_silent_mode_off" ns0:background="@drawable/bg_icon_rounded" ns0:padding="8dp" ns1:tint="?attr/colorPrimary" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_31ad709167c4" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_c4eb0ec8395f" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- eBook Builder -->
-        <com.google.android.material.card.MaterialCardView android:id="@+id/cardEbookBuilder"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
-                <ImageView android:layout_width="40dp" android:layout_height="40dp"
-                    android:src="@drawable/ic_file_document"
-                    android:background="@drawable/bg_icon_rounded"
-                    android:padding="8dp" app:tint="@color/category_document"/>
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="ePub eBook Builder" android:textAppearance="?attr/textAppearanceTitleMedium"/>
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Convert PDF, DOCX, TXT &amp; more into .epub"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"/>
-                </LinearLayout>
-                <ImageView android:layout_width="20dp" android:layout_height="20dp"
-                    android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+            <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns1:tint="?attr/colorOnSurfaceVariant" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardEbookBuilder" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns0:clickable="true" ns0:focusable="true" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:padding="20dp">
+            <ImageView ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:src="@drawable/ic_file_document" ns0:background="@drawable/bg_icon_rounded" ns0:padding="8dp" ns1:tint="@color/category_document" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_1465d193afc0" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_0d31adfce661" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Publisher Tool -->
-        <com.google.android.material.card.MaterialCardView android:id="@+id/cardPublisherTool"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
-                <ImageView android:layout_width="40dp" android:layout_height="40dp"
-                    android:src="@drawable/ic_share"
-                    android:background="@drawable/bg_icon_rounded"
-                    android:padding="8dp" app:tint="@color/category_archive"/>
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Publisher Tool" android:textAppearance="?attr/textAppearanceTitleMedium"/>
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Encrypt files for a specific device"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"/>
-                </LinearLayout>
-                <ImageView android:layout_width="20dp" android:layout_height="20dp"
-                    android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+            <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns1:tint="?attr/colorOnSurfaceVariant" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardPublisherTool" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns0:clickable="true" ns0:focusable="true" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:padding="20dp">
+            <ImageView ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:src="@drawable/ic_share" ns0:background="@drawable/bg_icon_rounded" ns0:padding="8dp" ns1:tint="@color/category_archive" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_7952d430b5f8" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_0e7642f2110f" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- ── Connectivity Divider ──────────────────────────── -->
-        <com.google.android.material.divider.MaterialDivider
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
-            android:layout_marginBottom="4dp"/>
-
-        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:text="Connectivity"
-            android:textAppearance="?attr/textAppearanceHeadlineSmall"
-            android:layout_marginBottom="16dp" android:layout_marginTop="8dp"/>
-
-        <!-- Network Browser -->
-        <com.google.android.material.card.MaterialCardView android:id="@+id/cardNetwork"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
-                <ImageView android:layout_width="40dp" android:layout_height="40dp"
-                    android:src="@drawable/ic_download"
-                    android:background="@drawable/bg_icon_rounded"
-                    android:padding="8dp" app:tint="@color/category_archive"/>
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Network Browser" android:textAppearance="?attr/textAppearanceTitleMedium"/>
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="FTP · WebDAV · SMB · Cloud"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"/>
-                </LinearLayout>
-                <ImageView android:layout_width="20dp" android:layout_height="20dp"
-                    android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+            <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns1:tint="?attr/colorOnSurfaceVariant" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.divider.MaterialDivider ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="4dp" ns0:layout_marginBottom="4dp" />
+      <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_046aed21659e" ns0:textAppearance="?attr/textAppearanceHeadlineSmall" ns0:layout_marginBottom="16dp" ns0:layout_marginTop="8dp" />
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardNetwork" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns0:clickable="true" ns0:focusable="true" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:padding="20dp">
+            <ImageView ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:src="@drawable/ic_download" ns0:background="@drawable/bg_icon_rounded" ns0:padding="8dp" ns1:tint="@color/category_archive" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_46074053d92f" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_35047fb57173" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- ── Power User Divider ────────────────────────────── -->
-        <com.google.android.material.divider.MaterialDivider
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
-            android:layout_marginBottom="4dp"/>
-
-        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:text="Power User"
-            android:textAppearance="?attr/textAppearanceHeadlineSmall"
-            android:layout_marginBottom="16dp" android:layout_marginTop="8dp"/>
-
-        <!-- FTP Server -->
-        <com.google.android.material.card.MaterialCardView android:id="@+id/cardFtpServer"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
-                <ImageView android:layout_width="40dp" android:layout_height="40dp"
-                    android:src="@drawable/ic_storage"
-                    android:background="@drawable/bg_icon_rounded"
-                    android:padding="8dp" app:tint="@color/category_video"/>
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="FTP Server" android:textAppearance="?attr/textAppearanceTitleMedium"/>
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Serve files to any PC on Wi-Fi"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"/>
-                </LinearLayout>
-                <ImageView android:layout_width="20dp" android:layout_height="20dp"
-                    android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+            <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns1:tint="?attr/colorOnSurfaceVariant" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.divider.MaterialDivider ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="4dp" ns0:layout_marginBottom="4dp" />
+      <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_5390db215155" ns0:textAppearance="?attr/textAppearanceHeadlineSmall" ns0:layout_marginBottom="16dp" ns0:layout_marginTop="8dp" />
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardFtpServer" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns0:clickable="true" ns0:focusable="true" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:padding="20dp">
+            <ImageView ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:src="@drawable/ic_storage" ns0:background="@drawable/bg_icon_rounded" ns0:padding="8dp" ns1:tint="@color/category_video" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_0f9645eabb24" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_ddcd3566232d" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- App Manager -->
-        <com.google.android.material.card.MaterialCardView android:id="@+id/cardAppManager"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
-                <ImageView android:layout_width="40dp" android:layout_height="40dp"
-                    android:src="@drawable/ic_file_apk"
-                    android:background="@drawable/bg_icon_rounded"
-                    android:padding="8dp" app:tint="@color/category_apk"/>
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="App Manager" android:textAppearance="?attr/textAppearanceTitleMedium"/>
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Browse, backup and uninstall apps"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"/>
-                </LinearLayout>
-                <ImageView android:layout_width="20dp" android:layout_height="20dp"
-                    android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+            <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns1:tint="?attr/colorOnSurfaceVariant" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardAppManager" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns0:clickable="true" ns0:focusable="true" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:padding="20dp">
+            <ImageView ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:src="@drawable/ic_file_apk" ns0:background="@drawable/bg_icon_rounded" ns0:padding="8dp" ns1:tint="@color/category_apk" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_75a284dc43e9" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_86212fa2d147" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Dual-Pane View -->
-        <com.google.android.material.card.MaterialCardView android:id="@+id/cardDualPane"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp">
-                <ImageView android:layout_width="40dp" android:layout_height="40dp"
-                    android:src="@drawable/ic_view_list"
-                    android:background="@drawable/bg_icon_rounded"
-                    android:padding="8dp" app:tint="@color/category_apk"/>
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Dual-Pane View" android:textAppearance="?attr/textAppearanceTitleMedium"/>
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Browse two folders side by side"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"/>
-                </LinearLayout>
-                <ImageView android:layout_width="20dp" android:layout_height="20dp"
-                    android:src="@drawable/ic_chevron_right" app:tint="?attr/colorOnSurfaceVariant"/>
+            <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns1:tint="?attr/colorOnSurfaceVariant" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardDualPane" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns0:clickable="true" ns0:focusable="true" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:padding="20dp">
+            <ImageView ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:src="@drawable/ic_view_list" ns0:background="@drawable/bg_icon_rounded" ns0:padding="8dp" ns1:tint="@color/category_apk" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_bd1cd790c6ee" ns0:textAppearance="?attr/textAppearanceTitleMedium" />
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_9086a0b0a280" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-    </LinearLayout>
+            <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_chevron_right" ns1:tint="?attr/colorOnSurfaceVariant" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+   </LinearLayout>
 </androidx.core.widget.NestedScrollView>

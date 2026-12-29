@@ -2,17 +2,17 @@
 <resources>
     <!-- Material3 Color Tokens (Light theme) -->
     <!-- Primary: deep slate-grey — professional, neutral, not blue -->
-    <color name="md_theme_primary">#37474F</color>
+    <color name="md_theme_primary">#18365C</color>
     <color name="md_theme_onPrimary">#FFFFFF</color>
-    <color name="md_theme_primaryContainer">#ECEFF1</color>
+    <color name="md_theme_primaryContainer">#F4E8C1</color>
     <color name="md_theme_onPrimaryContainer">#1A1C1E</color>
-    <color name="md_theme_secondary">#546E7A</color>
+    <color name="md_theme_secondary">#A86E16</color>
     <color name="md_theme_onSecondary">#FFFFFF</color>
-    <color name="md_theme_secondaryContainer">#E8EAED</color>
+    <color name="md_theme_secondaryContainer">#F7E8BE</color>
     <color name="md_theme_onSecondaryContainer">#1A1C1E</color>
-    <color name="md_theme_tertiary">#455A64</color>
+    <color name="md_theme_tertiary">#D69B2D</color>
     <color name="md_theme_onTertiary">#FFFFFF</color>
-    <color name="md_theme_tertiaryContainer">#ECEFF1</color>
+    <color name="md_theme_tertiaryContainer">#F4E8C1</color>
     <color name="md_theme_onTertiaryContainer">#1A1C1E</color>
     <color name="md_theme_error">#BA1A1A</color>
     <color name="md_theme_onError">#FFFFFF</color>

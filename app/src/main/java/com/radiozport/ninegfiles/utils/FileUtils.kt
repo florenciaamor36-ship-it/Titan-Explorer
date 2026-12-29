@@ -45,7 +45,7 @@ object FileUtils {
         val diff = now - timestamp
 
         return when {
-            diff < 60_000 -> "Just now"
+            diff < 60_000 -> "Ahora mismo"
             diff < 3_600_000 -> "${diff / 60_000} minutes ago"
             diff < 86_400_000 -> "${diff / 3_600_000} hours ago"
             diff < 7 * 86_400_000L -> "${diff / 86_400_000} days ago"
@@ -67,7 +67,7 @@ object FileUtils {
             }
             digest.digest().joinToString("") { "%02x".format(it) }
         } catch (e: Exception) {
-            "N/A"
+            "No disponible"
         }
     }
 
@@ -83,7 +83,7 @@ object FileUtils {
             }
             digest.digest().joinToString("") { "%02x".format(it) }
         } catch (e: Exception) {
-            "N/A"
+            "No disponible"
         }
     }
 
@@ -157,7 +157,7 @@ object FileUtils {
 
     fun copyPathToClipboard(context: Context, path: String) {
         val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-        clipboard.setPrimaryClip(ClipData.newPlainText("File Path", path))
+        clipboard.setPrimaryClip(ClipData.newPlainText("Ruta del archivo", path))
     }
 
     // ─── File Detection ───────────────────────────────────────────────────

@@ -104,13 +104,13 @@ class FileOperationService : Service() {
                 ACTION_COPY -> repo.copyFiles(files, destination, onProgress = { progress ->
                     if (progress is OperationResult.Progress) {
                         val pct = (progress.current * 100 / progress.total.coerceAtLeast(1))
-                        updateNotification(buildProgressText("Copying", progress), pct)
+                        updateNotification(buildProgressText("Copiando", progress), pct)
                     }
                 })
                 ACTION_MOVE -> repo.moveFiles(files, destination, onProgress = { progress ->
                     if (progress is OperationResult.Progress) {
                         val pct = (progress.current * 100 / progress.total.coerceAtLeast(1))
-                        updateNotification(buildProgressText("Moving", progress), pct)
+                        updateNotification(buildProgressText("Moviendo", progress), pct)
                     }
                 })
                 ACTION_DELETE -> repo.deleteFiles(files) { progress ->
@@ -131,13 +131,13 @@ class FileOperationService : Service() {
                         updateNotification("Compressing: ${progress.currentFile}", pct)
                     }
                 }
-                else -> OperationResult.Failure("Unknown action")
+                else -> OperationResult.Failure("Acción desconocida")
             }
 
             val msg = when (result) {
                 is OperationResult.Success -> result.message
                 is OperationResult.Failure -> "Failed: ${result.error}"
-                else -> "Done"
+                else -> "Listo"
             }
 
             showCompletionNotification(msg)
@@ -204,14 +204,14 @@ class FileOperationService : Service() {
         )
 
         return NotificationCompat.Builder(this, CHANNEL_ID)
-            .setContentTitle("File Manager Pro")
+            .setContentTitle("Titán Explorer")
             .setContentText(text)
             .setSmallIcon(R.drawable.ic_folder)
             .setProgress(100, progress, progress == 0)
             .setOngoing(true)
             .setOnlyAlertOnce(true)
             .setContentIntent(openIntent)
-            .addAction(R.drawable.ic_close, "Cancel", cancelIntent)
+            .addAction(R.drawable.ic_close, "Cancelar", cancelIntent)
             .build()
     }
 
@@ -228,7 +228,7 @@ class FileOperationService : Service() {
         )
 
         val notification = NotificationCompat.Builder(this, CHANNEL_ID)
-            .setContentTitle("Operation Complete")
+            .setContentTitle("Operación completada")
             .setContentText(message)
             .setSmallIcon(R.drawable.ic_folder)
             .setAutoCancel(true)

@@ -10,7 +10,7 @@ android {
     compileSdk 35
 
     defaultConfig {
-        applicationId "com.radiozport.ninegfiles"
+        applicationId "ar.laclaveargentina.titanexplorer"
         minSdk 29
         targetSdk 35
         versionCode 28
@@ -29,7 +29,7 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             android.applicationVariants.all { variant ->
                 variant.outputs.all { output ->
-                    outputFileName = "9GFiles_v${defaultConfig.versionName}_release.apk"
+                    outputFileName = "TitanExplorer_v${defaultConfig.versionName}_release.apk"
                 }
             }
         }

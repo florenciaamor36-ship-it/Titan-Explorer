@@ -1,235 +1,33 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="vertical"
-    android:background="?attr/colorSurfaceVariant"
-    android:padding="8dp">
-
-    <!-- Video surface -->
-    <FrameLayout
-        android:id="@+id/surfaceContainer"
-        android:layout_width="match_parent"
-        android:layout_height="200dp"
-        android:background="#000000"
-        android:visibility="gone">
-
-        <SurfaceView
-            android:id="@+id/surfaceView"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_gravity="center" />
-
-        <!-- Full-screen toggle — only meaningful for video -->
-        <ImageButton
-            android:id="@+id/btnFullscreen"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_gravity="bottom|end"
-            android:layout_margin="6dp"
-            android:src="@drawable/ic_fullscreen"
-            android:background="#66000000"
-            android:padding="6dp"
-            android:contentDescription="Full screen" />
-    </FrameLayout>
-
-    <!-- Preparing indicator -->
-    <com.google.android.material.progressindicator.LinearProgressIndicator
-        android:id="@+id/progressPrepare"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:indeterminate="true" />
-
-    <!-- Error -->
-    <TextView
-        android:id="@+id/tvError"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:padding="8dp"
-        android:textColor="?attr/colorError"
-        android:visibility="gone" />
-
-    <!-- Album art (audio only; hidden for video) -->
-    <ImageView
-        android:id="@+id/ivAlbumArt"
-        android:layout_width="128dp"
-        android:layout_height="128dp"
-        android:layout_gravity="center_horizontal"
-        android:layout_marginTop="8dp"
-        android:layout_marginBottom="4dp"
-        android:scaleType="centerCrop"
-        android:src="@drawable/ic_file_audio"
-        android:visibility="gone" />
-
-    <!-- Now-playing title -->
-    <TextView
-        android:id="@+id/tvNowPlaying"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:paddingStart="8dp"
-        android:paddingEnd="8dp"
-        android:paddingTop="4dp"
-        android:ellipsize="marquee"
-        android:singleLine="true"
-        android:textAppearance="?attr/textAppearanceLabelMedium"
-        android:visibility="gone" />
-
-    <!-- Queue position label  e.g. "2 / 14" -->
-    <TextView
-        android:id="@+id/tvQueuePosition"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:paddingStart="8dp"
-        android:paddingEnd="8dp"
-        android:textAppearance="?attr/textAppearanceLabelSmall"
-        android:textColor="?attr/colorOnSurfaceVariant"
-        android:visibility="gone" />
-
-    <!-- Player controls -->
-    <LinearLayout
-        android:id="@+id/playerControls"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:visibility="gone">
-
-        <!-- Seek bar row -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center_vertical"
-            android:paddingStart="8dp"
-            android:paddingEnd="8dp">
-
-            <TextView
-                android:id="@+id/tvCurrentTime"
-                android:layout_width="44dp"
-                android:layout_height="wrap_content"
-                android:text="0:00"
-                android:textAppearance="?attr/textAppearanceLabelSmall"
-                android:gravity="end" />
-
-            <SeekBar
-                android:id="@+id/seekBar"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:layout_marginStart="8dp"
-                android:layout_marginEnd="8dp" />
-
-            <TextView
-                android:id="@+id/tvTotalTime"
-                android:layout_width="44dp"
-                android:layout_height="wrap_content"
-                android:text="0:00"
-                android:textAppearance="?attr/textAppearanceLabelSmall" />
-        </LinearLayout>
-
-        <!-- Button row: Prev · Rewind · Play · FF · Next · Cast -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center"
-            android:paddingBottom="8dp">
-
-            <ImageButton
-                android:id="@+id/btnPrevious"
-                android:layout_width="48dp"
-                android:layout_height="48dp"
-                android:src="@android:drawable/ic_media_previous"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:contentDescription="Previous track" />
-
-            <ImageButton
-                android:id="@+id/btnRewind"
-                android:layout_width="48dp"
-                android:layout_height="48dp"
-                android:src="@android:drawable/ic_media_rew"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:contentDescription="Rewind 10s" />
-
-            <ImageButton
-                android:id="@+id/btnPlay"
-                android:layout_width="64dp"
-                android:layout_height="64dp"
-                android:src="@android:drawable/ic_media_play"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:contentDescription="Play / Pause" />
-
-            <ImageButton
-                android:id="@+id/btnFastForward"
-                android:layout_width="48dp"
-                android:layout_height="48dp"
-                android:src="@android:drawable/ic_media_ff"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:contentDescription="Fast-forward 10s" />
-
-            <ImageButton
-                android:id="@+id/btnNext"
-                android:layout_width="48dp"
-                android:layout_height="48dp"
-                android:src="@android:drawable/ic_media_next"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:contentDescription="Next track" />
-
-            <!-- Cast button — lights up when Cast devices are on the same Wi-Fi -->
-            <androidx.mediarouter.app.MediaRouteButton
-                android:id="@+id/btnCast"
-                android:layout_width="48dp"
-                android:layout_height="48dp"
-                android:layout_marginStart="8dp"
-                android:mediaRouteTypes="user"
-                android:contentDescription="Cast to Chromecast" />
-        </LinearLayout>
-
-        <!-- Second row: Speed / Repeat / Shuffle / Sleep -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center"
-            android:paddingTop="4dp"
-            android:paddingBottom="8dp">
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnSpeed"
-                style="@style/Widget.Material3.Button.TextButton"
-                android:layout_width="wrap_content"
-                android:layout_height="40dp"
-                android:text="1.0×"
-                android:textSize="13sp"
-                android:layout_marginEnd="8dp"
-                android:contentDescription="Playback speed" />
-
-            <ImageButton
-                android:id="@+id/btnRepeat"
-                android:layout_width="40dp"
-                android:layout_height="40dp"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:src="@drawable/ic_menu_directions"
-                android:contentDescription="Repeat mode"
-                android:layout_marginEnd="8dp" />
-
-            <ImageButton
-                android:id="@+id/btnShuffle"
-                android:layout_width="40dp"
-                android:layout_height="40dp"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:src="@drawable/ic_tune"
-                android:contentDescription="Shuffle"
-                android:layout_marginEnd="8dp" />
-
-            <ImageButton
-                android:id="@+id/btnSleepTimer"
-                android:layout_width="40dp"
-                android:layout_height="40dp"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:src="@drawable/ic_history"
-                android:contentDescription="Sleep timer" />
-
-        </LinearLayout>
-    </LinearLayout>
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:background="?attr/colorSurfaceVariant" ns0:padding="8dp">
+   <FrameLayout ns0:id="@+id/surfaceContainer" ns0:layout_width="match_parent" ns0:layout_height="200dp" ns0:background="#000000" ns0:visibility="gone">
+      <SurfaceView ns0:id="@+id/surfaceView" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:layout_gravity="center" />
+      <ImageButton ns0:id="@+id/btnFullscreen" ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:layout_gravity="bottom|end" ns0:layout_margin="6dp" ns0:src="@drawable/ic_fullscreen" ns0:background="#66000000" ns0:padding="6dp" ns0:contentDescription="@string/titan_ui_f0bc647ed2c8" />
+   </FrameLayout>
+   <com.google.android.material.progressindicator.LinearProgressIndicator ns0:id="@+id/progressPrepare" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:indeterminate="true" />
+   <TextView ns0:id="@+id/tvError" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:padding="8dp" ns0:textColor="?attr/colorError" ns0:visibility="gone" />
+   <ImageView ns0:id="@+id/ivAlbumArt" ns0:layout_width="128dp" ns0:layout_height="128dp" ns0:layout_gravity="center_horizontal" ns0:layout_marginTop="8dp" ns0:layout_marginBottom="4dp" ns0:scaleType="centerCrop" ns0:src="@drawable/ic_file_audio" ns0:visibility="gone" />
+   <TextView ns0:id="@+id/tvNowPlaying" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:paddingStart="8dp" ns0:paddingEnd="8dp" ns0:paddingTop="4dp" ns0:ellipsize="marquee" ns0:singleLine="true" ns0:textAppearance="?attr/textAppearanceLabelMedium" ns0:visibility="gone" />
+   <TextView ns0:id="@+id/tvQueuePosition" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:paddingStart="8dp" ns0:paddingEnd="8dp" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:visibility="gone" />
+   <LinearLayout ns0:id="@+id/playerControls" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:visibility="gone">
+      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingStart="8dp" ns0:paddingEnd="8dp">
+         <TextView ns0:id="@+id/tvCurrentTime" ns0:layout_width="44dp" ns0:layout_height="wrap_content" ns0:text="0:00" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:gravity="end" />
+         <SeekBar ns0:id="@+id/seekBar" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="8dp" ns0:layout_marginEnd="8dp" />
+         <TextView ns0:id="@+id/tvTotalTime" ns0:layout_width="44dp" ns0:layout_height="wrap_content" ns0:text="0:00" ns0:textAppearance="?attr/textAppearanceLabelSmall" />
+      </LinearLayout>
+      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center" ns0:paddingBottom="8dp">
+         <ImageButton ns0:id="@+id/btnPrevious" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:src="@android:drawable/ic_media_previous" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:contentDescription="@string/titan_ui_e54d019861ec" />
+         <ImageButton ns0:id="@+id/btnRewind" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:src="@android:drawable/ic_media_rew" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:contentDescription="@string/titan_ui_3401a7cf187d" />
+         <ImageButton ns0:id="@+id/btnPlay" ns0:layout_width="64dp" ns0:layout_height="64dp" ns0:src="@android:drawable/ic_media_play" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:contentDescription="@string/titan_ui_4a76104bfac8" />
+         <ImageButton ns0:id="@+id/btnFastForward" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:src="@android:drawable/ic_media_ff" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:contentDescription="@string/titan_ui_8ff9aa039ca9" />
+         <ImageButton ns0:id="@+id/btnNext" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:src="@android:drawable/ic_media_next" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:contentDescription="@string/titan_ui_be315636fe6c" />
+         <androidx.mediarouter.app.MediaRouteButton ns0:id="@+id/btnCast" ns0:layout_width="48dp" ns0:layout_height="48dp" ns0:layout_marginStart="8dp" ns0:mediaRouteTypes="user" ns0:contentDescription="@string/titan_ui_5739cf5a434d" />
+      </LinearLayout>
+      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center" ns0:paddingTop="4dp" ns0:paddingBottom="8dp">
+         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnSpeed" style="@style/Widget.Material3.Button.TextButton" ns0:layout_width="wrap_content" ns0:layout_height="40dp" ns0:text="1.0×" ns0:textSize="13sp" ns0:layout_marginEnd="8dp" ns0:contentDescription="@string/titan_ui_e4ba7b3b6a7b" />
+         <ImageButton ns0:id="@+id/btnRepeat" ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_menu_directions" ns0:contentDescription="@string/titan_ui_1fc05922b533" ns0:layout_marginEnd="8dp" />
+         <ImageButton ns0:id="@+id/btnShuffle" ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_tune" ns0:contentDescription="@string/titan_ui_0d30ba075664" ns0:layout_marginEnd="8dp" />
+         <ImageButton ns0:id="@+id/btnSleepTimer" ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_history" ns0:contentDescription="@string/titan_ui_7a5be9d4c37e" />
+      </LinearLayout>
+   </LinearLayout>
 </LinearLayout>

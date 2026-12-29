@@ -1,78 +1,13 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="vertical"
-    android:padding="24dp">
-
-    <TextView
-        android:id="@+id/tvCombineTitle"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:textAppearance="?attr/textAppearanceTitleLarge"
-        android:text="Combine Parts"
-        android:layout_marginBottom="4dp"/>
-
-    <TextView
-        android:id="@+id/tvCombineParts"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:textAppearance="?attr/textAppearanceBodyMedium"
-        android:textColor="?attr/colorOnSurfaceVariant"
-        android:layout_marginBottom="8dp"/>
-
-    <TextView
-        android:id="@+id/tvCombineOutput"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:textAppearance="?attr/textAppearanceBodyMedium"
-        android:layout_marginBottom="8dp"/>
-
-    <TextView
-        android:id="@+id/tvCombineError"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:textColor="?attr/colorError"
-        android:textAppearance="?attr/textAppearanceBodySmall"
-        android:visibility="gone"
-        android:layout_marginBottom="8dp"/>
-
-    <ProgressBar
-        android:id="@+id/progressCombine"
-        style="?android:attr/progressBarStyleHorizontal"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:indeterminate="true"
-        android:visibility="gone"/>
-
-    <TextView
-        android:id="@+id/tvCombineProgress"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:textAppearance="?attr/textAppearanceLabelSmall"
-        android:textColor="?attr/colorOnSurfaceVariant"
-        android:visibility="gone"/>
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="end"
-        android:layout_marginTop="16dp">
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnCombineCancel"
-            style="@style/Widget.Material3.Button.TextButton"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Cancel"/>
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnCombine"
-            style="@style/Widget.Material3.Button"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
-            android:text="Combine"/>
-    </LinearLayout>
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="24dp">
+   <TextView ns0:id="@+id/tvCombineTitle" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceTitleLarge" ns0:text="@string/titan_ui_01b27e91669f" ns0:layout_marginBottom="4dp" />
+   <TextView ns0:id="@+id/tvCombineParts" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:layout_marginBottom="8dp" />
+   <TextView ns0:id="@+id/tvCombineOutput" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:layout_marginBottom="8dp" />
+   <TextView ns0:id="@+id/tvCombineError" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textColor="?attr/colorError" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:visibility="gone" ns0:layout_marginBottom="8dp" />
+   <ProgressBar ns0:id="@+id/progressCombine" style="?android:attr/progressBarStyleHorizontal" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:indeterminate="true" ns0:visibility="gone" />
+   <TextView ns0:id="@+id/tvCombineProgress" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:visibility="gone" />
+   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="end" ns0:layout_marginTop="16dp">
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnCombineCancel" style="@style/Widget.Material3.Button.TextButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_d8bad1b7e6fa" />
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnCombine" style="@style/Widget.Material3.Button" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginStart="8dp" ns0:text="@string/titan_ui_7d3f416038af" />
+   </LinearLayout>
 </LinearLayout>

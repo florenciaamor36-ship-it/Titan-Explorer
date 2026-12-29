@@ -1,44 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="vertical"
-    android:padding="24dp">
-
-    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-        android:text="Create New" android:textAppearance="?attr/textAppearanceHeadlineSmall"
-        android:layout_marginBottom="16dp" />
-
-    <RadioGroup android:id="@+id/rgType" android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:orientation="horizontal" android:layout_marginBottom="16dp">
-        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rbFolder"
-            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
-            android:text="Folder" android:checked="true" />
-        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rbFile"
-            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
-            android:text="File" />
-    </RadioGroup>
-
-    <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilName"
-        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
-        android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:hint="Folder name" android:layout_marginBottom="24dp">
-        <com.google.android.material.textfield.TextInputEditText android:id="@+id/etName"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:imeOptions="actionDone" android:inputType="text"
-            android:maxLines="1" />
-    </com.google.android.material.textfield.TextInputLayout>
-
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:orientation="horizontal" android:gravity="end">
-        <com.google.android.material.button.MaterialButton android:id="@+id/btnCancel"
-            style="@style/Widget.Material3.Button.TextButton"
-            android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:layout_marginEnd="8dp" android:text="Cancel" />
-        <com.google.android.material.button.MaterialButton android:id="@+id/btnCreate"
-            android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:enabled="false" android:text="Create" />
-    </LinearLayout>
-
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="24dp">
+   <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_a74d1cbb1db1" ns0:textAppearance="?attr/textAppearanceHeadlineSmall" ns0:layout_marginBottom="16dp" />
+   <RadioGroup ns0:id="@+id/rgType" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="16dp">
+      <com.google.android.material.radiobutton.MaterialRadioButton ns0:id="@+id/rbFolder" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_99f93b4b0b08" ns0:checked="true" />
+      <com.google.android.material.radiobutton.MaterialRadioButton ns0:id="@+id/rbFile" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_dfd9e2ceb550" />
+   </RadioGroup>
+   <com.google.android.material.textfield.TextInputLayout ns0:id="@+id/tilName" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_7cf87ec77375" ns0:layout_marginBottom="24dp">
+      <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:imeOptions="actionDone" ns0:inputType="text" ns0:maxLines="1" />
+   </com.google.android.material.textfield.TextInputLayout>
+   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="end">
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnCancel" style="@style/Widget.Material3.Button.TextButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginEnd="8dp" ns0:text="@string/titan_ui_d6fecd159563" />
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnCreate" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:enabled="false" ns0:text="@string/titan_ui_022a917d1eeb" />
+   </LinearLayout>
 </LinearLayout>

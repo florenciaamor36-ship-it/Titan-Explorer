@@ -1,30 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent" android:layout_height="wrap_content"
-    android:orientation="vertical" android:padding="24dp">
-    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-        android:text="Sort By" android:textAppearance="?attr/textAppearanceHeadlineSmall"
-        android:layout_marginBottom="16dp" />
-    <RadioGroup android:id="@+id/rgSort" android:layout_width="match_parent" android:layout_height="wrap_content">
-        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rbNameAsc"
-            android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Name (A → Z)" />
-        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rbNameDesc"
-            android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Name (Z → A)" />
-        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rbSizeAsc"
-            android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Size (Smallest first)" />
-        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rbSizeDesc"
-            android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Size (Largest first)" />
-        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rbDateDesc"
-            android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Date (Newest first)" />
-        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rbDateAsc"
-            android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Date (Oldest first)" />
-        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rbTypeAsc"
-            android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Type (A → Z)" />
-        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rbTypeDesc"
-            android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Type (Z → A)" />
-        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rbExtAsc"
-            android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Extension (A → Z)" />
-        <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rbExtDesc"
-            android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Extension (Z → A)" />
-    </RadioGroup>
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="24dp">
+   <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_4440c5a6c173" ns0:textAppearance="?attr/textAppearanceHeadlineSmall" ns0:layout_marginBottom="16dp" />
+   <RadioGroup ns0:id="@+id/rgSort" ns0:layout_width="match_parent" ns0:layout_height="wrap_content">
+      <com.google.android.material.radiobutton.MaterialRadioButton ns0:id="@+id/rbNameAsc" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_ce527507745f" />
+      <com.google.android.material.radiobutton.MaterialRadioButton ns0:id="@+id/rbNameDesc" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_e4cdf395c4ef" />
+      <com.google.android.material.radiobutton.MaterialRadioButton ns0:id="@+id/rbSizeAsc" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_db532c66fef9" />
+      <com.google.android.material.radiobutton.MaterialRadioButton ns0:id="@+id/rbSizeDesc" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_208383ca3c71" />
+      <com.google.android.material.radiobutton.MaterialRadioButton ns0:id="@+id/rbDateDesc" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_2f8b4cc11323" />
+      <com.google.android.material.radiobutton.MaterialRadioButton ns0:id="@+id/rbDateAsc" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_c7600ca9154c" />
+      <com.google.android.material.radiobutton.MaterialRadioButton ns0:id="@+id/rbTypeAsc" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_906b68a94d8a" />
+      <com.google.android.material.radiobutton.MaterialRadioButton ns0:id="@+id/rbTypeDesc" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_ae70b9a231fd" />
+      <com.google.android.material.radiobutton.MaterialRadioButton ns0:id="@+id/rbExtAsc" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_638af12e4e97" />
+      <com.google.android.material.radiobutton.MaterialRadioButton ns0:id="@+id/rbExtDesc" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_ba5fab1e4838" />
+   </RadioGroup>
 </LinearLayout>

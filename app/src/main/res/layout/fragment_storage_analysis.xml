@@ -1,129 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:background="?attr/colorSurface">
-
-    <!-- Toolbar row with drive-switcher button -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="?attr/actionBarSize"
-        android:orientation="horizontal"
-        android:gravity="center_vertical">
-
-        <com.google.android.material.appbar.MaterialToolbar
-            android:id="@+id/toolbar"
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            app:title="Storage Analysis" />
-
-        <ImageButton
-            android:id="@+id/btnSwitchDrive"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginEnd="4dp"
-            android:src="@drawable/ic_storage"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:tint="?attr/colorOnSurface"
-            android:contentDescription="Switch drive" />
-
-    </LinearLayout>
-
-    <!-- Scanning indicator -->
-    <LinearLayout
-        android:id="@+id/scanningLayout"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:gravity="center"
-        android:padding="32dp"
-        android:visibility="visible">
-
-        <com.google.android.material.progressindicator.CircularProgressIndicator
-            android:id="@+id/progressScanning"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:indeterminate="true" />
-
-        <TextView
-            android:id="@+id/tvScanningStatus"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:text="Scanning storage…"
-            android:textAppearance="?attr/textAppearanceBodyMedium"
-            android:textColor="?attr/colorOnSurfaceVariant" />
-
-    </LinearLayout>
-
-    <!-- Results -->
-    <androidx.core.widget.NestedScrollView
-        android:id="@+id/contentGroup"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:visibility="gone">
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="16dp">
-
-            <!-- Total storage overview card -->
-            <com.google.android.material.card.MaterialCardView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginBottom="16dp"
-                app:cardCornerRadius="16dp"
-                app:cardBackgroundColor="?attr/colorPrimaryContainer">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:padding="20dp">
-
-                    <TextView
-                        android:id="@+id/tvTotalSize"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:textAppearance="?attr/textAppearanceHeadlineMedium"
-                        android:textColor="?attr/colorOnPrimaryContainer"
-                        android:text="—" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Total file size across all categories"
-                        android:textAppearance="?attr/textAppearanceBodySmall"
-                        android:textColor="?attr/colorOnPrimaryContainer"
-                        android:alpha="0.7" />
-
-                </LinearLayout>
-
-            </com.google.android.material.card.MaterialCardView>
-
-            <!-- Category breakdown list -->
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="By Category"
-                android:textAppearance="?attr/textAppearanceTitleSmall"
-                android:textColor="?attr/colorOnSurfaceVariant"
-                android:layout_marginBottom="8dp" />
-
-            <androidx.recyclerview.widget.RecyclerView
-                android:id="@+id/rvCategories"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:nestedScrollingEnabled="false" />
-
-        </LinearLayout>
-
-    </androidx.core.widget.NestedScrollView>
-
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:orientation="vertical" ns0:background="?attr/colorSurface">
+   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="?attr/actionBarSize" ns0:orientation="horizontal" ns0:gravity="center_vertical">
+      <com.google.android.material.appbar.MaterialToolbar ns0:id="@+id/toolbar" ns0:layout_width="0dp" ns0:layout_height="match_parent" ns0:layout_weight="1" ns1:title="Storage Analysis" />
+      <ImageButton ns0:id="@+id/btnSwitchDrive" ns0:layout_width="40dp" ns0:layout_height="40dp" ns0:layout_marginEnd="4dp" ns0:src="@drawable/ic_storage" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:tint="?attr/colorOnSurface" ns0:contentDescription="@string/titan_ui_d3b74ce1529c" />
+   </LinearLayout>
+   <LinearLayout ns0:id="@+id/scanningLayout" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:gravity="center" ns0:padding="32dp" ns0:visibility="visible">
+      <com.google.android.material.progressindicator.CircularProgressIndicator ns0:id="@+id/progressScanning" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:indeterminate="true" />
+      <TextView ns0:id="@+id/tvScanningStatus" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginTop="16dp" ns0:text="@string/titan_ui_d736f4ffcb6e" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
+   </LinearLayout>
+   <androidx.core.widget.NestedScrollView ns0:id="@+id/contentGroup" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:visibility="gone">
+      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
+         <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="16dp" ns1:cardCornerRadius="16dp" ns1:cardBackgroundColor="?attr/colorPrimaryContainer">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="20dp">
+               <TextView ns0:id="@+id/tvTotalSize" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceHeadlineMedium" ns0:textColor="?attr/colorOnPrimaryContainer" ns0:text="—" />
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_19141ec34025" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnPrimaryContainer" ns0:alpha="0.7" />
+            </LinearLayout>
+         </com.google.android.material.card.MaterialCardView>
+         <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_720022eee72d" ns0:textAppearance="?attr/textAppearanceTitleSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:layout_marginBottom="8dp" />
+         <androidx.recyclerview.widget.RecyclerView ns0:id="@+id/rvCategories" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:nestedScrollingEnabled="false" />
+      </LinearLayout>
+   </androidx.core.widget.NestedScrollView>
 </LinearLayout>

@@ -1,130 +1,52 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.core.widget.NestedScrollView
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent" android:layout_height="match_parent"
-    android:background="?attr/colorSurface">
-
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:orientation="vertical" android:padding="16dp" android:paddingBottom="80dp">
-
-        <com.google.android.material.progressindicator.CircularProgressIndicator
-            android:id="@+id/progressBar" android:layout_width="wrap_content"
-            android:layout_height="wrap_content" android:layout_gravity="center"
-            android:indeterminate="true" android:visibility="gone" />
-
-        <TextView android:id="@+id/tvError" android:layout_width="match_parent"
-            android:layout_height="wrap_content" android:padding="16dp"
-            android:textColor="?attr/colorError" android:visibility="gone" />
-
-        <!-- App header card -->
-        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
-            android:layout_height="wrap_content" android:layout_marginBottom="12dp"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="horizontal" android:padding="20dp" android:gravity="center_vertical">
-
-                <ImageView android:id="@+id/ivAppIcon" android:layout_width="64dp"
-                    android:layout_height="64dp" android:src="@drawable/ic_file_apk" />
-
-                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_weight="1" android:layout_marginStart="16dp"
-                    android:orientation="vertical">
-
-                    <TextView android:id="@+id/tvAppName" android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:textAppearance="?attr/textAppearanceTitleLarge"
-                        android:text="App Name" />
-                    <TextView android:id="@+id/tvPackageName" android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:textAppearance="?attr/textAppearanceLabelSmall"
-                        android:textColor="?attr/colorOnSurfaceVariant"
-                        android:text="com.example.app" android:fontFamily="monospace" />
-
-                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:orientation="horizontal" android:layout_marginTop="8dp">
-                        <com.google.android.material.chip.Chip android:id="@+id/chipInstalled"
-                            android:layout_width="wrap_content" android:layout_height="wrap_content"
-                            android:text="Installed" android:visibility="gone" />
-                    </LinearLayout>
-                </LinearLayout>
+<?xml version='1.0' encoding='utf-8'?>
+<androidx.core.widget.NestedScrollView xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="?attr/colorSurface">
+   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp" ns0:paddingBottom="80dp">
+      <com.google.android.material.progressindicator.CircularProgressIndicator ns0:id="@+id/progressBar" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_gravity="center" ns0:indeterminate="true" ns0:visibility="gone" />
+      <TextView ns0:id="@+id/tvError" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:padding="16dp" ns0:textColor="?attr/colorError" ns0:visibility="gone" />
+      <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:padding="20dp" ns0:gravity="center_vertical">
+            <ImageView ns0:id="@+id/ivAppIcon" ns0:layout_width="64dp" ns0:layout_height="64dp" ns0:src="@drawable/ic_file_apk" />
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="16dp" ns0:orientation="vertical">
+               <TextView ns0:id="@+id/tvAppName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceTitleLarge" ns0:text="@string/titan_ui_c4f6bf05c38a" />
+               <TextView ns0:id="@+id/tvPackageName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:text="com.example.app" ns0:fontFamily="monospace" />
+               <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginTop="8dp">
+                  <com.google.android.material.chip.Chip ns0:id="@+id/chipInstalled" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_ea305dbc3a0a" ns0:visibility="gone" />
+               </LinearLayout>
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Details card -->
-        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
-            android:layout_height="wrap_content" android:layout_marginBottom="12dp"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="vertical" android:padding="16dp">
-
-                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:text="Details" android:textAppearance="?attr/textAppearanceTitleSmall"
-                    android:layout_marginBottom="12dp" />
-
-                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
-                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Version" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
-                    <TextView android:id="@+id/tvVersion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" android:text="—" />
-                </LinearLayout>
-                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
-                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="SDK Range" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
-                    <TextView android:id="@+id/tvSdkRange" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" android:text="—" />
-                </LinearLayout>
-                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
-                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="File size" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
-                    <TextView android:id="@+id/tvFileSize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" android:text="—" />
-                </LinearLayout>
-                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
-                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="File name" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorOnSurfaceVariant" />
-                    <TextView android:id="@+id/tvFileName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceBodyMedium" android:text="—" />
-                </LinearLayout>
-
-                <TextView android:id="@+id/tvInstalledVersion"
-                    android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp" android:textColor="?attr/colorSecondary"
-                    android:textAppearance="?attr/textAppearanceBodySmall"
-                    android:visibility="gone" android:text="Installed: v1.0" />
-
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="12dp" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
+            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_199911a13147" ns0:textAppearance="?attr/textAppearanceTitleSmall" ns0:layout_marginBottom="12dp" />
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
+               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_e1c17e176442" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView ns0:id="@+id/tvVersion" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:text="—" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Permissions card -->
-        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
-            android:layout_height="wrap_content" android:layout_marginBottom="16dp"
-            app:cardCornerRadius="16dp">
-            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:orientation="vertical" android:padding="16dp">
-                <TextView android:id="@+id/tvPermCount" android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:textAppearance="?attr/textAppearanceTitleSmall"
-                    android:layout_marginBottom="8dp" android:text="Permissions" />
-                <TextView android:id="@+id/tvPermissions" android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:textAppearance="?attr/textAppearanceBodySmall"
-                    android:textColor="?attr/colorOnSurfaceVariant"
-                    android:fontFamily="monospace" android:lineSpacingMultiplier="1.4"
-                    android:text="Loading…" />
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
+               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_3b30f4ab6e1a" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView ns0:id="@+id/tvSdkRange" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:text="—" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Action buttons -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnInstall"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginBottom="8dp" android:text="Install" />
-
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:orientation="horizontal">
-            <com.google.android.material.button.MaterialButton android:id="@+id/btnOpenApp"
-                style="@style/Widget.Material3.Button.OutlinedButton"
-                android:layout_width="0dp" android:layout_height="wrap_content"
-                android:layout_weight="1" android:layout_marginEnd="8dp"
-                android:text="Open App" android:visibility="gone" />
-            <com.google.android.material.button.MaterialButton android:id="@+id/btnAppInfo"
-                style="@style/Widget.Material3.Button.OutlinedButton"
-                android:layout_width="0dp" android:layout_height="wrap_content"
-                android:layout_weight="1" android:text="App Info" android:visibility="gone" />
-        </LinearLayout>
-
-    </LinearLayout>
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginBottom="8dp">
+               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_066ced543ab6" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView ns0:id="@+id/tvFileSize" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:text="—" />
+            </LinearLayout>
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal">
+               <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_07686157ccbd" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" />
+               <TextView ns0:id="@+id/tvFileName" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:text="—" />
+            </LinearLayout>
+            <TextView ns0:id="@+id/tvInstalledVersion" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginTop="8dp" ns0:textColor="?attr/colorSecondary" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:visibility="gone" ns0:text="@string/titan_ui_b2c232e3c79a" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="16dp" ns1:cardCornerRadius="16dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
+            <TextView ns0:id="@+id/tvPermCount" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceTitleSmall" ns0:layout_marginBottom="8dp" ns0:text="@string/titan_ui_8a29101c49ff" />
+            <TextView ns0:id="@+id/tvPermissions" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodySmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:fontFamily="monospace" ns0:lineSpacingMultiplier="1.4" ns0:text="@string/titan_ui_8cc1ff0a4034" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnInstall" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="8dp" ns0:text="@string/titan_ui_78451ffc8bd2" />
+      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal">
+         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnOpenApp" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginEnd="8dp" ns0:text="@string/titan_ui_24e2fe3fcbe8" ns0:visibility="gone" />
+         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnAppInfo" style="@style/Widget.Material3.Button.OutlinedButton" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_4753e5789840" ns0:visibility="gone" />
+      </LinearLayout>
+   </LinearLayout>
 </androidx.core.widget.NestedScrollView>

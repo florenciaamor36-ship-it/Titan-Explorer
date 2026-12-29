@@ -21,7 +21,7 @@ import javax.crypto.KeyGenerator
  *   2. PIN / biometric                 — unlocks the Secure Vault specifically
  *
  * Usage from any Fragment:
- *   AppLockManager.authenticate(activity, reason = "Unlock 9GFiles") { success ->
+ *   AppLockManager.authenticate(activity, reason = "Desbloquear Titán Explorer") { success ->
  *       if (success) { /* proceed */ }
  *   }
  */
@@ -90,8 +90,8 @@ object AppLockManager {
      */
     fun authenticate(
         activity: FragmentActivity,
-        title: String = "Biometric Authentication",
-        subtitle: String = "Use your fingerprint or device lock to continue",
+        title: String = "Autenticación biométrica",
+        subtitle: String = "Usá tu huella o el bloqueo del dispositivo para continuar",
         onResult: (success: Boolean, errorMsg: String?) -> Unit
     ) {
         val executor = ContextCompat.getMainExecutor(activity)
@@ -128,8 +128,8 @@ object AppLockManager {
         if (isBiometricAvailable(context)) {
             authenticate(
                 activity,
-                title = "Unlock Secure Vault",
-                subtitle = "Authenticate to access your encrypted vault",
+                title = "Desbloquear caja fuerte",
+                subtitle = "Autenticate para acceder a tu caja fuerte cifrada",
                 onResult = onResult
             )
         } else {

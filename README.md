@@ -1,7 +1,7 @@
 <div align="center">
 
-# 9G Files
-### by RadioZport
+# Titán Explorer
+### La Clave Argentina · derivado de 9G Files (MIT)
 
 ![9G Files demo](https://raw.githubusercontent.com/rkarikari/9gfiles/main/images/9gfiles.gif)
 

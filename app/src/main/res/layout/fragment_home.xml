@@ -1,645 +1,95 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.core.widget.NestedScrollView
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="?attr/colorSurface"
-    android:fillViewport="true">
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:paddingBottom="120dp">
-
-        <!-- ── Header: Greeting + Avatar ── -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center_vertical"
-            android:background="@drawable/bg_home_header"
-            android:paddingStart="20dp"
-            android:paddingEnd="16dp"
-            android:paddingTop="24dp"
-            android:paddingBottom="16dp">
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:orientation="vertical">
-
-                <TextView
-                    android:id="@+id/tvGreeting"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text=""
-                    android:textAllCaps="true"
-                    android:letterSpacing="0.10"
-                    android:textSize="10sp"
-                    android:textColor="?attr/colorPrimary"
-                    android:layout_marginBottom="2dp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="9G Files"
-                    android:textSize="24sp"
-                    android:textStyle="bold"
-                    android:textColor="?attr/colorOnSurface" />
-
+<?xml version='1.0' encoding='utf-8'?>
+<androidx.core.widget.NestedScrollView xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" xmlns:ns2="http://schemas.android.com/tools" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="?attr/colorSurface" ns0:fillViewport="true">
+   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:paddingBottom="120dp">
+      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:background="@drawable/bg_home_header" ns0:paddingStart="20dp" ns0:paddingEnd="16dp" ns0:paddingTop="24dp" ns0:paddingBottom="16dp">
+         <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
+            <TextView ns0:id="@+id/tvGreeting" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="" ns0:textAllCaps="true" ns0:letterSpacing="0.10" ns0:textSize="10sp" ns0:textColor="?attr/colorPrimary" ns0:layout_marginBottom="2dp" />
+            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_e779c6452791" ns0:textSize="24sp" ns0:textStyle="bold" ns0:textColor="?attr/colorOnSurface" />
+         </LinearLayout>
+         <FrameLayout ns0:layout_width="44dp" ns0:layout_height="44dp" ns0:background="@drawable/bg_avatar">
+            <TextView ns0:id="@+id/tvAvatarInitials" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:gravity="center" ns0:text="9G" ns0:textSize="14sp" ns0:textStyle="bold" ns0:textColor="#FFFFFF" />
+         </FrameLayout>
+      </LinearLayout>
+      <LinearLayout ns0:id="@+id/searchBar" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginStart="16dp" ns0:layout_marginEnd="16dp" ns0:layout_marginTop="12dp" ns0:layout_marginBottom="4dp" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingStart="16dp" ns0:paddingEnd="16dp" ns0:paddingTop="12dp" ns0:paddingBottom="12dp" ns0:background="@drawable/bg_search_bar" ns0:clickable="true" ns0:focusable="true">
+         <ImageView ns0:layout_width="16dp" ns0:layout_height="16dp" ns0:src="@drawable/ic_search" ns0:alpha="0.45" ns1:tint="?attr/colorOnSurfaceVariant" />
+         <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="10dp" ns0:text="@string/titan_ui_fbf5418b114b" ns0:textSize="14sp" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:alpha="0.6" />
+      </LinearLayout>
+      <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginStart="16dp" ns0:layout_marginEnd="16dp" ns0:layout_marginTop="12dp" ns1:cardBackgroundColor="?attr/colorSurfaceVariant" ns1:cardCornerRadius="16dp" ns1:cardElevation="0dp" ns1:strokeWidth="0dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical">
+            <View ns0:layout_width="match_parent" ns0:layout_height="3dp" ns0:background="@drawable/gradient_storage_accent" />
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
+               <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:layout_marginBottom="10dp">
+                  <TextView ns0:id="@+id/tvStorageLabel" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:textSize="15sp" ns0:textStyle="bold" ns0:textColor="?attr/colorOnSurface" ns2:text="Internal Storage" />
+                  <TextView ns0:id="@+id/tvStoragePercent" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textSize="13sp" ns0:textColor="?attr/colorOnSurfaceVariant" ns2:text="64% used" />
+               </LinearLayout>
+               <com.google.android.material.progressindicator.LinearProgressIndicator ns0:id="@+id/storageProgress" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="10dp" ns1:trackCornerRadius="3dp" ns1:trackThickness="6dp" ns1:indicatorColor="?attr/colorPrimary" ns1:trackColor="?attr/colorOutlineVariant" ns2:progress="64" />
+               <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal">
+                  <TextView ns0:id="@+id/tvStorageTotal" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:textSize="12sp" ns0:textColor="?attr/colorOnSurfaceVariant" ns2:text="71.4 GB used of 128 GB" />
+                  <TextView ns0:id="@+id/tvStorageFree" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:textSize="12sp" ns0:textColor="?attr/colorOnSurfaceVariant" ns2:text="45 GB free" />
+               </LinearLayout>
             </LinearLayout>
-
-            <FrameLayout
-                android:layout_width="44dp"
-                android:layout_height="44dp"
-                android:background="@drawable/bg_avatar">
-
-                <TextView
-                    android:id="@+id/tvAvatarInitials"
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:gravity="center"
-                    android:text="9G"
-                    android:textSize="14sp"
-                    android:textStyle="bold"
-                    android:textColor="#FFFFFF" />
-
-            </FrameLayout>
-
-        </LinearLayout>
-
-        <!-- ── Search Bar (clickable → navigates to SearchFragment) ── -->
-        <LinearLayout
-            android:id="@+id/searchBar"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="16dp"
-            android:layout_marginEnd="16dp"
-            android:layout_marginTop="12dp"
-            android:layout_marginBottom="4dp"
-            android:orientation="horizontal"
-            android:gravity="center_vertical"
-            android:paddingStart="16dp"
-            android:paddingEnd="16dp"
-            android:paddingTop="12dp"
-            android:paddingBottom="12dp"
-            android:background="@drawable/bg_search_bar"
-            android:clickable="true"
-            android:focusable="true">
-
-            <ImageView
-                android:layout_width="16dp"
-                android:layout_height="16dp"
-                android:src="@drawable/ic_search"
-                android:alpha="0.45"
-                app:tint="?attr/colorOnSurfaceVariant" />
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:layout_marginStart="10dp"
-                android:text="Search files and folders…"
-                android:textSize="14sp"
-                android:textColor="?attr/colorOnSurfaceVariant"
-                android:alpha="0.6" />
-
-        </LinearLayout>
-
-        <!-- ── Storage Card ── -->
-        <com.google.android.material.card.MaterialCardView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="16dp"
-            android:layout_marginEnd="16dp"
-            android:layout_marginTop="12dp"
-            app:cardBackgroundColor="?attr/colorSurfaceVariant"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="0dp"
-            app:strokeWidth="0dp">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical">
-
-                <!-- Gradient accent line -->
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="3dp"
-                    android:background="@drawable/gradient_storage_accent" />
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:padding="16dp">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:gravity="center_vertical"
-                        android:layout_marginBottom="10dp">
-
-                        <TextView
-                            android:id="@+id/tvStorageLabel"
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:textSize="15sp"
-                            android:textStyle="bold"
-                            android:textColor="?attr/colorOnSurface"
-                            tools:text="Internal Storage" />
-
-                        <TextView
-                            android:id="@+id/tvStoragePercent"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:textSize="13sp"
-                            android:textColor="?attr/colorOnSurfaceVariant"
-                            tools:text="64% used" />
-
-                    </LinearLayout>
-
-                    <com.google.android.material.progressindicator.LinearProgressIndicator
-                        android:id="@+id/storageProgress"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginBottom="10dp"
-                        app:trackCornerRadius="3dp"
-                        app:trackThickness="6dp"
-                        app:indicatorColor="?attr/colorPrimary"
-                        app:trackColor="?attr/colorOutlineVariant"
-                        tools:progress="64" />
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal">
-
-                        <TextView
-                            android:id="@+id/tvStorageTotal"
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:textSize="12sp"
-                            android:textColor="?attr/colorOnSurfaceVariant"
-                            tools:text="71.4 GB used of 128 GB" />
-
-                        <TextView
-                            android:id="@+id/tvStorageFree"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:textSize="12sp"
-                            android:textColor="?attr/colorOnSurfaceVariant"
-                            tools:text="45 GB free" />
-
-                    </LinearLayout>
-
-                </LinearLayout>
-
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+      <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginStart="20dp" ns0:layout_marginTop="20dp" ns0:layout_marginBottom="8dp" ns0:text="@string/titan_ui_59395d9ef46b" ns0:textAllCaps="true" ns0:letterSpacing="0.07" ns0:textSize="11sp" ns0:textStyle="bold" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <HorizontalScrollView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:scrollbars="none" ns0:paddingStart="12dp" ns0:paddingEnd="12dp">
+         <LinearLayout ns0:id="@+id/driveCardsContainer" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" />
+      </HorizontalScrollView>
+      <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginStart="20dp" ns0:layout_marginTop="20dp" ns0:layout_marginBottom="8dp" ns0:text="@string/titan_ui_ae3d55e1a4b3" ns0:textAllCaps="true" ns0:letterSpacing="0.07" ns0:textSize="11sp" ns0:textStyle="bold" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <androidx.gridlayout.widget.GridLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginStart="16dp" ns0:layout_marginEnd="16dp" ns1:columnCount="4">
+         <com.google.android.material.card.MaterialCardView ns0:id="@+id/btnDownloads" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_margin="4dp" ns0:clickable="true" ns0:focusable="true" ns1:layout_columnWeight="1" ns1:cardCornerRadius="16dp" ns1:cardBackgroundColor="@color/qa_downloads_bg" ns1:cardElevation="0dp" ns1:strokeWidth="1dp" ns1:strokeColor="@color/qa_downloads_stroke">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:gravity="center" ns0:paddingTop="14dp" ns0:paddingBottom="12dp" ns0:paddingStart="6dp" ns0:paddingEnd="6dp">
+               <FrameLayout ns0:layout_width="36dp" ns0:layout_height="36dp" ns0:background="@drawable/bg_icon_rounded" ns0:backgroundTint="@color/qa_downloads_icon_bg" ns0:layout_marginBottom="8dp">
+                  <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:layout_gravity="center" ns0:src="@drawable/ic_download" ns1:tint="#BA7517" />
+               </FrameLayout>
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_65d6977139a8" ns0:textSize="11sp" ns0:textColor="?attr/colorOnSurface" ns0:gravity="center" />
             </LinearLayout>
-
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- ── Drives ── -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="20dp"
-            android:layout_marginTop="20dp"
-            android:layout_marginBottom="8dp"
-            android:text="Drives"
-            android:textAllCaps="true"
-            android:letterSpacing="0.07"
-            android:textSize="11sp"
-            android:textStyle="bold"
-            android:textColor="?attr/colorOnSurfaceVariant" />
-
-        <HorizontalScrollView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:scrollbars="none"
-            android:paddingStart="12dp"
-            android:paddingEnd="12dp">
-
-            <LinearLayout
-                android:id="@+id/driveCardsContainer"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical" />
-
-        </HorizontalScrollView>
-
-        <!-- ── Quick Access ── -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="20dp"
-            android:layout_marginTop="20dp"
-            android:layout_marginBottom="8dp"
-            android:text="Quick Access"
-            android:textAllCaps="true"
-            android:letterSpacing="0.07"
-            android:textSize="11sp"
-            android:textStyle="bold"
-            android:textColor="?attr/colorOnSurfaceVariant" />
-
-        <androidx.gridlayout.widget.GridLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="16dp"
-            android:layout_marginEnd="16dp"
-            app:columnCount="4">
-
-            <com.google.android.material.card.MaterialCardView
-                android:id="@+id/btnDownloads"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_margin="4dp"
-                android:clickable="true"
-                android:focusable="true"
-                app:layout_columnWeight="1"
-                app:cardCornerRadius="16dp"
-                app:cardBackgroundColor="@color/qa_downloads_bg"
-                app:cardElevation="0dp"
-                app:strokeWidth="1dp"
-                app:strokeColor="@color/qa_downloads_stroke">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:gravity="center"
-                    android:paddingTop="14dp"
-                    android:paddingBottom="12dp"
-                    android:paddingStart="6dp"
-                    android:paddingEnd="6dp">
-
-                    <FrameLayout
-                        android:layout_width="36dp"
-                        android:layout_height="36dp"
-                        android:background="@drawable/bg_icon_rounded"
-                        android:backgroundTint="@color/qa_downloads_icon_bg"
-                        android:layout_marginBottom="8dp">
-                        <ImageView
-                            android:layout_width="20dp"
-                            android:layout_height="20dp"
-                            android:layout_gravity="center"
-                            android:src="@drawable/ic_download"
-                            app:tint="#BA7517" />
-                    </FrameLayout>
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Downloads"
-                        android:textSize="11sp"
-                        android:textColor="?attr/colorOnSurface"
-                        android:gravity="center" />
-
-                </LinearLayout>
-
-            </com.google.android.material.card.MaterialCardView>
-
-            <com.google.android.material.card.MaterialCardView
-                android:id="@+id/btnDcim"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_margin="4dp"
-                android:clickable="true"
-                android:focusable="true"
-                app:layout_columnWeight="1"
-                app:cardCornerRadius="16dp"
-                app:cardBackgroundColor="@color/qa_camera_bg"
-                app:cardElevation="0dp"
-                app:strokeWidth="1dp"
-                app:strokeColor="@color/qa_camera_stroke">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:gravity="center"
-                    android:paddingTop="14dp"
-                    android:paddingBottom="12dp"
-                    android:paddingStart="6dp"
-                    android:paddingEnd="6dp">
-
-                    <FrameLayout
-                        android:layout_width="36dp"
-                        android:layout_height="36dp"
-                        android:background="@drawable/bg_icon_rounded"
-                        android:backgroundTint="@color/qa_camera_icon_bg"
-                        android:layout_marginBottom="8dp">
-                        <ImageView
-                            android:layout_width="20dp"
-                            android:layout_height="20dp"
-                            android:layout_gravity="center"
-                            android:src="@drawable/ic_file_image"
-                            app:tint="#185FA5" />
-                    </FrameLayout>
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Camera"
-                        android:textSize="11sp"
-                        android:textColor="?attr/colorOnSurface"
-                        android:gravity="center" />
-
-                </LinearLayout>
-
-            </com.google.android.material.card.MaterialCardView>
-
-            <com.google.android.material.card.MaterialCardView
-                android:id="@+id/btnDocuments"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_margin="4dp"
-                android:clickable="true"
-                android:focusable="true"
-                app:layout_columnWeight="1"
-                app:cardCornerRadius="16dp"
-                app:cardBackgroundColor="@color/qa_docs_bg"
-                app:cardElevation="0dp"
-                app:strokeWidth="1dp"
-                app:strokeColor="@color/qa_docs_stroke">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:gravity="center"
-                    android:paddingTop="14dp"
-                    android:paddingBottom="12dp"
-                    android:paddingStart="6dp"
-                    android:paddingEnd="6dp">
-
-                    <FrameLayout
-                        android:layout_width="36dp"
-                        android:layout_height="36dp"
-                        android:background="@drawable/bg_icon_rounded"
-                        android:backgroundTint="@color/qa_docs_icon_bg"
-                        android:layout_marginBottom="8dp">
-                        <ImageView
-                            android:layout_width="20dp"
-                            android:layout_height="20dp"
-                            android:layout_gravity="center"
-                            android:src="@drawable/ic_file_document"
-                            app:tint="#3B6D11" />
-                    </FrameLayout>
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Documents"
-                        android:textSize="11sp"
-                        android:textColor="?attr/colorOnSurface"
-                        android:gravity="center" />
-
-                </LinearLayout>
-
-            </com.google.android.material.card.MaterialCardView>
-
-            <com.google.android.material.card.MaterialCardView
-                android:id="@+id/btnMusic"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_margin="4dp"
-                android:clickable="true"
-                android:focusable="true"
-                app:layout_columnWeight="1"
-                app:cardCornerRadius="16dp"
-                app:cardBackgroundColor="@color/qa_music_bg"
-                app:cardElevation="0dp"
-                app:strokeWidth="1dp"
-                app:strokeColor="@color/qa_music_stroke">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:gravity="center"
-                    android:paddingTop="14dp"
-                    android:paddingBottom="12dp"
-                    android:paddingStart="6dp"
-                    android:paddingEnd="6dp">
-
-                    <FrameLayout
-                        android:layout_width="36dp"
-                        android:layout_height="36dp"
-                        android:background="@drawable/bg_icon_rounded"
-                        android:backgroundTint="@color/qa_music_icon_bg"
-                        android:layout_marginBottom="8dp">
-                        <ImageView
-                            android:layout_width="20dp"
-                            android:layout_height="20dp"
-                            android:layout_gravity="center"
-                            android:src="@drawable/ic_file_audio"
-                            app:tint="#0F6E56" />
-                    </FrameLayout>
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Music"
-                        android:textSize="11sp"
-                        android:textColor="?attr/colorOnSurface"
-                        android:gravity="center" />
-
-                </LinearLayout>
-
-            </com.google.android.material.card.MaterialCardView>
-
-        </androidx.gridlayout.widget.GridLayout>
-
-        <!-- Google Drive REST API card removed. Binding stub kept at GONE
-             so that any residual generated-binding reference compiles safely.
-             Cloud providers (Google Drive via SAF, Dropbox, OneDrive, etc.)
-             appear automatically in the Drives row below. -->
-        <com.google.android.material.card.MaterialCardView
-            android:id="@+id/cardGoogleDrive"
-            android:layout_width="0dp"
-            android:layout_height="0dp"
-            android:visibility="gone"
-            app:cardElevation="0dp">
-            <!-- Stub child keeps tvGoogleDriveStatus binding reference valid -->
-            <TextView
-                android:id="@+id/tvGoogleDriveStatus"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
-                android:visibility="gone" />
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- ── Categories ── -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="20dp"
-            android:layout_marginTop="20dp"
-            android:layout_marginBottom="8dp"
-            android:text="Categories"
-            android:textAllCaps="true"
-            android:letterSpacing="0.07"
-            android:textSize="11sp"
-            android:textStyle="bold"
-            android:textColor="?attr/colorOnSurfaceVariant" />
-
-        <androidx.recyclerview.widget.RecyclerView
-            android:id="@+id/rvCategories"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="16dp"
-            android:layout_marginEnd="16dp"
-            android:nestedScrollingEnabled="false"
-            tools:listitem="@layout/item_category"
-            tools:itemCount="6" />
-
-        <!-- ── Recent Files ── -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center_vertical"
-            android:paddingStart="20dp"
-            android:paddingEnd="8dp"
-            android:paddingTop="20dp"
-            android:paddingBottom="8dp">
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="Recent Files"
-                android:textAllCaps="true"
-                android:letterSpacing="0.07"
-                android:textSize="11sp"
-                android:textStyle="bold"
-                android:textColor="?attr/colorOnSurfaceVariant" />
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnClearRecent"
-                style="@style/Widget.Material3.Button.TextButton"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Clear"
-                android:textSize="13sp"
-                android:minHeight="0dp"
-                android:paddingTop="0dp"
-                android:paddingBottom="0dp" />
-
-        </LinearLayout>
-
-        <TextView
-            android:id="@+id/tvRecentEmpty"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="20dp"
-            android:layout_marginBottom="8dp"
-            android:text="No recent files"
-            android:textSize="13sp"
-            android:textColor="?attr/colorOnSurfaceVariant"
-            android:visibility="visible" />
-
-        <androidx.recyclerview.widget.RecyclerView
-            android:id="@+id/rvRecentFiles"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:paddingStart="16dp"
-            android:paddingEnd="16dp"
-            android:clipToPadding="false"
-            android:nestedScrollingEnabled="false"
-            android:orientation="horizontal"
-            tools:listitem="@layout/item_recent_file"
-            tools:itemCount="5" />
-
-
-        <!-- Recent Folders section -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:paddingStart="20dp"
-            android:paddingEnd="8dp"
-            android:paddingTop="20dp"
-            android:paddingBottom="4dp"
-            android:gravity="center_vertical">
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="Recent Folders"
-                android:textAppearance="?attr/textAppearanceTitleSmall"
-                android:textColor="?attr/colorOnSurface" />
-
-        </LinearLayout>
-
-        <TextView
-            android:id="@+id/tvRecentFoldersEmpty"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="20dp"
-            android:layout_marginBottom="8dp"
-            android:text="No recently visited folders"
-            android:textSize="13sp"
-            android:textColor="?attr/colorOnSurfaceVariant"
-            android:visibility="gone" />
-
-        <androidx.recyclerview.widget.RecyclerView
-            android:id="@+id/rvRecentFolders"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:paddingStart="16dp"
-            android:paddingEnd="16dp"
-            android:paddingBottom="16dp"
-            android:clipToPadding="false"
-            android:nestedScrollingEnabled="false"
-            android:orientation="horizontal" />
-
-        <!-- ── Pinned Notes ──────────────────────────────────────────────────── -->
-        <com.google.android.material.card.MaterialCardView
-            android:id="@+id/cardNotes"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="16dp"
-            android:layout_marginEnd="16dp"
-            android:layout_marginTop="8dp"
-            android:layout_marginBottom="16dp"
-            android:visibility="gone"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="2dp">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="📝  File Notes"
-                    android:textAppearance="?attr/textAppearanceTitleSmall"
-                    android:textColor="?attr/colorOnSurface"
-                    android:paddingBottom="8dp" />
-
-                <com.google.android.material.chip.ChipGroup
-                    android:id="@+id/notesChipGroup"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    app:chipSpacingVertical="4dp" />
-
+         </com.google.android.material.card.MaterialCardView>
+         <com.google.android.material.card.MaterialCardView ns0:id="@+id/btnDcim" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_margin="4dp" ns0:clickable="true" ns0:focusable="true" ns1:layout_columnWeight="1" ns1:cardCornerRadius="16dp" ns1:cardBackgroundColor="@color/qa_camera_bg" ns1:cardElevation="0dp" ns1:strokeWidth="1dp" ns1:strokeColor="@color/qa_camera_stroke">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:gravity="center" ns0:paddingTop="14dp" ns0:paddingBottom="12dp" ns0:paddingStart="6dp" ns0:paddingEnd="6dp">
+               <FrameLayout ns0:layout_width="36dp" ns0:layout_height="36dp" ns0:background="@drawable/bg_icon_rounded" ns0:backgroundTint="@color/qa_camera_icon_bg" ns0:layout_marginBottom="8dp">
+                  <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:layout_gravity="center" ns0:src="@drawable/ic_file_image" ns1:tint="#185FA5" />
+               </FrameLayout>
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_202ddfa04d5a" ns0:textSize="11sp" ns0:textColor="?attr/colorOnSurface" ns0:gravity="center" />
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-    </LinearLayout>
-
+         </com.google.android.material.card.MaterialCardView>
+         <com.google.android.material.card.MaterialCardView ns0:id="@+id/btnDocuments" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_margin="4dp" ns0:clickable="true" ns0:focusable="true" ns1:layout_columnWeight="1" ns1:cardCornerRadius="16dp" ns1:cardBackgroundColor="@color/qa_docs_bg" ns1:cardElevation="0dp" ns1:strokeWidth="1dp" ns1:strokeColor="@color/qa_docs_stroke">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:gravity="center" ns0:paddingTop="14dp" ns0:paddingBottom="12dp" ns0:paddingStart="6dp" ns0:paddingEnd="6dp">
+               <FrameLayout ns0:layout_width="36dp" ns0:layout_height="36dp" ns0:background="@drawable/bg_icon_rounded" ns0:backgroundTint="@color/qa_docs_icon_bg" ns0:layout_marginBottom="8dp">
+                  <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:layout_gravity="center" ns0:src="@drawable/ic_file_document" ns1:tint="#3B6D11" />
+               </FrameLayout>
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_3c4197a088b2" ns0:textSize="11sp" ns0:textColor="?attr/colorOnSurface" ns0:gravity="center" />
+            </LinearLayout>
+         </com.google.android.material.card.MaterialCardView>
+         <com.google.android.material.card.MaterialCardView ns0:id="@+id/btnMusic" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_margin="4dp" ns0:clickable="true" ns0:focusable="true" ns1:layout_columnWeight="1" ns1:cardCornerRadius="16dp" ns1:cardBackgroundColor="@color/qa_music_bg" ns1:cardElevation="0dp" ns1:strokeWidth="1dp" ns1:strokeColor="@color/qa_music_stroke">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:gravity="center" ns0:paddingTop="14dp" ns0:paddingBottom="12dp" ns0:paddingStart="6dp" ns0:paddingEnd="6dp">
+               <FrameLayout ns0:layout_width="36dp" ns0:layout_height="36dp" ns0:background="@drawable/bg_icon_rounded" ns0:backgroundTint="@color/qa_music_icon_bg" ns0:layout_marginBottom="8dp">
+                  <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:layout_gravity="center" ns0:src="@drawable/ic_file_audio" ns1:tint="#0F6E56" />
+               </FrameLayout>
+               <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_ef230cf655b3" ns0:textSize="11sp" ns0:textColor="?attr/colorOnSurface" ns0:gravity="center" />
+            </LinearLayout>
+         </com.google.android.material.card.MaterialCardView>
+      </androidx.gridlayout.widget.GridLayout>
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardGoogleDrive" ns0:layout_width="0dp" ns0:layout_height="0dp" ns0:visibility="gone" ns1:cardElevation="0dp">
+         <TextView ns0:id="@+id/tvGoogleDriveStatus" ns0:layout_width="0dp" ns0:layout_height="0dp" ns0:visibility="gone" />
+      </com.google.android.material.card.MaterialCardView>
+      <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginStart="20dp" ns0:layout_marginTop="20dp" ns0:layout_marginBottom="8dp" ns0:text="@string/titan_ui_1562723db228" ns0:textAllCaps="true" ns0:letterSpacing="0.07" ns0:textSize="11sp" ns0:textStyle="bold" ns0:textColor="?attr/colorOnSurfaceVariant" />
+      <androidx.recyclerview.widget.RecyclerView ns0:id="@+id/rvCategories" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginStart="16dp" ns0:layout_marginEnd="16dp" ns0:nestedScrollingEnabled="false" ns2:listitem="@layout/item_category" ns2:itemCount="6" />
+      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:paddingStart="20dp" ns0:paddingEnd="8dp" ns0:paddingTop="20dp" ns0:paddingBottom="8dp">
+         <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_fa5a7ada003f" ns0:textAllCaps="true" ns0:letterSpacing="0.07" ns0:textSize="11sp" ns0:textStyle="bold" ns0:textColor="?attr/colorOnSurfaceVariant" />
+         <com.google.android.material.button.MaterialButton ns0:id="@+id/btnClearRecent" style="@style/Widget.Material3.Button.TextButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_aa50c16b18ca" ns0:textSize="13sp" ns0:minHeight="0dp" ns0:paddingTop="0dp" ns0:paddingBottom="0dp" />
+      </LinearLayout>
+      <TextView ns0:id="@+id/tvRecentEmpty" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginStart="20dp" ns0:layout_marginBottom="8dp" ns0:text="@string/titan_ui_9c90fddf85e2" ns0:textSize="13sp" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:visibility="visible" />
+      <androidx.recyclerview.widget.RecyclerView ns0:id="@+id/rvRecentFiles" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:paddingStart="16dp" ns0:paddingEnd="16dp" ns0:clipToPadding="false" ns0:nestedScrollingEnabled="false" ns0:orientation="horizontal" ns2:listitem="@layout/item_recent_file" ns2:itemCount="5" />
+      <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:paddingStart="20dp" ns0:paddingEnd="8dp" ns0:paddingTop="20dp" ns0:paddingBottom="4dp" ns0:gravity="center_vertical">
+         <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="@string/titan_ui_2ca4979be21d" ns0:textAppearance="?attr/textAppearanceTitleSmall" ns0:textColor="?attr/colorOnSurface" />
+      </LinearLayout>
+      <TextView ns0:id="@+id/tvRecentFoldersEmpty" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginStart="20dp" ns0:layout_marginBottom="8dp" ns0:text="@string/titan_ui_648aa8a6ab3a" ns0:textSize="13sp" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:visibility="gone" />
+      <androidx.recyclerview.widget.RecyclerView ns0:id="@+id/rvRecentFolders" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:paddingStart="16dp" ns0:paddingEnd="16dp" ns0:paddingBottom="16dp" ns0:clipToPadding="false" ns0:nestedScrollingEnabled="false" ns0:orientation="horizontal" />
+      <com.google.android.material.card.MaterialCardView ns0:id="@+id/cardNotes" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginStart="16dp" ns0:layout_marginEnd="16dp" ns0:layout_marginTop="8dp" ns0:layout_marginBottom="16dp" ns0:visibility="gone" ns1:cardCornerRadius="16dp" ns1:cardElevation="2dp">
+         <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
+            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_bd2e42f2857b" ns0:textAppearance="?attr/textAppearanceTitleSmall" ns0:textColor="?attr/colorOnSurface" ns0:paddingBottom="8dp" />
+            <com.google.android.material.chip.ChipGroup ns0:id="@+id/notesChipGroup" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:chipSpacingVertical="4dp" />
+         </LinearLayout>
+      </com.google.android.material.card.MaterialCardView>
+   </LinearLayout>
 </androidx.core.widget.NestedScrollView>

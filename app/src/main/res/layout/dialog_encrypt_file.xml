@@ -1,121 +1,21 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="vertical"
-    android:padding="24dp">
-
-    <TextView
-        android:id="@+id/tvEncryptTitle"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Encrypt File"
-        android:textAppearance="?attr/textAppearanceTitleLarge"
-        android:layout_marginBottom="4dp"/>
-
-    <TextView
-        android:id="@+id/tvEncryptSubtitle"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:textAppearance="?attr/textAppearanceBodyMedium"
-        android:textColor="?attr/colorOnSurfaceVariant"
-        android:layout_marginBottom="20dp"/>
-
-    <com.google.android.material.textfield.TextInputLayout
-        android:id="@+id/tilPassword"
-        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Password"
-        app:endIconMode="password_toggle"
-        xmlns:app="http://schemas.android.com/apk/res-auto">
-        <com.google.android.material.textfield.TextInputEditText
-            android:id="@+id/etPassword"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:inputType="textPassword"/>
-    </com.google.android.material.textfield.TextInputLayout>
-
-    <!-- Strength bar (hidden for decrypt) -->
-    <ProgressBar
-        android:id="@+id/strengthBar"
-        style="?android:attr/progressBarStyleHorizontal"
-        android:layout_width="match_parent"
-        android:layout_height="8dp"
-        android:layout_marginTop="8dp"
-        android:max="100"
-        android:progress="0"/>
-
-    <TextView
-        android:id="@+id/tvPasswordStrength"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginBottom="8dp"
-        android:textAppearance="?attr/textAppearanceLabelSmall"/>
-
-    <com.google.android.material.textfield.TextInputLayout
-        android:id="@+id/tilPasswordConfirm"
-        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Confirm Password"
-        android:layout_marginTop="8dp"
-        app:endIconMode="password_toggle"
-        xmlns:app="http://schemas.android.com/apk/res-auto">
-        <com.google.android.material.textfield.TextInputEditText
-            android:id="@+id/etPasswordConfirm"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:inputType="textPassword"/>
-    </com.google.android.material.textfield.TextInputLayout>
-
-    <!-- Progress (shown while encrypting) -->
-    <LinearLayout
-        android:id="@+id/layoutProgress"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:visibility="gone"
-        android:layout_marginTop="12dp">
-        <ProgressBar
-            style="?android:attr/progressBarStyleHorizontal"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:indeterminate="true"/>
-        <TextView
-            android:id="@+id/tvProgressLabel"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:gravity="center"
-            android:text="Processing…"
-            android:textAppearance="?attr/textAppearanceLabelSmall"
-            android:textColor="?attr/colorOnSurfaceVariant"/>
-    </LinearLayout>
-
-
-
-    <LinearLayout
-        android:id="@+id/layoutEncryptButtons"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_marginTop="20dp"
-        android:gravity="end">
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnEncryptCancel"
-            style="@style/Widget.Material3.Button.TextButton"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Cancel"/>
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnEncryptAction"
-            style="@style/Widget.Material3.Button"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
-            android:text="Encrypt"/>
-    </LinearLayout>
-
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="24dp">
+   <TextView ns0:id="@+id/tvEncryptTitle" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_0faa8b235463" ns0:textAppearance="?attr/textAppearanceTitleLarge" ns0:layout_marginBottom="4dp" />
+   <TextView ns0:id="@+id/tvEncryptSubtitle" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:layout_marginBottom="20dp" />
+   <com.google.android.material.textfield.TextInputLayout ns0:id="@+id/tilPassword" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_e9cdc7144270" ns1:endIconMode="password_toggle">
+      <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etPassword" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="textPassword" />
+   </com.google.android.material.textfield.TextInputLayout>
+   <ProgressBar ns0:id="@+id/strengthBar" style="?android:attr/progressBarStyleHorizontal" ns0:layout_width="match_parent" ns0:layout_height="8dp" ns0:layout_marginTop="8dp" ns0:max="100" ns0:progress="0" />
+   <TextView ns0:id="@+id/tvPasswordStrength" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="8dp" ns0:textAppearance="?attr/textAppearanceLabelSmall" />
+   <com.google.android.material.textfield.TextInputLayout ns0:id="@+id/tilPasswordConfirm" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="@string/titan_ui_ce272cb31d9a" ns0:layout_marginTop="8dp" ns1:endIconMode="password_toggle">
+      <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etPasswordConfirm" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="textPassword" />
+   </com.google.android.material.textfield.TextInputLayout>
+   <LinearLayout ns0:id="@+id/layoutProgress" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:visibility="gone" ns0:layout_marginTop="12dp">
+      <ProgressBar style="?android:attr/progressBarStyleHorizontal" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:indeterminate="true" />
+      <TextView ns0:id="@+id/tvProgressLabel" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:gravity="center" ns0:text="@string/titan_ui_1b9a10aeec25" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" />
+   </LinearLayout>
+   <LinearLayout ns0:id="@+id/layoutEncryptButtons" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:layout_marginTop="20dp" ns0:gravity="end">
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnEncryptCancel" style="@style/Widget.Material3.Button.TextButton" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_c4479ae67610" />
+      <com.google.android.material.button.MaterialButton ns0:id="@+id/btnEncryptAction" style="@style/Widget.Material3.Button" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginStart="8dp" ns0:text="@string/titan_ui_76d68a6fff02" />
+   </LinearLayout>
 </LinearLayout>

@@ -1,93 +1,13 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:background="?attr/colorSurface">
-
-    <!-- Status bar: line count / char count -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="32dp"
-        android:background="?attr/colorSurfaceVariant"
-        android:gravity="center_vertical"
-        android:paddingStart="16dp"
-        android:paddingEnd="16dp"
-        android:orientation="horizontal">
-
-        <TextView
-            android:id="@+id/tvFileInfo"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:textAppearance="?attr/textAppearanceLabelSmall"
-            android:textColor="?attr/colorOnSurfaceVariant"
-            android:text="Loading…" />
-
-        <TextView
-            android:id="@+id/tvEditingBadge"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="EDITING"
-            android:textAppearance="?attr/textAppearanceLabelSmall"
-            android:textColor="?attr/colorPrimary"
-            android:visibility="gone" />
-
-    </LinearLayout>
-
-    <!-- Loading indicator -->
-    <com.google.android.material.progressindicator.LinearProgressIndicator
-        android:id="@+id/loadingIndicator"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:indeterminate="true"
-        android:visibility="gone" />
-
-    <!-- Error view -->
-    <TextView
-        android:id="@+id/tvError"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:padding="16dp"
-        android:textColor="?attr/colorError"
-        android:textAppearance="?attr/textAppearanceBodyMedium"
-        android:visibility="gone" />
-
-
-    <!-- Markdown preview WebView (hidden by default) -->
-    <WebView
-        android:id="@+id/webviewPreview"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:visibility="gone" />
-
-    <!-- Text content / editor -->
-    <ScrollView
-        android:id="@+id/scrollEditor"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1">
-
-        <EditText
-            android:id="@+id/editorContent"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:background="?attr/colorSurface"
-            android:enabled="false"
-            android:fontFamily="monospace"
-            android:gravity="top|start"
-            android:inputType="textMultiLine"
-            android:padding="16dp"
-            android:scrollbars="vertical"
-            android:textColor="?attr/colorOnSurface"
-            android:textColorHint="?attr/colorOnSurfaceVariant"
-            android:textIsSelectable="true"
-            android:textSize="14sp"
-            android:lineSpacingMultiplier="1.5"
-            android:letterSpacing="0.01" />
-
-    </ScrollView>
-
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:orientation="vertical" ns0:background="?attr/colorSurface">
+   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="32dp" ns0:background="?attr/colorSurfaceVariant" ns0:gravity="center_vertical" ns0:paddingStart="16dp" ns0:paddingEnd="16dp" ns0:orientation="horizontal">
+      <TextView ns0:id="@+id/tvFileInfo" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:text="@string/titan_ui_b183fc839985" />
+      <TextView ns0:id="@+id/tvEditingBadge" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="@string/titan_ui_803fd35ccde2" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorPrimary" ns0:visibility="gone" />
+   </LinearLayout>
+   <com.google.android.material.progressindicator.LinearProgressIndicator ns0:id="@+id/loadingIndicator" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:indeterminate="true" ns0:visibility="gone" />
+   <TextView ns0:id="@+id/tvError" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:padding="16dp" ns0:textColor="?attr/colorError" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:visibility="gone" />
+   <WebView ns0:id="@+id/webviewPreview" ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1" ns0:visibility="gone" />
+   <ScrollView ns0:id="@+id/scrollEditor" ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1">
+      <EditText ns0:id="@+id/editorContent" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:background="?attr/colorSurface" ns0:enabled="false" ns0:fontFamily="monospace" ns0:gravity="top|start" ns0:inputType="textMultiLine" ns0:padding="16dp" ns0:scrollbars="vertical" ns0:textColor="?attr/colorOnSurface" ns0:textColorHint="?attr/colorOnSurfaceVariant" ns0:textIsSelectable="true" ns0:textSize="14sp" ns0:lineSpacingMultiplier="1.5" ns0:letterSpacing="0.01" />
+   </ScrollView>
 </LinearLayout>

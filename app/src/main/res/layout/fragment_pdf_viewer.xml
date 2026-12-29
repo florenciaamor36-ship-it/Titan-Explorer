@@ -1,96 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:background="?attr/colorSurface">
-
-    <!-- Header bar -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="56dp"
-        android:background="?attr/colorSurfaceVariant"
-        android:gravity="center_vertical"
-        android:paddingStart="16dp"
-        android:paddingEnd="16dp"
-        android:orientation="horizontal">
-
-        <LinearLayout
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:orientation="vertical">
-
-            <TextView
-                android:id="@+id/tvFileName"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:textAppearance="?attr/textAppearanceLabelLarge"
-                android:textColor="?attr/colorOnSurfaceVariant"
-                android:ellipsize="middle"
-                android:maxLines="1"
-                android:text="document.pdf" />
-
-            <TextView
-                android:id="@+id/tvPageCount"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:textAppearance="?attr/textAppearanceLabelSmall"
-                android:textColor="?attr/colorOnSurfaceVariant"
-                android:alpha="0.7"
-                android:text="Loading…" />
-
-        </LinearLayout>
-
-        <ImageView
-            android:layout_width="20dp"
-            android:layout_height="20dp"
-            android:src="@drawable/ic_file_pdf"
-            app:tint="?attr/colorOnSurfaceVariant" />
-
-        <ImageButton
-            android:id="@+id/btnPrint"
-            android:layout_width="44dp"
-            android:layout_height="44dp"
-            android:layout_marginStart="8dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/ic_menu_agenda"
-            android:contentDescription="Print"
-            app:tint="?attr/colorOnSurfaceVariant" />
-
-    </LinearLayout>
-
-    <com.google.android.material.progressindicator.LinearProgressIndicator
-        android:id="@+id/progressBar"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:indeterminate="true"
-        android:visibility="gone" />
-
-    <TextView
-        android:id="@+id/tvError"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:padding="24dp"
-        android:gravity="center"
-        android:textColor="?attr/colorError"
-        android:visibility="gone" />
-
-    <com.radiozport.ninegfiles.ui.viewer.PdfZoomContainer
-        android:id="@+id/zoomContainer"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:background="#E0E0E0">
-
-        <androidx.recyclerview.widget.RecyclerView
-            android:id="@+id/rvPages"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:background="#E0E0E0" />
-
-    </com.radiozport.ninegfiles.ui.viewer.PdfZoomContainer>
-
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:orientation="vertical" ns0:background="?attr/colorSurface">
+   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="56dp" ns0:background="?attr/colorSurfaceVariant" ns0:gravity="center_vertical" ns0:paddingStart="16dp" ns0:paddingEnd="16dp" ns0:orientation="horizontal">
+      <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
+         <TextView ns0:id="@+id/tvFileName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceLabelLarge" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:ellipsize="middle" ns0:maxLines="1" ns0:text="document.pdf" />
+         <TextView ns0:id="@+id/tvPageCount" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:alpha="0.7" ns0:text="@string/titan_ui_010d54c1fd60" />
+      </LinearLayout>
+      <ImageView ns0:layout_width="20dp" ns0:layout_height="20dp" ns0:src="@drawable/ic_file_pdf" ns1:tint="?attr/colorOnSurfaceVariant" />
+      <ImageButton ns0:id="@+id/btnPrint" ns0:layout_width="44dp" ns0:layout_height="44dp" ns0:layout_marginStart="8dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_menu_agenda" ns0:contentDescription="@string/titan_ui_bfede7819e78" ns1:tint="?attr/colorOnSurfaceVariant" />
+   </LinearLayout>
+   <com.google.android.material.progressindicator.LinearProgressIndicator ns0:id="@+id/progressBar" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:indeterminate="true" ns0:visibility="gone" />
+   <TextView ns0:id="@+id/tvError" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:padding="24dp" ns0:gravity="center" ns0:textColor="?attr/colorError" ns0:visibility="gone" />
+   <com.radiozport.ninegfiles.ui.viewer.PdfZoomContainer ns0:id="@+id/zoomContainer" ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1" ns0:background="#E0E0E0">
+      <androidx.recyclerview.widget.RecyclerView ns0:id="@+id/rvPages" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="#E0E0E0" />
+   </com.radiozport.ninegfiles.ui.viewer.PdfZoomContainer>
 </LinearLayout>

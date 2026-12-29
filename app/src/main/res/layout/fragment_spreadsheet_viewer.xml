@@ -1,118 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:background="?attr/colorSurface">
-
-    <!-- Header bar -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="56dp"
-        android:background="?attr/colorSurfaceVariant"
-        android:gravity="center_vertical"
-        android:paddingStart="16dp"
-        android:paddingEnd="8dp"
-        android:orientation="horizontal">
-
-        <LinearLayout
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:orientation="vertical">
-
-            <TextView
-                android:id="@+id/tvFileName"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:textAppearance="?attr/textAppearanceLabelLarge"
-                android:textColor="?attr/colorOnSurfaceVariant"
-                android:ellipsize="middle"
-                android:maxLines="1"
-                android:text="spreadsheet.xlsx" />
-
-            <TextView
-                android:id="@+id/tvDocInfo"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:textAppearance="?attr/textAppearanceLabelSmall"
-                android:textColor="?attr/colorOnSurfaceVariant"
-                android:alpha="0.7"
-                android:text="Loading…" />
-
-        </LinearLayout>
-
-        <ImageButton
-            android:id="@+id/btnTextSize"
-            android:layout_width="44dp"
-            android:layout_height="44dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/ic_tune"
-            android:contentDescription="Toggle text size"
-            app:tint="?attr/colorOnSurfaceVariant" />
-
-        <ImageButton
-            android:id="@+id/btnShare"
-            android:layout_width="44dp"
-            android:layout_height="44dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@drawable/ic_share"
-            android:contentDescription="Share"
-            app:tint="?attr/colorOnSurfaceVariant" />
-
-    </LinearLayout>
-
-    <!-- Loading indicator -->
-    <com.google.android.material.progressindicator.LinearProgressIndicator
-        android:id="@+id/progressBar"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:indeterminate="true"
-        android:visibility="gone" />
-
-    <!-- Error message -->
-    <TextView
-        android:id="@+id/tvError"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:padding="24dp"
-        android:gravity="center"
-        android:textAppearance="?attr/textAppearanceBodyMedium"
-        android:textColor="?attr/colorError"
-        android:visibility="gone" />
-
-    <!-- Sheet tabs (hidden when only one sheet) -->
-    <HorizontalScrollView
-        android:id="@+id/sheetTabsScroll"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:background="?attr/colorSurfaceVariant"
-        android:scrollbars="none"
-        android:paddingStart="8dp"
-        android:paddingEnd="8dp"
-        android:paddingBottom="6dp"
-        android:visibility="gone">
-
-        <LinearLayout
-            android:id="@+id/sheetTabsContainer"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center_vertical"
-            android:spacing="4dp" />
-
-    </HorizontalScrollView>
-
-    <!-- Spreadsheet content via evrencoskun/TableView:
-         frozen column + row headers, alternating row stripes,
-         native RecyclerView recycling for large sheets. -->
-    <com.evrencoskun.tableview.TableView
-        android:id="@+id/tableView"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:visibility="gone" />
-
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:orientation="vertical" ns0:background="?attr/colorSurface">
+   <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="56dp" ns0:background="?attr/colorSurfaceVariant" ns0:gravity="center_vertical" ns0:paddingStart="16dp" ns0:paddingEnd="8dp" ns0:orientation="horizontal">
+      <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
+         <TextView ns0:id="@+id/tvFileName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceLabelLarge" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:ellipsize="middle" ns0:maxLines="1" ns0:text="spreadsheet.xlsx" />
+         <TextView ns0:id="@+id/tvDocInfo" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:textAppearance="?attr/textAppearanceLabelSmall" ns0:textColor="?attr/colorOnSurfaceVariant" ns0:alpha="0.7" ns0:text="@string/titan_ui_00c4a1033385" />
+      </LinearLayout>
+      <ImageButton ns0:id="@+id/btnTextSize" ns0:layout_width="44dp" ns0:layout_height="44dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_tune" ns0:contentDescription="@string/titan_ui_b40b2472307d" ns1:tint="?attr/colorOnSurfaceVariant" />
+      <ImageButton ns0:id="@+id/btnShare" ns0:layout_width="44dp" ns0:layout_height="44dp" ns0:background="?attr/selectableItemBackgroundBorderless" ns0:src="@drawable/ic_share" ns0:contentDescription="@string/titan_ui_579d3acfba57" ns1:tint="?attr/colorOnSurfaceVariant" />
+   </LinearLayout>
+   <com.google.android.material.progressindicator.LinearProgressIndicator ns0:id="@+id/progressBar" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:indeterminate="true" ns0:visibility="gone" />
+   <TextView ns0:id="@+id/tvError" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:padding="24dp" ns0:gravity="center" ns0:textAppearance="?attr/textAppearanceBodyMedium" ns0:textColor="?attr/colorError" ns0:visibility="gone" />
+   <HorizontalScrollView ns0:id="@+id/sheetTabsScroll" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:background="?attr/colorSurfaceVariant" ns0:scrollbars="none" ns0:paddingStart="8dp" ns0:paddingEnd="8dp" ns0:paddingBottom="6dp" ns0:visibility="gone">
+      <LinearLayout ns0:id="@+id/sheetTabsContainer" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:orientation="horizontal" ns0:gravity="center_vertical" ns0:spacing="4dp" />
+   </HorizontalScrollView>
+   <com.evrencoskun.tableview.TableView ns0:id="@+id/tableView" ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1" ns0:visibility="gone" />
 </LinearLayout>
