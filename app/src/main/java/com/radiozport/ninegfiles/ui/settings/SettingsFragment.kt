@@ -92,7 +92,7 @@ class SettingsFragment : Fragment() {
                     val pem = withContext(Dispatchers.IO) { DeviceKeyManager.getPublicKeyPem() }
                     val intent = android.content.Intent(android.content.Intent.ACTION_SEND).apply {
                         type = "text/plain"
-                        putExtra(android.content.Intent.EXTRA_SUBJECT, "9GFiles Device Public Key")
+                        putExtra(android.content.Intent.EXTRA_SUBJECT, "Titán Explorer Device Public Key")
                         putExtra(android.content.Intent.EXTRA_TEXT, pem)
                     }
                     startActivity(android.content.Intent.createChooser(intent, "Share Device Public Key"))

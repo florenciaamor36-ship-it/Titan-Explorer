@@ -111,7 +111,7 @@ class PublisherToolFragment : Fragment() {
                 val pem = withContext(Dispatchers.IO) { DeviceKeyManager.getPublicKeyPem() }
                 val cm = requireContext()
                     .getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-                cm.setPrimaryClip(ClipData.newPlainText("9GFiles Public Key", pem))
+                cm.setPrimaryClip(ClipData.newPlainText("Titán Explorer Public Key", pem))
                 Snackbar.make(binding.root, "Public key copied to clipboard", Snackbar.LENGTH_SHORT)
                     .show()
             }
@@ -273,7 +273,7 @@ class PublisherToolFragment : Fragment() {
                 .setMessage(
                     "Files will be encrypted and then automatically sent to the first " +
                     "peer you connect to in the Wi-Fi Direct screen.\n\n" +
-                    "Make sure the recipient device has 9GFiles open and is visible as a peer."
+                    "Make sure the recipient device has Titán Explorer open and is visible as a peer."
                 )
                 .setPositiveButton("Continue") { _, _ -> doEncrypt(pem, pending, mode) }
                 .setNegativeButton("Cancel", null)

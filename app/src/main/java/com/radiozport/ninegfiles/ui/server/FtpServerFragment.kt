@@ -185,7 +185,7 @@ class FtpServerFragment : Fragment() {
             return try { ss.accept() } catch (e: Exception) { null } finally { ss.close() }
         }
 
-        send("220 9GFiles FTP Server ready")
+        send("220 Titan Explorer FTP Server ready")
 
         try {
             while (true) {

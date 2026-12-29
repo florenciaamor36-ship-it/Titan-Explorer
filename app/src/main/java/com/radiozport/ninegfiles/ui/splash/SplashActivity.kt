@@ -19,7 +19,7 @@ class SplashActivity : AppCompatActivity() {
         if (AppLockManager.isAppLockEnabled(this)) {
             AppLockManager.authenticate(
                 activity = this,
-                title = "Unlock 9GFiles",
+                title = "Desbloquear Titán Explorer",
                 subtitle = "Autentícate para acceder a tus archivos"
             ) { success, errorMsg ->
                 if (success) {

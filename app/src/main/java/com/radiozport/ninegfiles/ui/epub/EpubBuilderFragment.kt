@@ -703,7 +703,7 @@ img{max-width:100%;max-height:100vh;object-fit:contain;}</style>
     // ─── CSS ──────────────────────────────────────────────────────────────────
 
     private fun buildCss(t: EpubTheme, fs: Int) = """
-/* 9GFiles ePub — ${t.label} */
+/* Titán Explorer ePub — ${t.label} */
 body{background:${t.bg};color:${t.fg};font-family:Georgia,'Times New Roman',serif;font-size:${fs}pt;line-height:1.78;max-width:38em;margin:0 auto;padding:1.2em 1.8em}
 h1,h2,h3,h4,h5,h6{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:600;color:${t.fg};line-height:1.3}
 h1{font-size:1.9em;margin:.5em 0 1em}
@@ -819,7 +819,7 @@ ${chs.joinToString("\n") { "      <li><a href=\"${it.xhtmlName}\">${it.title.xe(
     <dc:creator>${author.xe()}</dc:creator>
     <dc:language>$lang</dc:language>$extra
     <meta property="dcterms:modified">$now</meta>
-    <meta name="generator">9GFiles ePub Builder</meta>
+    <meta name="generator">Titán Explorer ePub Builder</meta>
   </metadata>
   <manifest>
 $mf

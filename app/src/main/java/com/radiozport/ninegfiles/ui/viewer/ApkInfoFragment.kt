@@ -195,7 +195,7 @@ class ApkInfoFragment : Fragment() {
             )
             com.google.android.material.snackbar.Snackbar
                 .make(binding.root,
-                    "Enable \"Install unknown apps\" for 9GFiles, then try again",
+                    "Habilitá \"Instalar apps desconocidas\" para Titán Explorer y volvé a intentar",
                     com.google.android.material.snackbar.Snackbar.LENGTH_LONG)
                 .show()
             return
