@@ -29,7 +29,7 @@ data class DeviceHealthSnapshot(
 
 data class CpuCoreReading(val core: Int, val percent: Int?)
 
-internal fun corePercentScale(cores: List<CpuCoreReading>): Int =
+fun corePercentScale(cores: List<CpuCoreReading>): Int =
     maxOf(100, ((cores.mapNotNull { it.percent }.maxOrNull() ?: 100) + 9) / 10 * 10)
 
 class DeviceHealthMonitor(context: Context) {
